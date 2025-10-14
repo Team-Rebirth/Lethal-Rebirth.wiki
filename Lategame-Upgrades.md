@@ -1,5 +1,4 @@
-> ⚠️ WIP:
-> Needs to be expanded by A LOT.
+> ⚠️ WIP: Needs to be expanded by A LOT.
 
 The lategame upgrades serve the purpose of both making gameplay more rewarding and nicer as well as allowing the team to get much more efficient, allowing for better survival and better scrap gain.
 
