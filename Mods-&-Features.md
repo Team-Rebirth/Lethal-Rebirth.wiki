@@ -37,7 +37,7 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 
 ### Moons, Weathers & Interiors
 
-- [ArtificeBlizzard by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ArtificeBlizzard/): Adds a change for Artifice to be a snowy/blizzard moon as originally intended by [Zeekerss](https://bsky.app/profile/zeekerss.bsky.social).
+- [ArtificeBlizzard by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ArtificeBlizzard/): Adds a chance for Artifice to be a snowy/blizzard moon as originally intended by [Zeekerss](https://bsky.app/profile/zeekerss.bsky.social).
 - [RebalancedMoonsBeta by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/RebalancedMoonsBeta/): Reworks moon environments, adding new ways of traversal, navigation aiding structures, and similar.
 - [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/): Adds the deepcore mines which serve as an alternative to the vanilla mines.
 - [GenericInteriors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/): Adds interiors in vanilla style with some unique characteristics, including the Backrooms.
