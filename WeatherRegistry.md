@@ -20,7 +20,7 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 - 375 for Neutral Weathers | 37.5% chance for neutral weather conditions to occur on any moon.
 
-- 175 for Transitional Weathers | 15.5. chance for transitional weathers to occur on any moon.
+- 175 for Transitional Weathers | 15.5% chance for transitional weathers to occur on any moon.
 
 - 325 for Bad Weather | 35% of the available moons will have bad weather on average
 
