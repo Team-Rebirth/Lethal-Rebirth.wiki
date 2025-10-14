@@ -13,9 +13,9 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Suit saver, added ship screens, bug patches, scan nodes for equipment, and more.
 - [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
 - [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
-- [Mirage](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/): Makes **Masked look like you and use audio clips of your voice** (which are only temporarily safed).
+- [Mirage](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/): Makes **Masked look like you and use audio clips of your voice** (which are only temporarily saved).
 - [MirageRevive](https://thunderstore.io/c/lethal-company/p/qwbarch/MirageRevive/): Adds a small chance for players to revive as a Mirage (Masked).
-- [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 12 people in a lobby.
+- [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
 - [OpenBodyCams by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/OpenBodyCams/): You can now stalk your friends' doings in more detail :3
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
 - [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
