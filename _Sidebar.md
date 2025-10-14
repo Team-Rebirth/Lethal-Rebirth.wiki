@@ -1,6 +1,6 @@
 Guides
-* [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Equipment)
-* [Extended Terminal](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Extended-Terminal)
+* [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Equipment) (WIP)
+* [Extended Terminal](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Extended-Terminal) (WIP)
 
 Mods
 * [Mods & Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features)
