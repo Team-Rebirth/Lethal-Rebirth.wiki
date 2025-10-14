@@ -95,6 +95,8 @@ Aside from that, only eclipsed weather conditions have weather-to-weather weight
 
 ## Weather Multipliers
 
+> Currently unconfigured, still planning work on that.
+
 - `Q` = Quantity
 - `V` = Value
 
