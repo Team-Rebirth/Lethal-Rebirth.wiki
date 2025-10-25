@@ -1,4 +1,4 @@
-These mods are [continue writing]
+These mods are those that we found to work and may improve the experience in ways that defy the purpose of this modpack, as in keeping everything vanilla-like.
 
 ## Team Rebirth's Favorites
 
