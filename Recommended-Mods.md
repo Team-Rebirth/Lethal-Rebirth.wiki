@@ -3,5 +3,6 @@ These mods are [continue writing]
 ## Team Rebirth's Favorites
 
 - [LethalCasino by mrgrm7](https://thunderstore.io/c/lethal-company/p/mrgrm7/LethalCasino/): Gamble and go figure.
+- [RemadeJesterMusic](https://thunderstore.io/c/lethal-company/p/DxL/RemadeJesterMusic/): Enjoy [Piano Vampire's Jester Remix](https://www.youtube.com/watch?v=NH_D8QwyovU)! A new kind of stress.
 - [ShatteredTheme by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/ShatteredTheme/): Sick of the original menu theme? Try this!
   - Song by IsAmDead/IsAmMonkes
