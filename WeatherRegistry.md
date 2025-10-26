@@ -18,9 +18,9 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 - 1000 for all Weathers in Total
 
-- 375 for Neutral Weathers | 37.5% chance for neutral weather conditions to occur on any moon.
+- 400 for Neutral Weathers | 37.5% chance for neutral weather conditions to occur on any moon.
 
-- 175 for Transitional Weathers | 15.5% chance for transitional weathers to occur on any moon.
+- 150 for Transitional Weathers | 15.5% chance for transitional weathers to occur on any moon.
 
 - 325 for Bad Weather | 35% of the available moons will have bad weather on average
 
@@ -28,27 +28,27 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 ### Neutral Weathers
 
-- None: 200
-- Cloudy: 100
-- DustClouds: 75
+- None: 250
+- Cloudy: 150
+- ~~Dust Clouds~~
 
 ### Bad Weathers
 
-- Foggy: 50
+- Foggy: 65
 - Rainy: 75
-- Flooded: 50
-- Stormy: 50
+- Flooded: 40
+- Stormy: 40
 - Eclipsed: 25
-- Blackout: 75
-- Hurricane: 80 (unconfigured)
-- Forsaken: 20 (unconfigured)
+- Blackout: 45
+- Hurricane: 45
+- Forsaken: 20
 - ~~Hallowed: 0~~
 
 ### Transitional Weathers
 
-- None > Stormy: 75
-- Stormy > Rainy: 50
-- None > Blackout: 50
+- None > Stormy: 70
+- Stormy > Rainy: 40
+- None > Blackout: 40
 - ~~None > Foggy~~
 - ~~Foggy > None~~
 - ~~Eclipsed > Foggy~~
