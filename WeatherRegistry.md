@@ -89,7 +89,7 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 Not yet implecemented
 
-- Eclipsed condition can not go to another eclipsed condition but will heighten chance for a blackout in exchange for lowered cloudy chance.
+- Eclipsed condition can not go to another eclipsed condition, being more likely to go to None or Blackout.
 - If one weather condition of combined weathers happened, chance for a combination is slighty greater.
 - Cloudy should have a high chance to become rainy, stormy, flooded or multiple. Works as an indicator for badness brewing. Reduces forsaken.
 - March will have the any rainy weather weight increased and none decreased.
@@ -121,7 +121,8 @@ Eclipsed to:
 - Eclipsed + Blackout: 0 (-7)
 - Stomry + Rainy + Flooded + Eclipsed: 0 (-4)
 - Blackout: 60 (+20)
-- None: 278 (+33)
+- None: 363 (+118)
+- Cloudy: 50 (-85)
 
 ## Weather Multipliers
 
