@@ -18,35 +18,35 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 - 1000 for all Weathers in Total
 
-- 400 for Neutral Weathers | 37.5% chance for neutral weather conditions to occur on any moon.
+- 385 for Neutral Weathers | 38.5% chance for neutral weather conditions to occur on any moon.
 
-- 150 for Transitional Weathers | 15.5% chance for transitional weathers to occur on any moon.
+- 120 for Transitional Weathers | 12% chance for transitional weathers to occur on any moon.
 
-- 325 for Bad Weather | 35% of the available moons will have bad weather on average
+- 325 for Bad Weather | 34.5% of the available moons will have bad weather on average
 
-- 125 for Combined Weathers | 12.5% of the available moons will have multiple bad weathers
+- 150 for Combined Weathers | 15% of the available moons will have multiple bad weathers
 
 ### Neutral Weathers
 
-- None: 250
-- Cloudy: 150
+- None: 245
+- Cloudy: 140
 - ~~Dust Clouds~~
 
 ### Bad Weathers
 
-- Foggy: 65
-- Rainy: 75
+- Foggy: 60
+- Rainy: 60
 - Flooded: 40
 - Stormy: 40
-- Eclipsed: 25
-- Blackout: 45
-- Hurricane: 45
-- Forsaken: 20
+- Eclipsed: 20
+- Blackout: 40
+- Hurricane: 60
+- Forsaken: 25
 - ~~Hallowed: 0~~
 
 ### Transitional Weathers
 
-- None > Stormy: 70
+- None > Stormy: 40
 - Stormy > Rainy: 40
 - None > Blackout: 40
 - ~~None > Foggy~~
@@ -57,35 +57,39 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 ### Combined Weathers
 
-- Foggy + Rainy: 15
+- Foggy + Rainy: 20
 - Foggy + Flooded: 15
-- Foggy + Blackout: 7
+- Foggy + Blackout: 10
 - Rainy + Flooded: 15
-- Rainy + Blackout: 7
-- Stormy + Rainy: 21
-- Stormy + Flooded: 7
-- Stormy + Rainy + Eclipsed: 6
-- Stormy + Rainy + Flooded: 10
-- Stormy + Rainy + Flooded + Eclipsed: 5
-- Eclipsed + Rainy: 6
-- Eclipsed + Flooded: 6
-- Eclipsed + Blackout: 5
+- Rainy + Blackout: 10
+- Stormy + Rainy: 30
+- Stormy + Flooded: 5
+- Stormy + Rainy + Eclipsed: 8
+- Stormy + Rainy + Flooded: 4
+- Stormy + Rainy + Flooded + Eclipsed: 4
+- Eclipsed + Rainy: 15
+- Eclipsed + Flooded: 7
+- Eclipsed + Blackout: 7
 - ~~Foggy + Eclipsed~~
 
 ### Weather Type Overview
 
-- Any Foggy: 87
-- Any Rainy: 213
-- Any Flooded: 108
-- Any Stormy: 149
-- Any Eclipsed: 54
-- Any Blackout: 144
+- Any None: 335
+- Any Cloudy: 140
+- Any Foggy: 105
+- Any Rainy: 176
+- Any Flooded: 83
+- Any Stormy: 171
+- Any Eclipsed: 53
+- Any Blackout: 116
+- Any Hurricane: 60
+- Any Forsaken: 25
 
 ## Relational Weather Weights
 
 Not yet implecemented
 
-- Eclipsed condition can not go to another eclipsed condition.
+- Eclipsed condition can not go to another eclipsed condition but will heighten chance for a blackout in exchange for lowered cloudy chance.
 - If one weather condition of combined weathers happened, chance for a combination is slighty greater.
 - Cloudy should have a high chance to become rainy, stormy, flooded or multiple. Works as an indicator for badness brewing. Reduces forsaken.
 - March will have the any rainy weather weight increased and none decreased.
@@ -94,7 +98,33 @@ Not yet implecemented
 - Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
 - Forsaken increases any Eclipsed/Blackout chance for next day.
 
+### Relational Weather List
+
+The numbers in the brackets show how much the weather weight varies from the default weights.
+
+Cloudy to:
+- None: 200 (-45)
+- Cloudy: 30 (-105)
+- Foggy: 70 (+10)
+- Rainy: 85 (+25)
+- Flooded: 45 (+5)
+- Stormy: 65 (+30)
+- Foggy + Rainy: 30 (+15)
+- Foggy + Flooded: 25 (+10)
+- Rainy + Flooded: 25 (+10)
+- Stormy + Rainy: 75 (+45)
+
+Eclipsed to:
+- Eclipsed + Rainy: 0 (-15)
+- Eclipsed + Flooded: 0 (-7)
+- Eclipsed + Blackout: 0 (-7)
+- Stomry + Rainy + Flooded + Eclipsed: 0 (-4)
+- Blackout: 60 (+20)
+- None: 258 (+13)
+
 ## Weather Multipliers
+
+These multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a weather condition is active on a moon, meant to encourage visiting moons during unfavorable weather.
 
 - `Q` = Quantity
 - `V` = Value
