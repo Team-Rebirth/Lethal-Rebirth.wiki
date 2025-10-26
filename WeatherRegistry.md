@@ -40,6 +40,9 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 - Stormy: 50
 - Eclipsed: 25
 - Blackout: 75
+- Hurricane: 80 (unconfigured)
+- Forsaken: 20 (unconfigured)
+- ~~Hallowed: 0~~
 
 ### Transitional Weathers
 
@@ -80,21 +83,18 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 ## Relational Weather Weights
 
-DustClouds can not appear on Dine, Rend, Titan, and Artifice, as those are blizzard planets, and have been substituted with Cloudy for these moons.
+Not yet implecemented
 
-Aside from that, only eclipsed weather conditions have weather-to-weather weights making it impossible for eclipsed conditions to be followed by another eclipsed condition. More configuration is planned.
-
-### Ideas
-
-- Cloudy should have a high chance to become rainy, stormy, flooded or multiple. Could work as yet another harmless indicator for badness brewing
-- March will have the any rainy weather weight increased, replacing dustclouds partially, and none decreased.
-- Vow & Adamance will have a slight any rainy chance and cloudy chance increase, replacing dustclouds.
-- Offense & Assurance will have a lower any rainy chance.
-- Reduce Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout.
+- Eclipsed condition can not go to another eclipsed condition.
+- If one weather condition of combined weathers happened, chance for a combination is slighty greater.
+- Cloudy should have a high chance to become rainy, stormy, flooded or multiple. Works as an indicator for badness brewing. Reduces forsaken.
+- March will have the any rainy weather weight increased and none decreased.
+- Vow & Adamance will have a slight increase in any rainy chance and cloudy & foggy chance increase.
+- Offense & Assurance will have a lower any rainy chance, but a higher blackout, eclipsed, and hurricane. (Experimentation only has reduced rainy weathers)
+- Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
+- Forsaken increases any Eclipsed/Blackout chance for next day.
 
 ## Weather Multipliers
-
-> Currently unconfigured, still planning work on that.
 
 - `Q` = Quantity
 - `V` = Value
