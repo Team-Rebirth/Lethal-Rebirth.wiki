@@ -86,7 +86,6 @@ Aside from that, only eclipsed weather conditions have weather-to-weather weight
 
 ### Ideas
 
-- DustClouds could be more often followed by foggy and blackout, perhaps. Could work as a harmless indicator for badness brewing
 - Cloudy should have a high chance to become rainy, stormy, flooded or multiple. Could work as yet another harmless indicator for badness brewing
 - March will have the any rainy weather weight increased, replacing dustclouds partially, and none decreased.
 - Vow & Adamance will have a slight any rainy chance and cloudy chance increase, replacing dustclouds.
@@ -100,36 +99,29 @@ Aside from that, only eclipsed weather conditions have weather-to-weather weight
 - `Q` = Quantity
 - `V` = Value
 
-### Weather Type Multiplier Ranges
-
-- 0.8-1.2 for Neutral Weathers
-
-- 0.7-1.5 for Transitional Weathers
-
-- 0.8-2.5 for Bad Weather
-
-- 1-3 for Combined Weathers
-
 ### Neutral Weather Multipliers
 
 - None: 1⨉Q, 1⨉V
-- Cloudy: 1.6⨉Q, 0.8⨉V
-- DustClouds: 1⨉Q, 1⨉V
+- Cloudy: 1⨉Q, 1.1⨉V
+- ~~DustClouds: 1⨉Q, 1⨉V~~
 
 ### Bad Weather Multipliers
 
-- Foggy: 1.1⨉Q, 1.1⨉V
-- Rainy: 1.1⨉Q, 1.1⨉V
+- Foggy: 1.1⨉Q, 1⨉V
+- Rainy: 1.15⨉Q, 1⨉V
 - Flooded: 1.2⨉Q, 1.15⨉V
-- Stormy: 1.27⨉Q, 1.15⨉V
-- Eclipsed: 1.35⨉Q, 1.15⨉V
-- Blackout: 0.7⨉Q, 1.5⨉V
+- Stormy: 1.15⨉Q, 1.25⨉V
+- Eclipsed: 1.15⨉Q, 1.35⨉V
+- Blackout: 0.7⨉Q, 1.6⨉V
+- Hurricane: 1.2⨉Q, 1⨉V
+- Forsaken: 0.9⨉Q, 1.3⨉V
+_ ~~Hallowed: 1⨉Q, 1⨉V~~
 
 ### Transitional Weather Multipliers
 
-- None > Stormy: 1.15⨉Q, 1.27⨉V
-- Stormy > Rainy: 1.1⨉Q, 1.1⨉V
-- None > Blackout: 1⨉Q, 1⨉V
+- None > Stormy: 1.1⨉Q, 1.2⨉V
+- Stormy > Rainy: 1.1⨉Q, 1.2⨉V
+- None > Blackout: 0.8⨉Q, 1.3⨉V
 - ~~None > Foggy: 1.1⨉Q, 1.1⨉V~~
 - ~~Foggy > None: 1⨉Q, 1⨉V~~
 - ~~Eclipsed > Foggy: 1.1⨉Q, 1.1⨉V~~
@@ -138,17 +130,16 @@ Aside from that, only eclipsed weather conditions have weather-to-weather weight
 
 ### Combined Weather Multipliers
 
-- Foggy + Rainy: 1.65⨉Q, 1.65⨉V
-- Foggy + Flooded: 1.6875⨉Q, 1.725⨉V
-- Foggy + Blackout: 1.575⨉Q, 1.575⨉V
-- Rainy + Flooded: 1.6875⨉Q, 1.725⨉V
-- Rainy + Blackout: 1.575⨉Q, 1.575⨉V
-- Stormy + Rainy: 1.6875⨉Q, 1.7775⨉V
-- Stormy + Flooded: 1.725⨉Q, 1.8525⨉V
-- Stormy + Rainy + Eclipsed: 2.55⨉Q, 2.79⨉V
-- Stormy + Rainy + Flooded: 2.55⨉Q, 2.6775⨉V
-- Stormy + Rainy + Flooded + Eclipsed: 3.4125⨉Q, 3.69⨉V
-- Eclipsed + Rainy: 1.6875⨉Q, 1.8375⨉V
-- Eclipsed + Flooded: 1.725⨉Q, 1.9125⨉V
-- Eclipsed + Blackout: 1.6125⨉Q, 1.7625⨉V
+- Foggy + Rainy: 1.2⨉Q, 1⨉V
+- Foggy + Flooded: 1.3⨉Q, 1.15⨉V
+- Foggy + Blackout: 0.9⨉Q, 1.5⨉V
+- Rainy + Blackout: 0.8⨉Q, 1.6⨉V
+- Stormy + Rainy: 1.2⨉Q, 1.25⨉V
+- Stormy + Flooded: 1.25⨉Q, 1.35⨉V
+- Stormy + Rainy + Eclipsed: 1.2⨉Q, 1.55⨉V
+- Stormy + Rainy + Flooded: 1.3⨉Q, 1.35⨉V
+- Stormy + Rainy + Flooded + Eclipsed: 1.6⨉Q, 1.75⨉V
+- Eclipsed + Rainy: 1.2⨉Q, 1.35⨉V
+- Eclipsed + Flooded: 1.6⨉Q, 1.5⨉V
+- Eclipsed + Blackout: 1.5⨉Q, 1.65⨉V
 - ~~Foggy + Eclipsed: 1.6875⨉Q, 1.8375⨉V~~
