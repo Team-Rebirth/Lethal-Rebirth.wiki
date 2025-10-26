@@ -115,12 +115,13 @@ Cloudy to:
 - Stormy + Rainy: 75 (+45)
 
 Eclipsed to:
+- Eclipsed: 0 (-20)
 - Eclipsed + Rainy: 0 (-15)
 - Eclipsed + Flooded: 0 (-7)
 - Eclipsed + Blackout: 0 (-7)
 - Stomry + Rainy + Flooded + Eclipsed: 0 (-4)
 - Blackout: 60 (+20)
-- None: 258 (+13)
+- None: 278 (+33)
 
 ## Weather Multipliers
 
