@@ -1,6 +1,6 @@
-WeatherRegistry uses a weight based system to determine weather probabilities. To make it easier to overview and maintain we have decided to make sure that the maximum total weight when all weathers are weighted should be 1000, allowing us to work with percents with one decimal. A weight of 505 is equal to 50.5%.
+WeatherRegistry uses a weight based system to determine weather probabilities. To make it easier to overview and maintain we have decided to make sure that the maximum total weight when all weathers are weighted should be 1000, allowing us to work with percents with one decimal. A weight of 505 should be equal to 50.5%.
 
-Relational Weather Weights (weather-to-weather, moon-based weather weights) are also determined with this in mind.
+Relational Weather Weights and Moon Weather Weights are also determined with this in mind.
 
 Due to our [BetterFog Configuration](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog), which features seperate presets for eclipsed and foggy weathers, we have deactivated all weathers that either combine or transition in/out of these conditions to prevent errors in BetterFog's autosync option.
 
