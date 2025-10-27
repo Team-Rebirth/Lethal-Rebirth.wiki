@@ -85,8 +85,6 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 ## Relational Weather Weights
 
-Not yet implecemented
-
 - Cloudy has a heightened chance to become foggy, any rainy, any stormy, any flooded, and combinations involving them, reducing Forsaken.
 - Eclipsed condition can not go to another eclipsed condition, being more likely to go to None or Blackout.
 - If one weather condition of combined weathers happened, chance for a combination is slighty greater and other bad weathers are slighty decreased in exchange.
