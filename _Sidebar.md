@@ -20,7 +20,7 @@ Modpack Overview | Our Intention & Overview:
 - Incompatible Mods
 - [Denied Mods](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Denied-Mods) (WIP)
 
-Modpack Configuration | For Understanding & Contribution:
+Modpack Config | To Understand & Contribute:
 - Interiors: Interior weight system deep-dive.
 - [BetterFog](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog): Fog presets and how they work.
 - [Weather Registry](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/WeatherRegistry): Weather weight system deep-dive.
