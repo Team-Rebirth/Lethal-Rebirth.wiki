@@ -1,0 +1,1 @@
+This guide aims to introduce any collector-challenge interested players in playing Lethal Rebirth to all the changes made that are relevant for it.
