@@ -12,6 +12,20 @@ We also have WeatherTweaks installed, which adds weather uncertainty mechanics. 
 
 WeatherTweaks also adds some kind of difficulty multiplier, which we quite honestly do not yet understand and (presumably) disabled.
 
+### Combined Weather Toolkit
+
+This mod will be featued in versions past V2.0.0 and used to give combined weathers more flavor (replacing Rainy + Flooded with Heavy Rain for example).
+
+I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator for the toolkit, apologies here:
+
+> i had the misfortune of creating the tweaks
+>
+> i am sorry to everyone involved, including future me
+>
+> good luck
+>
+> Mrov, 2025-10-27 22:32 in [the Combined Weather Toolkits Discord Thread](https://discord.com/channels/1168655651455639582/1432472876237455572/1432482132357414933)
+
 ## Weather Weights
 
 - 1000 for all Weathers in Total
