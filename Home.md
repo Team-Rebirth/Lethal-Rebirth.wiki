@@ -20,6 +20,6 @@ In these pages you will be introduced to challenges common in the Lethal Company
 
 The Modpack pages are meant to provide a comprehensible and total overview over all gameplay changes and decision making processes behind this modpack, also providing the necessary insight for contribution, [discussion](https://github.com/Team-Rebirth/Lethal-Rebirth/discussions), or a like.
 
-### Configuration
+### The Configuration
 
 This category specifically is about the way we configured the biggest mods in Lethal Rebirth so that the systems we put in place can be understood and properly discussed.
