@@ -139,6 +139,16 @@ These multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a
 - `Q` = Quantity
 - `V` = Value
 
+Here are general ideas we had in mind for it:
+
+- You always get either more value or more scrap at any moon with a weather condition applied.
+   - They balance each other out if one is lowered to still provide an advantage.
+- Scrap value is primarily heightened when the interior is affected by the weather condition and potentially lowered if not.
+- Scrap quantity is primarily increased when the exterior is affected by the weather condition and potentially lowered if not.
+- Blackout weathers will have comparably low quantity multipliers with high value to make you engage more with the darkened interior.
+- Foggy weathers will have comparably low value multipliers but with high scrap amount to make you engage more with the foggy exterior.
+- Cloudy, while neutral, has a slight value increase as it increases the risk for a following bad weather.
+
 ### Neutral Weather Multipliers
 
 - None: 1⨉Q, 1⨉V
