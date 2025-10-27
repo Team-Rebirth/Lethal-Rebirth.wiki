@@ -1,5 +1,5 @@
 [Guides](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides) | Need to Know:
-- [For Everyone](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone): Fundamental changes, Equipment and all you need to figure stuff out yourself (including terminal + basic/pro tips!)
+- [For Everyone](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone)
 - For Terminal Guys
 - For Brutes
 - For Challenge-Runners
