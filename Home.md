@@ -2,4 +2,24 @@
 
 Welcome to the Lethal Rebirth Wiki! 
 
-As of now, this Wiki is entirely a work in progress. We have moved all documentation here. Soon this page will be updated to give a proper overview. Meanwhile, use the sidebar please! Thanks for checking \^-\^
+This wiki intents to aid both players and potential contributers to gain an understanding of this modpack, its purpose, and the ways you can help it develop.
+
+## The Guides
+
+These pages are intended to introduce new players to the new possibilities provided by Lethal Rebirth, only outlining the changes that matter to certain player groups and are not simply found out by booting up the game.
+
+→ Navigate to them per Sidebar!
+
+### The Challenges
+
+In these pages you will be introduced to challenges common in the Lethal Company community and all the changes Lethal Rebirth makes that matter for them.
+
+→ Navigate to them per Sidebar!
+
+## The Modpack
+
+The Modpack pages are meant to provide a comprehensible and total overview over all gameplay changes and decision making processes behind this modpack, also providing the necessary insight for contribution, [discussion](https://github.com/Team-Rebirth/Lethal-Rebirth/discussions), or a like.
+
+### Configuration
+
+This category specifically is about the way we configured the biggest mods in Lethal Rebirth so that the systems we put in place can be understood and properly discussed.
