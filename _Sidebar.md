@@ -1,13 +1,13 @@
 [Guides](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides) | Need to Know:
 - [For Everyone](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone): Fundamental changes, Equipment and all you need to figure stuff out yourself (including terminal + basic/pro tips!)
-- For the Terminal Guy: All a terminal guy/gal needs to know.
-- For the Brute: All a fighter needs to know.
+- For Terminal Guys: All a terminal guy/gal needs to know.
+- For Brutes: All a fighter needs to know.
 - For Challenge-Runners
 
 [Challenges](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges) | Guide to Challenges in LR:
-- For the Ironman
-- For the Collector
-- For the Speedrunners
+- For Ironman
+- For Collector
+- For Speedrunners
 
 [Modpack](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack) | Our Intention & Overview:
 - [Definition of Vanilla-like](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like)
