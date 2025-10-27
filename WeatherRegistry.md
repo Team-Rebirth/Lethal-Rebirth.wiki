@@ -105,14 +105,25 @@ Cloudy to:
 - Stormy + Rainy: 75 (+45)
 
 Eclipsed to:
+- None: 363 (+118)
+- Cloudy: 50 (-85)
 - Eclipsed: 0 (-20)
+- Blackout: 60 (+20)
 - Eclipsed + Rainy: 0 (-15)
 - Eclipsed + Flooded: 0 (-7)
 - Eclipsed + Blackout: 0 (-7)
-- Stomry + Rainy + Flooded + Eclipsed: 0 (-4)
-- Blackout: 60 (+20)
-- None: 363 (+118)
-- Cloudy: 50 (-85)
+- Stormy + Rainy + Flooded + Eclipsed: 0 (-4)
+
+Forsaken to:
+- None: 227 (-18)
+- Cloudy: 100 (-40)
+- Forsaken: 35 (+10)
+- Eclipsed: 30 (+10)
+- Blackout: 70 (+10)
+- Eclipsed + Rainy: 25 (+10)
+- Eclipsed + Flooded: 12 (+5)
+- Eclipsed + Blackout: 17 (+10)
+- Stormy + Rainy + Flooded + Eclipsed: 7 (+3)
 
 ## Moon Weather Weights
 
