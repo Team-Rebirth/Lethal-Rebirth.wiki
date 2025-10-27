@@ -5,9 +5,10 @@
 - For Challenge-Runners
 
 [Challenges](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges) | Guide to Challenges in LR:
-- [For Ironman](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman)
-- For Collector
-- For Speedrunners
+- [For Ironmen](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman)
+- [For Collectors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Collectors)
+- [For Speedrunners](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Speedrunners)
+- [For High-Quotas](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-High-Quotas)
 
 [Modpack](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack) | Our Intention & Overview:
 - [Definition of Vanilla-like](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like)
