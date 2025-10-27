@@ -1,6 +1,3 @@
-Guides (to be removed in a sec)
-* [Extended Terminal](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Extended-Terminal) (WIP)
-
 Guides | Need to Know:
 - [For Everyone](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone): Fundamental changes, Equipment and all you need to figure stuff out yourself (including terminal + basic/pro tips!)
 - For the Terminal Guy: All a terminal guy/gal needs to know.
