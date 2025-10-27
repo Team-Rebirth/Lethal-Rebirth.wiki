@@ -5,7 +5,7 @@
 - For Challenge-Runners (Missing)
 
 [Challenges](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges) | Guide to Challenges in LR:
-- [For Ironmen](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman) (Missing)
+- [For Ironmen](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman) (WIP)
 - [For Collectors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Collectors) (Missing)
 - [For Speedrunners](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Speedrunners) (Missing)
 - [For High-Quotas](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-High%E2%80%90Quotas) (Missing)
