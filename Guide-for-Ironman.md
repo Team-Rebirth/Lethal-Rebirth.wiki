@@ -1,0 +1,1 @@
+The ironman challenge in Lethal Company involved going to every single moon in this order: Experimentation, Assurance, Vow, Offense, March, Adamance, Rend, Dine, Titan, then Artifice and Embrion. It is extremely difficult solo because you CANNOT DIE AT ALL
