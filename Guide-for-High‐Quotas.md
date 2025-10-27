@@ -1,0 +1,1 @@
+This guide aims to introduce any pro players interested in playing Lethal Rebirth to all the changes made that are relevant for it.
