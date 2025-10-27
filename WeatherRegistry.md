@@ -92,7 +92,7 @@ Not yet implecemented
 - If one weather condition of combined weathers happened, chance for a combination is slighty greater and other bad weathers are slighty decreased in exchange.
 - Forsaken increases any Eclipsed/Blackout chance for next day, while Blackout increases the Forsaken chance.
 
-> The numbers in the brackets show how much the weather weight varies from the default weights.
+> ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
 Cloudy to:
 - None: 200 (-45)
@@ -124,7 +124,7 @@ Eclipsed to:
 - Offense & Assurance will have a lower any rainy chance, but a higher blackout, eclipsed, and hurricane. (Experimentation only has reduced rainy weathers)
 - Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
 
-> The numbers in the brackets show how much the weather weight varies from the default weights.
+> ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
 March:
 - None:
