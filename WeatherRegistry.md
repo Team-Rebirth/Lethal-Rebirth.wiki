@@ -93,8 +93,8 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
 Cloudy to:
-- None: 200 (-45)
-- Cloudy: 30 (-105)
+- None: 160 (-85)
+- Cloudy: 70 (-65)
 - Foggy: 70 (+10)
 - Rainy: 90 (+30)
 - Flooded: 50 (+10)
