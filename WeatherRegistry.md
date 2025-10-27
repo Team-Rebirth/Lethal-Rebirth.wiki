@@ -87,7 +87,6 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 - Cloudy has a heightened chance to become foggy, any rainy, any stormy, any flooded, and combinations involving them, reducing Forsaken.
 - Eclipsed condition can not go to another eclipsed condition, being more likely to go to None or Blackout.
-- If one weather condition of combined weathers happened, chance for a combination is slighty greater and other bad weathers are slighty decreased in exchange.
 - Forsaken increases any Eclipsed/Blackout chance for next day, while Blackout increases the Forsaken chance.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
@@ -118,8 +117,6 @@ Eclipsed to:
 ## Moon Weather Weights
 
 - March will have the any rainy weather weight increased and none decreased.
-- Vow & Adamance will have a slight increase in any rainy chance and cloudy & foggy chance increase.
-- Offense & Assurance will have a lower any rainy chance, but a higher blackout, eclipsed, and hurricane. (Experimentation only has reduced rainy weathers)
 - Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
