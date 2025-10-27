@@ -5,7 +5,7 @@
 - For Challenge-Runners
 
 [Challenges](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges) | Guide to Challenges in LR:
-- For Ironman
+- [For Ironman](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman)
 - For Collector
 - For Speedrunners
 
