@@ -1,6 +1,6 @@
 WeatherRegistry uses a weight based system to determine weather probabilities. To make it easier to overview and maintain we have decided to make sure that the maximum total weight when all weathers are weighted should be 1000, allowing us to work with percents with one decimal. A weight of 505 should be equal to 50.5%.
 
-Relational Weather Weights and Moon Weather Weights are also determined with this in mind.
+Relational Weather Weights and Moon Weather Weights are also determined with this in mind, though the combination of them gets a little messy and can not be streamlined effectively like this.
 
 Due to our [BetterFog Configuration](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog), which features seperate presets for eclipsed and foggy weathers, we have deactivated all weathers that either combine or transition in/out of these conditions to prevent errors in BetterFog's autosync option.
 
@@ -89,16 +89,10 @@ WeatherTweaks also adds some kind of difficulty multiplier, which we quite hones
 
 Not yet implecemented
 
+- Cloudy has a heightened chance to become foggy, any rainy, any stormy, any flooded, and combinations involving them, reducing Forsaken.
 - Eclipsed condition can not go to another eclipsed condition, being more likely to go to None or Blackout.
-- If one weather condition of combined weathers happened, chance for a combination is slighty greater.
-- Cloudy should have a high chance to become rainy, stormy, flooded or multiple. Works as an indicator for badness brewing. Reduces forsaken.
-- March will have the any rainy weather weight increased and none decreased.
-- Vow & Adamance will have a slight increase in any rainy chance and cloudy & foggy chance increase.
-- Offense & Assurance will have a lower any rainy chance, but a higher blackout, eclipsed, and hurricane. (Experimentation only has reduced rainy weathers)
-- Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
-- Forsaken increases any Eclipsed/Blackout chance for next day.
-
-### Relational Weather List
+- If one weather condition of combined weathers happened, chance for a combination is slighty greater and other bad weathers are slighty decreased in exchange.
+- Forsaken increases any Eclipsed/Blackout chance for next day, while Blackout increases the Forsaken chance.
 
 The numbers in the brackets show how much the weather weight varies from the default weights.
 
@@ -106,12 +100,13 @@ Cloudy to:
 - None: 200 (-45)
 - Cloudy: 30 (-105)
 - Foggy: 70 (+10)
-- Rainy: 85 (+25)
-- Flooded: 45 (+5)
+- Rainy: 90 (+30)
+- Flooded: 50 (+10)
 - Stormy: 65 (+30)
+- Forsaken: 5 (-20)
 - Foggy + Rainy: 30 (+15)
 - Foggy + Flooded: 25 (+10)
-- Rainy + Flooded: 25 (+10)
+- Rainy + Flooded: 30 (+15)
 - Stormy + Rainy: 75 (+45)
 
 Eclipsed to:
@@ -123,6 +118,13 @@ Eclipsed to:
 - Blackout: 60 (+20)
 - None: 363 (+118)
 - Cloudy: 50 (-85)
+
+## Moon Weather Weights
+
+- March will have the any rainy weather weight increased and none decreased.
+- Vow & Adamance will have a slight increase in any rainy chance and cloudy & foggy chance increase.
+- Offense & Assurance will have a lower any rainy chance, but a higher blackout, eclipsed, and hurricane. (Experimentation only has reduced rainy weathers)
+- Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
 
 ## Weather Multipliers
 
