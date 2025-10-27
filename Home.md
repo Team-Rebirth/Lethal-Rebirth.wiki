@@ -1,5 +1,8 @@
 # The Wiki
 
+[![GitHub](https://img.shields.io/badge/GitHub-%20-FFFFFF?style=for-the-badge)](https://github.com/Team-Rebirth/Lethal-Rebirth)
+[![Thunderstore](https://img.shields.io/badge/Thunderstore-%20-229EC6?style=for-the-badge)](https://thunderstore.io/c/lethal-company/p/Rebirth/Lethal_Rebirth/)
+
 Welcome to the Lethal Rebirth Wiki! 
 
 This wiki intents to aid both players and potential contributers to gain an understanding of this modpack, its purpose, and the ways you can help it develop.
