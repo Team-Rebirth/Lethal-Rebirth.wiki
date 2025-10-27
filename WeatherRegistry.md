@@ -4,6 +4,8 @@ Relational Weather Weights and Moon Weather Weights are also determined with thi
 
 Due to our [BetterFog Configuration](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog), which features seperate presets for eclipsed and foggy weathers, we have deactivated all weathers that either combine or transition in/out of these conditions to prevent errors in BetterFog's autosync option.
 
+> ℹ️ We have deactivated crossed-out weather conditions throughout this document.
+
 ## WeatherTweaks
 
 We also have WeatherTweaks installed, which adds weather uncertainty mechanics. `Foggy?` for example has a 67% chance to be foggy and a 33% chance to be something else. `Foggy/Blackout` would be a 50/50 change for either weather but we have disabled this uncertainty mechanic due to it being rather unintuitive. Lastly, it can display `[UNKNOWN]` which simply withholds the chosen weather from you.
@@ -11,10 +13,6 @@ We also have WeatherTweaks installed, which adds weather uncertainty mechanics. 
 WeatherTweaks also adds some kind of difficulty multiplier, which we quite honestly do not yet understand and (presumably) disabled.
 
 ## Weather Weights
-
-> ℹ️ We have deactivated crossed-out conditions.
-
-### Weather Types
 
 - 1000 for all Weathers in Total
 
@@ -94,7 +92,7 @@ Not yet implecemented
 - If one weather condition of combined weathers happened, chance for a combination is slighty greater and other bad weathers are slighty decreased in exchange.
 - Forsaken increases any Eclipsed/Blackout chance for next day, while Blackout increases the Forsaken chance.
 
-The numbers in the brackets show how much the weather weight varies from the default weights.
+> The numbers in the brackets show how much the weather weight varies from the default weights.
 
 Cloudy to:
 - None: 200 (-45)
@@ -125,6 +123,14 @@ Eclipsed to:
 - Vow & Adamance will have a slight increase in any rainy chance and cloudy & foggy chance increase.
 - Offense & Assurance will have a lower any rainy chance, but a higher blackout, eclipsed, and hurricane. (Experimentation only has reduced rainy weathers)
 - Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
+
+> The numbers in the brackets show how much the weather weight varies from the default weights.
+
+March:
+- None:
+- Cloudy:
+- Rainy:
+- Rainy + Stormy:
 
 ## Weather Multipliers
 
