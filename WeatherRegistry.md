@@ -165,7 +165,7 @@ Here are general ideas we had in mind for it:
 - Blackout: 0.7⨉Q, 1.6⨉V
 - Hurricane: 1.2⨉Q, 1⨉V
 - Forsaken: 0.9⨉Q, 1.3⨉V
-_ ~~Hallowed: 1⨉Q, 1⨉V~~
+- ~~Hallowed: 1⨉Q, 1⨉V~~
 
 ### Transitional Weather Multipliers
 
