@@ -24,7 +24,7 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 >
 > good luck
 >
-> [mrov](https://thunderstore.io/c/lethal-company/p/mrov/), 2025-10-27 22:32 in [the Combined Weather Toolkits Discord Thread](https://discord.com/channels/1168655651455639582/1432472876237455572/1432482132357414933)
+> [mrov](https://thunderstore.io/c/lethal-company/p/mrov/), 2025-10-27 22:32 in [the Combined Weather Toolkit's Discord Thread](https://discord.com/channels/1168655651455639582/1432472876237455572/1432482132357414933)
 
 ## Weather Weights
 
