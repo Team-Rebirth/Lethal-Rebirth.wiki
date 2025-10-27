@@ -13,7 +13,7 @@ Challenges | Guide to Challenges in LR:
 - For the Speedrunners
 
 Modpack Overview | Our Intention & Overview:
-- Definition of Vanilla-like
+- [Definition of Vanilla-like](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like)
 - [Mods & Features List](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features)
 - [Recommended Mods](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods) (WIP)
 - Incompatible Mods
