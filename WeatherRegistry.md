@@ -10,7 +10,7 @@ Due to our [BetterFog Configuration](https://github.com/Team-Rebirth/Lethal-Rebi
 
 We also have WeatherTweaks installed, which adds weather uncertainty mechanics. `Foggy?` for example has a 67% chance to be foggy and a 33% chance to be something else. `Foggy/Blackout` would be a 50/50 change for either weather but we have disabled this uncertainty mechanic due to it being rather unintuitive and too certain to fulfill its purpose. Lastly, it can display `[UNKNOWN]` which simply withholds the chosen weather from you.
 
-WeatherTweaks also adds some kind of difficulty multiplier, which we quite honestly do not yet understand and (presumably) disabled.
+WeatherTweaks' difficulty multipliers have been disabled for better overview and control.
 
 ### Combined Weather Toolkit
 
