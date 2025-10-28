@@ -2,7 +2,7 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone">For Everyone</a> (WIP)</li>
-    <li>For Terminal Guys (Missing)</li>
+    <li>For Ship Guys/Gals (Missing)</li>
     <li>For Brutes (Missing)</li>
     <li>For Challenge-Runners (Missing)</li>
   </ul>
