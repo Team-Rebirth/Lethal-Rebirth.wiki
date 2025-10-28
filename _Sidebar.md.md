@@ -8,7 +8,6 @@
     <li>For Brutes (Missing)</li>
     <li>For Challenge-Runners (Missing)</li>
   </ul>
-  <hr/>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges">Challenges</a></strong> — Guide to Challenges in LR
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman">For Ironmen</a> (WIP)</li>
@@ -16,7 +15,6 @@
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Speedrunners">For Speedrunners</a> (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-High%E2%80%90Quotas">For High-Quotas</a> (Missing)</li>
   </ul>
-  <hr/>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack">Modpack</a></strong> — Our Intention &amp; Overview
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like">Definition of Vanilla-like</a></li>
@@ -25,7 +23,6 @@
     <li>Incompatible Mods (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Denied-Mods">Denied Mods</a> (WIP)</li>
   </ul>
-  <hr/>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (Missing)</li>
