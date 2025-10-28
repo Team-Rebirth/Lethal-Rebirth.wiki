@@ -4,7 +4,9 @@ Relational Weather Weights and Moon Weather Weights are also determined with thi
 
 Due to our [BetterFog Configuration](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog), which features seperate presets for eclipsed and foggy weathers, we have deactivated all weathers that either combine or transition in/out of these conditions to prevent errors in BetterFog's autosync option.
 
-> ℹ️ We have deactivated crossed-out weather conditions throughout this document.
+> ℹ️ We have deactivated/blacklisted crossed-out weather conditions throughout this document.
+
+If you are unfamiliar with the vanilla weather system, read [here about the weather types](https://lethal.miraheze.org/wiki/Weather) or look [here for the weather distribution](https://lethal.miraheze.org/wiki/Moons).
 
 ## WeatherTweaks
 
