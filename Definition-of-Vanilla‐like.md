@@ -1,6 +1,6 @@
 In the following we intend to better explain the thought processes and decision making in our modpack.
 
-## Definition
+## General & Aesthetics
 
 When we say that we are making and maintaining a vanilla-like modpack we mean the following;
 - All modded content links back to the vanilla game by expanding upon or modifying ideas provided and contained by the vanilla game.
@@ -13,3 +13,5 @@ When we say that we are making and maintaining a vanilla-like modpack we mean th
 - This is also the reason Lethal Casino and other recommended mods are not included but must be obtained seperately; They change the feeling of vanilla and thus do not belong here. We are free to expand the list of recommended mods though!
 - This includes the overhaul of the inventory and HUD elements.
 - This includes the lategame upgrades which expand on the idea of ship and equipment upgrades. We deliberately picked and chose which upgrades to have available.
+
+## Mechanics
