@@ -1,5 +1,3 @@
-<!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD041 -->
 <nav>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
   <ul>
