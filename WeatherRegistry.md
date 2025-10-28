@@ -119,18 +119,18 @@ Cloudy to:
 - Stormy + Rainy: 75 (+45)
 
 Eclipsed to:
-- None: 363 (+118)
+- None: 378 (+133)
 - Cloudy: 50 (-85)
 - Eclipsed: 0 (-20)
 - Blackout: 60 (+20)
+- Forsaken: 10 (-15)
 - Eclipsed + Rainy: 0 (-15)
 - Eclipsed + Flooded: 0 (-7)
 - Eclipsed + Blackout: 0 (-7)
 - Stormy + Rainy + Flooded + Eclipsed: 0 (-4)
 
 Forsaken to:
-- None: 227 (-18)
-- Cloudy: 100 (-40)
+- None: 187 (-58)
 - Forsaken: 35 (+10)
 - Eclipsed: 30 (+10)
 - Blackout: 70 (+10)
@@ -143,36 +143,65 @@ Forsaken to:
 
 We configured the weather to mostly match vanilla, also blacklisting some weathers for some moons and adjusting weights of weather to fit with difficulty, lore, and atmosphere.
 
-### Moon Weather Blacklists
+Relational Weather weights only leads to underweight (<1000 total) or overweight (>1000 total) when the moon based weather modifies weathers not affected and thus not accounted for by the relation weather weights. Thus Rend, Titan, and Embrion currently have less easily readable weather chances. **(Don't mind me going crazy trying to figure this stuff out below)** 
 
-Rend:
-- Any Rainy
-- Any Flooded
+Crossed out weathers have been blacklisted.
 
-Titan:
-- Any Rainy
-- Any Flooded
-
-Embrion:
-- Any Rainy
-- Any Flooded
-
-### Moon Weather Weights
-
-- March will have the any rainy weather weight increased and none decreased.
+- March has a higher chance for cloudy, rainy and rainy + stormy weather and blacklisted Forsaken.
 - The Blizzard planets (Rend, Dine, Titan, Artifice) have higher cloudy and lower none weights.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
 March:
-- None:
-- Cloudy:
-- Rainy:
-- Rainy + Stormy:
+- None: 0 (-245)
+- Cloudy: 410 (+270)
+- ~~Forsaken~~ (-25)
 
-Rend, Dine, Titan, Artifice:
+Dine, Artifice:
 - None: 185 (-60)
 - Cloudy: 200 (+60)
+
+Rend, Titan:
+- None: 185 (-60)
+- Cloudy: 200 (+60)
+- ~~Any Rainy~~ (-176)
+- ~~Any Flooded~~ (-83)
+- Blacklist Overlap (+4+4+18 = +23)
+
+w2w Rend, Titan
+Cloudy:
+- None: 160 (-85)
+- Cloudy: 70 (-65)
+- Foggy: 70 (+10)
+- ~~Rainy: 90~~ (-90)
+- ~~Flooded: 50~~ (-50)
+- Stormy: 65 (+30)
+- Forsaken: 5 (-20)
+- ~~Foggy + Rainy: 30~~ (-30)
+- ~~Foggy + Flooded: 25~~ (-25)
+- ~~Rainy + Flooded: 30~~ (-30)
+- ~~Stormy + Rainy: 75~~ (-75)
+300 Weight lost with filter
+
+Embrion
+- None: 245 (-0)
+- ~~Cloudy: 140~~ (-140)
+- ~~Any Rainy~~ (-176)
+- ~~Any Flooded~~ (-83)
+- ~~Any Stormy~~ (-171)
+- ~~Any Hurricane~~ (-60)
+- Blacklist Overlap (+4+4+18+5+8+30+40 = +106)
+
+w2w Embrion
+Forsaken:
+- None: 187 (-58)
+- Forsaken: 35 (+10)
+- Eclipsed: 30 (+10)
+- Blackout: 70 (+10)
+- ~~Eclipsed + Rainy: 25~~ (-25)
+- ~~Eclipsed + Flooded: 12~~ (-12)
+- Eclipsed + Blackout: 17 (+10)
+- ~~Stormy + Rainy + Flooded + Eclipsed: 7~~ (-7)
 
 ## Weather Multipliers
 
