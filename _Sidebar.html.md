@@ -2,9 +2,9 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone">For Everyone</a> (WIP)</li>
-    <li>For Ship Guys/Gals (Missing)</li>
-    <li>For Brutes (Missing)</li>
-    <li>For Challenge-Runners (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ship-People">For Ship People (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Brutes">For Brutes (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Challenge%E2%80%90Runners">For Challenge-Runners (Missing)</li>
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges">Challenges</a></strong> — Guide to Challenges in LR
   <ul>
@@ -18,7 +18,8 @@
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like">Definition of Vanilla-like</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a> (WIP)</li>
-    <li>Incompatible Mods (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Compatible-Mods">Compatible Mods</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Incompatible-Mods">Incompatible Mods</a> (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Denied-Mods">Denied Mods</a> (WIP)</li>
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
