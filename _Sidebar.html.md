@@ -16,7 +16,7 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack">Modpack</a></strong> — Our Intention &amp; Overview
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like">Definition of Vanilla-like</a></li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Operation-Rebirth-Contract">Operation Rebirth Contract (Lore)</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Operation-Rebirth-Contract">Operation Rebirth Contract (Lore)</a> (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Compatible-Mods">Compatible Mods</a> (Missing)</li>
