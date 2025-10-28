@@ -1,0 +1,36 @@
+<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD041 -->
+<nav>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
+  <ul>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone">For Everyone</a> (WIP)</li>
+    <li>For Terminal Guys (Missing)</li>
+    <li>For Brutes (Missing)</li>
+    <li>For Challenge-Runners (Missing)</li>
+  </ul>
+  <hr/>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges">Challenges</a></strong> — Guide to Challenges in LR
+  <ul>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman">For Ironmen</a> (WIP)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Collectors">For Collectors</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Speedrunners">For Speedrunners</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-High%E2%80%90Quotas">For High-Quotas</a> (Missing)</li>
+  </ul>
+  <hr/>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack">Modpack</a></strong> — Our Intention &amp; Overview
+  <ul>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like">Definition of Vanilla-like</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a> (WIP)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a> (WIP)</li>
+    <li>Incompatible Mods (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Denied-Mods">Denied Mods</a> (WIP)</li>
+  </ul>
+  <hr/>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
+  <ul>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">BetterFog</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/WeatherRegistry">Weather Registry</a> (WIP)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
+  </ul>
+</nav>
