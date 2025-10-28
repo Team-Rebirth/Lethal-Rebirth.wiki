@@ -139,10 +139,28 @@ Forsaken to:
 - Eclipsed + Blackout: 17 (+10)
 - Stormy + Rainy + Flooded + Eclipsed: 7 (+3)
 
-## Moon Weather Weights
+## Moon Based Weather
+
+We configured the weather to mostly match vanilla, also blacklisting some weathers for some moons and adjusting weights of weather to fit with difficulty, lore, and atmosphere.
+
+### Moon Weather Blacklists
+
+Rend:
+- Any Rainy
+- Any Flooded
+
+Titan:
+- Any Rainy
+- Any Flooded
+
+Embrion:
+- Any Rainy
+- Any Flooded
+
+### Moon Weather Weights
 
 - March will have the any rainy weather weight increased and none decreased.
-- Cloudy substitution for Rend, Dine, Titan, and Artifice in exchange for a slight increase in any stormy/flooded/blackout weathers.
+- The Blizzard planets (Rend, Dine, Titan, Artifice) have higher cloudy and lower none weights.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
@@ -151,6 +169,10 @@ March:
 - Cloudy:
 - Rainy:
 - Rainy + Stormy:
+
+Rend, Dine, Titan, Artifice:
+- None: 185 (-60)
+- Cloudy: 200 (+60)
 
 ## Weather Multipliers
 
