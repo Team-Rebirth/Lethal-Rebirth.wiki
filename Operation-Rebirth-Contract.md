@@ -1,3 +1,5 @@
+https://lethal.miraheze.org/wiki/Sigurd_Logs
+
 > ## Promotion Announcement
 >
 > Congratulations, Contractor.
