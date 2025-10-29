@@ -1,0 +1,1 @@
+The only notably incompatible mod thus far is [LethalCompanyVR by DaXcess](https://thunderstore.io/c/lethal-company/p/DaXcess/LethalCompanyVR/) due to [CruiserImproved's](https://thunderstore.io/c/lethal-company/p/DiggC/CruiserImproved/) compatibility features not being up to date, breaking LC VR.
