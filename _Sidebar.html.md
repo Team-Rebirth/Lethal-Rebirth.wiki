@@ -32,6 +32,6 @@
   </ul>
   <strong>External Resources</strong>
   <ul>
-    <li><a href="https://lethal.miraheze.org/wiki/">Lethal Company Wiki (miraheze.org)</a></li>
+    <li><a title="lethal.miraheze.org/wiki" href="https://lethal.miraheze.org/wiki/">Lethal Company Wiki (miraheze.org)</a></li>
   </ul>
 </nav>
