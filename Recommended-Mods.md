@@ -4,9 +4,9 @@ These mods are those that we found to work and may improve the experience in way
 
 These are the mods we and our friends tend to play with privately.
 
-- [LethalCasino by mrgrm7](https://thunderstore.io/c/lethal-company/p/mrgrm7/LethalCasino/): Gamble and go figure.
+- [LethalCasino by mrgrm7](https://thunderstore.io/c/lethal-company/p/mrgrm7/LethalCasino/): Gamble and go figure. (Needed by all)
 - [RemadeJesterMusic by DxL](https://thunderstore.io/c/lethal-company/p/DxL/RemadeJesterMusic/): Enjoy [Piano Vampire's Jester Remix](https://www.youtube.com/watch?v=NH_D8QwyovU)! A new kind of stress.
-- [ShatteredTheme by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/ShatteredTheme/): Sick of the original menu theme music? Try this!
+- [ShatteredTheme by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/ShatteredTheme/): Sick of the original menu theme music? Try this! (Clientside)
   - Song by IsAmDead/IsAmMonkes
 
 ## Accessibility & Preference
