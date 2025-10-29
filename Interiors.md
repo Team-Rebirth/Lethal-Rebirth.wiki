@@ -19,6 +19,8 @@ Here a list of all interiors and their weights across moons.
 - [Modded:Wesley] Rubber Rooms ()
 - [Modded:Wesley] Grand Amory ()
 - [Modded:Wesley] Expanded Mineshaft (Level3FlowButCooler)
+- [Modded:Wesley] Art Gallery ()
+- [Modded:Wesley] Atlantean Citadel ()
 
 ## Interior Weights
 
@@ -42,3 +44,5 @@ Moon:
 - Rubber Rooms:
 - Grand Amory:
 - Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
