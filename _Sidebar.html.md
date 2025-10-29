@@ -25,6 +25,7 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
   <ul>
+    <li><a title="Detail about HUD customization" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/LethalHUD">Lethal HUD</a> (WIP)</li>
     <li><a title="Complete detail about the weights of featured Interiors" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (WIP)</li>
     <li><a title="Complete technical detail of our fog preset" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">Fog Presets</a></li>
     <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks">Weathers</a> (WIP)</li>
