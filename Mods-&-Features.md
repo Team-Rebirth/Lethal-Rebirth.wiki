@@ -2,6 +2,7 @@ Welcome to the Mods & Feature overview!
 
 This page consists of a list of mods contained in Lethal Rebirth and how they tweak the game. As it is the focus to effectively convey alterations to the gameplay there may be mods that are featured in more than one category as mods like ButteRyBalance by ButteryStancakes influence many more categories than just one. For such cases there will often also be a seperate page featured which gives a proper overview of what was done with them.
 
+## List of Contents
 
 1. [Ship](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#ship)
    1. [Terminal](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#terminal)
