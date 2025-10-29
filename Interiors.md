@@ -7,19 +7,38 @@ Here a list of all interiors and their weights across moons.
 - [Vanilla] Facility (Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits)
 - [Vanilla] Haunted Mansion (Level2Flow)
 - [Vanilla] Mineshaft (Level3Flow)
-- [Modded:Wesley] Fractured Complext ()
+- [Modded:Beanie] DeepcoreMines ()
 - [Modded:Piggy] LC Office ()
 - [Modded:Generic] Tower ()
 - [Modded:Generic] Storehouse ()
+- [Modded:Generic] Liminal Facility ()
+- [Modded:Wesley] Fractured Complext ()
 - [Modded:Wesley] Toy Store ()
 - [Modded:Wesley] Greenhouse ()
-- [Modded:Generic] Spooky Manor ()
+- [Modded:Wesley] Spooky Manor ()
 - [Modded:Wesley] Rubber Rooms ()
-- [Modded:Generic] Liminal Facility ()
-- [Modded:Beanie] DeepcoreMines ()
-- [Modded:Wesley] Expanded Mineshaft (Level3FlowButCooler)
 - [Modded:Wesley] Grand Amory ()
+- [Modded:Wesley] Expanded Mineshaft (Level3FlowButCooler)
 
 ## Interior Weights
 
 No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 1000 weight for each moon to be able to fine-tune their chances.
+
+The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded & improved variant to be active.
+
+Moon:
+- Facility:
+- Haunted Mansion:
+- Mineshaft: 0
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
