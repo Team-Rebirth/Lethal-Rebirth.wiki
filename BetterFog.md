@@ -29,6 +29,6 @@ It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Din
 | `(Foggy) Blizzard` | For Rend & Dine. | 975 (980) | r=2.5,g=2.5,b=3 |
 | `(Foggy) Titan` | For Titan. | 925 (965) | r=0.7,g=0.9,b=1.1 |
 | `(Foggy) Artifice` | For Artifice. | 875 (975) | r==1,g=0.5,b=0.25 |
-| `Eclipsed` | For `Eclipsed` on all **non-blizzard moons.** | | |
-| `Eclipsed Blizzard` | For `Eclipsed` on all **blizzard moons.** | | |
-| `Eclipsed Artifice` | For `Eclipsed` on Artifice. | | |
+| `Eclipsed (Blizzard)` | For `Eclipsed` on all **non-blizzard moons (/blizzard moons).** | 900 (970) | r=0.19,g=0.05,b=0 |
+| `Eclipsed Experimentaion` | For `Eclipsed` on Experimentation. | WIP | WIP |
+| `Eclipsed Artifice` | For `Eclipsed` on Artifice. | WIP | WIP |
