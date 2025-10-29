@@ -14,16 +14,28 @@ We took an approach of almost completely neglecting the weather fog density mult
 
 - None: 1
 - ~~DustClouds: 1~~
-- Foggy: 1 (Using presets instead)
+- Foggy: 1 (Unique Preset)
 - Rainy: 1.001
 - Flooded: 1.001
 - Stormy: 1.002
-- Eclipsed: 1 (Using presets instead)
+- Eclipsed: 1 (Unique Preset)
 
 #### Moon Scaling
 
 Moon scaling (moon-based fog density multipliers) is also less relevant here but the primary distinction for moons using the same preset. Thus, for example, Assurance and Offense (which share the "Dust" preset with Embrion) have different moon scales, which leads to offense being quite a bit less foggy in comparison to Assurance.
 
+- Gordion/Company: 1
+- Experimentation: 1 (Unique Preset)
+- Assurance: 1.02
+- Vow: 1.143
+- Offense: 0.92
+- March: 1.05
+- Adamance: 1.09
+- Rend: 1.017
+- Dine: 0.985
+- Titan: 1 (Unique Preset)
+- Artifice: 1 (Unique Preset)
+- Embrion: 1.1
 
 ### The Presets
 
