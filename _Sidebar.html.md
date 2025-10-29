@@ -30,7 +30,8 @@
     <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks">Weather</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
   </ul>
-  <strong>Resources</strong>
+  <strong>External Resources</strong>
   <ul>
     <li><a href="https://lethal.miraheze.org/wiki/">Lethal Company Wiki (miraheze.org)</a></li>
+  </ul>
 </nav>
