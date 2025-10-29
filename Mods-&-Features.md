@@ -5,11 +5,13 @@ HUGE WIP & OVERHAUL ONGOING RN
 This page consists of a list of mods contained in Lethal Rebirth and how they tweak the game. As it is the focus to effectively convey alterations to the gameplay there may be mods that are featured in more than one category as mods like ButteRyBalance by ButteryStancakes influence many more categories than just one. For such cases there will often also be a seperate page featured which gives a proper overview of what was done with them.
 
 1. [Major Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-   1. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
-   2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
-   3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-   4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-   5. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
+   1. [Ship](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#ship)
+   2. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
+   3. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
+   4. [Weathers](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#weathers)
+   5. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+   6. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+   7. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
 2. [Minor Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#minor-features)
    1. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
    2. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
@@ -26,24 +28,32 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 
 → If you are curious which features came in with what version, feel free to check our [Changelog](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md)!
 
+## Unsorted (Temporary)
+
 ## Major Features
 
 These are features that anyone playing the modpack will notice, which affect the gameplay and the way you perceive or interact with the game.
+
+### Ship
+
+- [DarmuhsTerminalStuff by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/darmuhsTerminalStuff/): Overhauls and extends the functionality of the Terminal.
+- [Extend_Deadline by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Extend_Deadline/): Adds the option to extend the days until the deadline using credits.
+- [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Suit saver, added ship screens, bug patches, scan nodes for equipment, and more.
+- [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
 
 ### Moons
 
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Different moon & weather-dependent fog presets and similar. [Set-up Details, here](docs/BetterFog.md).
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Cave & manor fake window variants.
-- [DarmuhsTerminalStuff by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/darmuhsTerminalStuff/): Overhauls and extends the functionality of the Terminal.
-- [Extend_Deadline by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Extend_Deadline/): Adds the option to extend the days until the deadline using credits.
-- [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Suit saver, added ship screens, bug patches, scan nodes for equipment, and more.
-- [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
-- [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
-- [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
+
 - [OpenBodyCams by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/OpenBodyCams/): You can now stalk your friends' doings in more detail :3
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
 - [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, proper blackouts on Apparatus removal, and proper hazard deactivation signals.
+
+### Weathers
+
+### Interiors
 
 ### Enemies
 
