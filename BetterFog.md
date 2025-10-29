@@ -18,7 +18,7 @@ All presets are made with one, or a few, moons in mind. As we do not utilize wea
 
 For each preset like `Dust` there is a Foggy equivalent like `Foggy Dust`.
 
-It also has to be acknowledged that on the snowy moons, like Rend & Dine, there is a blizzard-like fog-condition, which kind of cycles between more and less density; Just like a blizzard when the wind blows at full strength and shortly calms only to be followed by another blow.
+It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Dine, there is a blizzard-like fog-condition, which kind of cycles between more and less density; Just like a blizzard when the wind blows at full strength and shortly calms only to be followed by another blow.
 
 | Preset Name | Where | Density | Hue |
 |---|---|---|---|
@@ -26,7 +26,7 @@ It also has to be acknowledged that on the snowy moons, like Rend & Dine, there 
 | `(Foggy) Dust` | For Assurance, Offense, and Embrion. | | |
 | `(Foggy) Forest` | For Vow & March. | | |
 | `(Foggy) Adamance` | For Adamance. | | |
-| `(Foggy) Snow` | For Rend & Dine. | | |
+| `(Foggy) Blizzard` | For Rend & Dine. | | |
 | `(Foggy) Titan` | For Titan. | | |
 | `(Foggy) Artifice` | For Artifice. | | |
 | `Eclipsed` | For `Eclipsed` on all **non-blizzard moons.** | | |
