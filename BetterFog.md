@@ -32,3 +32,12 @@ It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Din
 | `Eclipsed (Blizzard)` | For `Eclipsed` on all **non-blizzard moons (/blizzard moons).** | 900 (970) | r=0.19,g=0.05,b=0 |
 | `Eclipsed Experimentaion` | For `Eclipsed` on Experimentation. | WIP | WIP |
 | `Eclipsed Artifice` | For `Eclipsed` on Artifice. | WIP | WIP |
+
+#### Standard Presets
+
+We have maintained the 4 main standard presets Better Fog adds. We do not use them though.
+
+| Preset Name | Where | Density | Hue |
+|---|---|---|---|
+| (Foggy/Misty) Default | Unused. | 735 (870/620) | r=0.19,g=0.28,b=0.37 |
+| Mist | Unused. | 0 | r=1,g=1,b=1 |
