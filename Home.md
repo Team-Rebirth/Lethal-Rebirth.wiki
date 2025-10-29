@@ -7,7 +7,7 @@ Welcome to the Lethal Rebirth Wiki!
 
 This wiki intents to aid both players and potential contributers to gain an understanding of this modpack, its purpose, and the ways you can help it develop.
 
-> You are also welcome to check out our [discussions](https://github.com/Team-Rebirth/Lethal-Rebirth/discussions)!
+> You are also welcome to check out our [discussions](https://github.com/Team-Rebirth/Lethal-Rebirth/discussions) or suggest changes to this Wiki!
 >
 > In case you do, [please mind our Code of Conduct](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CODE_OF_CONDUCT.md).
 
