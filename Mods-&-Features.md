@@ -19,7 +19,7 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
 6. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
 7. [Performance](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#performance)
 8. [Fixes](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#fixes)
-9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features# ddf)
+9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#libraries--apis)
 
 All other dependencies, such as libraries or APIs, are not featured on this list as it serves to also show all the implemented features.
 
