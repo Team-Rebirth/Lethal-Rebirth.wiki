@@ -4,7 +4,6 @@ This is a list of a lot of mods we have actively denied in the past and the reas
 |---|---|
 |[Full_Darkness](https://thunderstore.io/c/lethal-company/p/IntegrityChaos/Full_Darkness/)|Make flashlights a necessity, which frankly sucks as they should remain a choice you make to make navigation more comfortable. Especially bad with the inclusion of apparatus/weather blackouts.|
 |[HotbarPlus](https://thunderstore.io/c/lethal-company/p/FlipMods/HotbarPlus/)|More slots break the dynamic of the limited capacity (which is already influenced enough by reserved utility slots)|
-|[InsanityRemastered](https://github.com/Toimis/InsanityRemastered)|Too harsh of a penalty on solo player or team splitting strategies with over-the-top depiction of insanity.|
-|[Oxygen](https://thunderstore.io/c/lethal-company/p/consequential/Oxygen/)|Awesome idea yet far removed from vanilla and too infringing on the gameplay loop.|
+|[Oxygen](https://thunderstore.io/c/lethal-company/p/consequential/Oxygen/)|Intriguing idea yet far removed from vanilla and too infringing on the gameplay loop.|
 |[QuotaOverhaul](https://thunderstore.io/c/lethal-company/p/LuciusofLegend/QuotaOverhaul/)|1st of all, needlessly complex for our purposes. 2nd of all, we have no intention to change the way quotas are calculated as the vanilla way works well enough. We wish to work around that.|
-|[StopBeesOpeningDoors](https://thunderstore.io/c/lethal-company/p/necrowing/StopBeesOpeningDoors/)|Too strong as a  "counter"-play option.|
+|[StopBeesOpeningDoors](https://thunderstore.io/c/lethal-company/p/necrowing/StopBeesOpeningDoors/)|Too strong as a  "counter"-play option, disabling the threat and penalty from killing Butlers entirely.|
