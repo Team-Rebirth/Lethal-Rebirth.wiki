@@ -1,4 +1,24 @@
-Here is a list of every **gameplay-relevant mod** in this modpack, sorted into [feature mods](#major-features), [QoL/minor feature mods](#minor-features), and [patch mods](#patch-mods).
+Welcome to the Mods & Feature overview!
+
+HUGE WIP & OVERHAUL ONGOING RN
+
+Here we have lists of 
+
+1. [Major Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+  1. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
+  2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
+  3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+  4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+  5. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
+2. [Minor Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#minor-features)
+  1. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
+  2. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
+  3. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
+
+- [Patches]
+- [Fixes]
+- [Libraries & APIs]?
+
 All other dependencies, such as libraries or APIs, are not featured on this list as it serves to also show all the implemented features.
 
 > The descriptions of the mods on this list describe the way they are used/configured for this modpack.
@@ -7,6 +27,10 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 → If you are curious which features came in with what version, feel free to check our [Changelog](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md)!
 
 ## Major Features
+
+These are features that anyone playing the modpack will notice, which affect the gameplay and the way you perceive or interact with the game.
+
+### Moons
 
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Different moon & weather-dependent fog presets and similar. [Set-up Details, here](docs/BetterFog.md).
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Cave & manor fake window variants.
