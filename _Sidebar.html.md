@@ -2,9 +2,9 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
   <ul>
     <li><a title="A guide to the fundamentals of LR" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone">For Everyone</a> (WIP)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ship-People">For Ship People (Missing)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Brutes">For Brutes (Missing)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Challenge%E2%80%90Runners">For Challenge-Runners (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ship-People">For Ship People</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Brutes">For Brutes</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Challenge%E2%80%90Runners">For Challenge-Runners</a> (Missing)</li>
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges">Challenges</a></strong> — Guide to Challenges in LR
   <ul>
