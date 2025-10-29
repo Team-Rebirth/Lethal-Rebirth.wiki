@@ -2,7 +2,7 @@ Welcome to the Mods & Feature overview!
 
 HUGE WIP & OVERHAUL ONGOING RN
 
-Here we have lists of 
+This page consists of a list of mods contained in Lethal Rebirth and how they tweak the game. As it is the focus to effectively convey alterations to the gameplay there may be mods that are featured in more than one category as mods like ButteRyBalance by ButteryStancakes influence many more categories than just one. For such cases there will often also be a seperate page featured which gives a proper overview of what was done with them.
 
 1. [Major Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
    1. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
@@ -39,8 +39,6 @@ These are features that anyone playing the modpack will notice, which affect the
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Suit saver, added ship screens, bug patches, scan nodes for equipment, and more.
 - [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
 - [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
-- [Mirage](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/): Makes **Masked look like you and use audio clips of your voice** (which are only temporarily saved).
-- [MirageRevive](https://thunderstore.io/c/lethal-company/p/qwbarch/MirageRevive/): Adds a small chance for players to revive as a Mirage (Masked).
 - [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
 - [OpenBodyCams by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/OpenBodyCams/): You can now stalk your friends' doings in more detail :3
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
@@ -54,6 +52,7 @@ These are features that anyone playing the modpack will notice, which affect the
 - [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg).
 - [Locker by zealsprince](https://thunderstore.io/c/lethal-company/p/zealsprince/Locker/): New hazard-like monster that can be used both for and against you.
 - [Mimics by x753](https://thunderstore.io/c/lethal-company/p/x753/Mimics/): Adds rare fake fire exits.
+- [Mirage](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/): Makes **Masked look like you and use audio clips of your voice** (which are only temporarily saved).
 - [NutCrackerDontKickWhenNotAggrod by qwcan](https://thunderstore.io/c/lethal-company/p/qwcan/NutcrackerDontKickWhenNotAggrod/).
 - [PoisonPuffer by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/PoisonPuffer/): Makes the spore lizard's spores poisonous.
 - [TheCabinet](https://thunderstore.io/c/lethal-company/p/Cabinet_crew/TheCabinet/): Adds a shy, clingy, and potentially helpful creature.
