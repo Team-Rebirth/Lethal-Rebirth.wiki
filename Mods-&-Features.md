@@ -24,12 +24,6 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
 8. [Fixes](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#fixes)
 9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#libraries--apis) (Missing)
 
-## Unsorted (Temporary)
-
-- [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
-- [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
-- [ProperOxygen](https://thunderstore.io/c/lethal-company/p/FiligraniCringeGang/ProperOxygen/): Adds gradual damage after the suit's oxygen tanks have been depleted, instead of instant death. The damage recovers once the water is left, Super Mario 64 style.
-
 ## Ship
 
 All changes to the ship in- and exterior, its monitors, and more.
@@ -174,6 +168,9 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ## Quality of Life
 
+- [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
+- [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
+- [ProperOxygen](https://thunderstore.io/c/lethal-company/p/FiligraniCringeGang/ProperOxygen/): Adds gradual damage after the suit's oxygen tanks have been depleted, instead of instant death. The damage recovers once the water is left, Super Mario 64 style.
 - [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
 - [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
 - [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
