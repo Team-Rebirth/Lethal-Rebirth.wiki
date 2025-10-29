@@ -1,4 +1,11 @@
 <nav>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth">Repository</a> — Essentials</strong>
+  <ul>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/README.md">Read Me</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md">Changelog</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/LICENSE">License</a></li>
+  </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
   <ul>
     <li><a title="A guide to the fundamentals of LR" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Everyone">For Everyone</a> (WIP)</li>
