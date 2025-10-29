@@ -42,7 +42,7 @@
   </ul>
   <strong>External Resources</strong>
   <ul>
-    <li><a title="Official Lethal Company Modding Discord" href="https://discord.gg/ffCEu5KC5D">Lethal Company Modding Discord</a></li>
+    <li><a title="(Invite) Official Lethal Company Modding Discord" href="https://discord.gg/ffCEu5KC5D">Lethal Company Modding Discord</a></li>
     <li><a title="lethal.miraheze.org/wiki" href="https://lethal.miraheze.org/wiki/">Lethal Company Wiki (miraheze.org)</a></li>
   </ul>
 </nav>
