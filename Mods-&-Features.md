@@ -6,6 +6,7 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
 
 
 1. [Ship](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#ship)
+   1. [Terminal](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#terminal)
 2. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
    1. [Weathers](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#weathers)
    2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
