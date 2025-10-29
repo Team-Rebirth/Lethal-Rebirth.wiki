@@ -5,15 +5,15 @@ HUGE WIP & OVERHAUL ONGOING RN
 Here we have lists of 
 
 1. [Major Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-  1. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
-  2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
-  3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-  4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-  5. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
+   1. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
+   2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
+   3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+   4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+   5. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
 2. [Minor Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#minor-features)
-  1. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
-  2. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
-  3. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
+   1. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
+   2. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
+   3. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
 
 - [Patches]
 - [Fixes]
