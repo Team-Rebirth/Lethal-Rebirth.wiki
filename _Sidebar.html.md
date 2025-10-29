@@ -27,7 +27,7 @@
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">BetterFog</a></li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/WeatherRegistry">Weather Registry</a> (WIP)</li>
+    <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks">Weather</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
   </ul>
 </nav>
