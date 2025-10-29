@@ -18,10 +18,10 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
    3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
    4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
 3. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life) (Not yet sorted alphabetically)
-4. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
-5. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
-6. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
-7. [Performance](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#performance)
+   1. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
+   2. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
+   3. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
+   4. [Performance](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#performance)
 8. [Fixes](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#fixes)
 9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#libraries--apis) (Missing)
 
@@ -159,7 +159,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [NoJumpDelay by DaXcess](https://thunderstore.io/c/lethal-company/p/DaXcess/NoJumpDelay/)
 - [TransmitPunctuation by Unyucord](https://thunderstore.io/c/lethal-company/p/Unyucord/TransmitPunctuation/): Allows the signal translator to transmit letters like `!`, `?`, and `.`.
 
-## Equipment
+### Equipment
 
 - [BagConfig by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/BagConfig/): Allows holding up to 1 one-handed scrap, decreases max. item count to 10.
 - [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Increases time until the extension ladder retracts to 1.5 minutes.
@@ -177,7 +177,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [WeedKillerTweaks by Furiante](https://thunderstore.io/c/lethal-company/p/Furiante/WeedKillerTweaks/): Multiplies capacity by 10 and reduces price to 30 credits.
 - [Wheelbarrow by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Wheelbarrow/): Adds a wheelbarrow to carry items around with, reducing their weight. Can be bought in the store.
 
-## Scraps
+### Scraps
 
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Randomizes knife price upon killing a Butler.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Allows Fancy Lamp to be toggled.
