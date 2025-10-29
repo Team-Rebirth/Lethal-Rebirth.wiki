@@ -1,5 +1,5 @@
 <nav>
-  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth">Repository</a> — Essentials</strong>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth">Repository</a></strong> — Essentials
   <ul>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/README.md">Read Me</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md">Changelog</a></li>
