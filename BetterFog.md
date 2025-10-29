@@ -16,13 +16,13 @@ Moon scaling (moon-based fog density multipliers) is also less relevant here but
 
 All presets are made with one, or a few, moons in mind. As we do not utilize weather scaling for foggy and eclipsed we established seperate presets for them.
 
-For each preset like `Dust` there is a Foggy equivalent like `Foggy Dust`.
+For each preset like `Dust` there is a Foggy equivalent like `Foggy Dust` which only has increased fog density but is otherwise the same.
 
 It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Dine, there is a blizzard-like fog-condition, which kind of cycles between more and less density; Just like a blizzard when the wind blows at full strength and shortly calms only to be followed by another blow.
 
 | Preset Name | Where | Density | Hue |
 |---|---|---|---|
-| `(Foggy) Experimentation` | For Experimentation. | | |
+| `(Foggy) Experimentation` | For Experimentation. | 650 (735) | r=0.45,g=0.35,b=0.25 |
 | `(Foggy) Dust` | For Assurance, Offense, and Embrion. | | |
 | `(Foggy) Forest` | For Vow & March. | | |
 | `(Foggy) Adamance` | For Adamance. | | |
