@@ -116,7 +116,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 - [BagConfig by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/BagConfig/): Allows holding up to 1 one-handed scrap, decreases max. item count to 10.
 - [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Increases time until the extension ladder retracts to 1.5 minutes.
-- [BetterSprayPaint by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/BetterSprayPaint/): Makes Spray Paint work more reliably, makes shake more effective, reduces volume, makes cruiser paintable, makes capacity infinite, and adds erase functionality.
+- [BetterSprayPaintFIXED by ddd278 (Original by taffyko)](https://thunderstore.io/c/lethal-company/p/taffyko/BetterSprayPaint/): Makes Spray Paint work more reliably, makes shake more effective, reduces volume, makes cruiser paintable, makes capacity infinite, and adds erase functionality.
 - [BuyableShotgunShells by MegaPiggy](https://thunderstore.io/c/lethal-company/p/MegaPiggy/BuyableShotgunShells/)
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: v49 Jetpack controls.
 - [Diving_Kit by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Diving_Kit/): Adds a two handed item that allows you to breathe underwater.
