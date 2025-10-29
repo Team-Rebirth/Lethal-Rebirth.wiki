@@ -4,18 +4,17 @@ HUGE WIP & OVERHAUL ONGOING RN
 
 This page consists of a list of mods contained in Lethal Rebirth and how they tweak the game. As it is the focus to effectively convey alterations to the gameplay there may be mods that are featured in more than one category as mods like ButteRyBalance by ButteryStancakes influence many more categories than just one. For such cases there will often also be a seperate page featured which gives a proper overview of what was done with them.
 
-1. [Major Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-   1. [Ship](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#ship)
-   2. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
-   3. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
-   4. [Weathers](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#weathers)
-   5. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-   6. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-   7. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
-2. [Minor Features](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#minor-features)
-   1. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
-   2. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
-   3. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
+
+1. [Ship](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#ship)
+2. [Moons](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#moons)
+   1. [Weathers](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#weathers)
+   2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
+   3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+   4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
+7. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
+8. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
+9. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
+10. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
 
 - [Patches]
 - [Fixes]
@@ -30,34 +29,49 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 
 ## Unsorted (Temporary)
 
-## Major Features
+- [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
+- [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
+- [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
+- [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, and proper hazard deactivation signals.
+- [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
+- [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
 
-These are features that anyone playing the modpack will notice, which affect the gameplay and the way you perceive or interact with the game.
+## Ship
 
-### Ship
-
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds planetpreview akin to v38.
 - [DarmuhsTerminalStuff by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/darmuhsTerminalStuff/): Overhauls and extends the functionality of the Terminal.
 - [Extend_Deadline by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Extend_Deadline/): Adds the option to extend the days until the deadline using credits.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Suit saver, added ship screens, bug patches, scan nodes for equipment, and more.
-- [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
+- [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds various upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
+- [OpenBodyCams by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/OpenBodyCams/): You can now stalk your friends' doings in more detail :3
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement. Makes the floodlight rotate and adds aninteractive button panel to influence its behavior.
 
-### Moons
+## Moons
 
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Different moon & weather-dependent fog presets and similar. [Set-up Details, here](docs/BetterFog.md).
-- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Cave & manor fake window variants.
-
-- [OpenBodyCams by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/OpenBodyCams/): You can now stalk your friends' doings in more detail :3
-- [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
-- [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
-- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, proper blackouts on Apparatus removal, and proper hazard deactivation signals.
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds rock-type variants for rock props. Adds Snowmen back. Adds Manor main entrances for vanilla moons. Makes March rainy & Gordion Stormy, always (purely visual). Reduces blizzard and storm ambience volume. Makes Foliage & light interaction more fancy. Fixes Titan's global volume (brightness) to be lower and Artifice's global volume to be higher.
+- [RebalancedMoonsBeta by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/RebalancedMoonsBeta/): Reworks moon environments to be easier to navigate with the cruiser. Adds new ways of traversal (e.g. grope ladders), navigation aiding structures, and similar.
 
 ### Weathers
 
+- [MrovWeathers by mrov](https://thunderstore.io/c/lethal-company/p/mrov/MrovWeathers/): Adds cloudy & blackout weather conditions.
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Reworks Mrov's Blackout weather and enhances DustClouds (if enabled per [Dusted by ZetaArcade](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Dusted/)).
+- [WeatherRegistry by mrov](https://thunderstore.io/c/lethal-company/p/mrov/WeatherRegistry/): Used to alter weather distribution and progression as [detailed here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks).
+- [WeatherTweaks by mrov](https://thunderstore.io/c/lethal-company/p/mrov/WeatherTweaks/): Adds combined weathers and inaccurate weather designations like `Foggy?` and `[UNKNOWN]`. [More detail here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks).
+
 ### Interiors
+
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds cave rock & manor fake-window variants (which can be turned off now). Fixes door meshes.
+- [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/): Adds the deepcore mines which serve as an alternative to the vanilla mines.
+- [GenericInteriors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/): Adds interiors in vanilla style with some unique characteristics, including the Backrooms.
+- [LC_Office](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/): Add an office interior based on [The Upturned](https://store.steampowered.com/app/1717770/The_Upturned/).
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Makes interiors blackout properly after Apparatus pull.
+- [WesleysInteriors by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/): Adds the RubberRooms, the Toy Store, the Grand Amory, the Atlantean Citadel, the Factured Complex, the Greenhouse, and the Art Gallery.
 
 ### Enemies
 
-- [Bracken_Jammer by Forellma](https://thunderstore.io/c/lethal-company/p/Forellma/Bracken_Jammer/): Makes walkies unusable when close to the bracken.
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds snowy giant and charred  skin.
 - [JesterStompShake by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/JesterStompShake/): Now even more stressful!
 - [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg).
 - [Locker by zealsprince](https://thunderstore.io/c/lethal-company/p/zealsprince/Locker/): New hazard-like monster that can be used both for and against you.
@@ -69,17 +83,13 @@ These are features that anyone playing the modpack will notice, which affect the
 - [Wesleys_Ememy_Variants by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/Wesleys_Ememy_Variants/).
 - [YesFox by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/YesFox/): Re-enables vain shroud spawning and the kidnapper fox.
 
-### Moons, Weathers & Interiors
+### Hazards
 
-- [ArtificeBlizzard by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ArtificeBlizzard/): Adds a chance for Artifice to be a snowy/blizzard moon as originally intended by [Zeekerss](https://bsky.app/profile/zeekerss.bsky.social).
-- [RebalancedMoonsBeta by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/RebalancedMoonsBeta/): Reworks moon environments, adding new ways of traversal, navigation aiding structures, and similar.
-- [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/): Adds the deepcore mines which serve as an alternative to the vanilla mines.
-- [GenericInteriors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/): Adds interiors in vanilla style with some unique characteristics, including the Backrooms.
-- [MrovWeathers by mrov](https://thunderstore.io/c/lethal-company/p/mrov/MrovWeathers/): Adds cloudy & blackout weather conditions.
-- [LC_Office](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/): Add an office interior based on [The Upturned](https://store.steampowered.com/app/1717770/The_Upturned/).
-- [WeatherRegistry by mrov](https://thunderstore.io/c/lethal-company/p/mrov/WeatherRegistry/): Used to alter weather distribution and progression.
-- [WeatherTweaks by mrov](https://thunderstore.io/c/lethal-company/p/mrov/WeatherTweaks/): Adds combined weathers and inaccurate weather designations like `Foggy?` and `[UNKNOWN]`.
-- [WesleysInteriors by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/): Adds the RubberRooms, the Toy Store, the Grand Amory, the Atlantean Citadel, the Factured Complex, the Greenhouse, and the Art Gallery.
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds proper hazard deactivation signals and makes closing shelter doors lethal.
+
+## Equipment
+
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips. Reworks Zapgun to be able to deactive vanilla-hazards and open shelter doors, which can now be deadly.
 
 ## Minor Features
 
@@ -92,8 +102,7 @@ These are features that anyone playing the modpack will notice, which affect the
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Balance changes to all moons and many enemies. Reverts Zap Gun to v9 (122s use time, 200 credits). [See here for Details](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/).
 - [BuyableShotgunShells by MegaPiggy](https://thunderstore.io/c/lethal-company/p/MegaPiggy/BuyableShotgunShells/)
 - [CoilHeadStare by TwinDimensionalProductions](https://thunderstore.io/c/lethal-company/p/TwinDimensionalProductions/CoilHeadStare/): Makes the Coil-Head stare back.
-- [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
-- [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
+
 - [CruiserImprovements by DiggC](https://thunderstore.io/c/lethal-company/p/DiggC/CruiserImproved/): Fixes aspects of the cruiser and improves on its usage.
 - [Diving_Kit by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Diving_Kit/): Two handed items that allows you to breathe underwater.
 - [DoorBreach by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/DoorBreach/): Landmines and Turrets can now destroy doors.
