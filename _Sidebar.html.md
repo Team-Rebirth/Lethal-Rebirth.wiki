@@ -5,6 +5,7 @@
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md">Changelog</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/LICENSE">License</a></li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki">Wiki - Home</a></li>
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-guides">Guides</a></strong> — Need to Know
   <ul>
