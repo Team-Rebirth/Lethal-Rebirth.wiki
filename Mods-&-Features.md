@@ -43,7 +43,6 @@ All changes to the ship in- and exterior, its monitors, and more.
 ### Terminal
 
 - [DarmuhsTerminalStuff by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/darmuhsTerminalStuff/): Overhauls and extends the functionality of the Terminal. Check the "other" terminal page for detail.
-- [Extend_Deadline by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Extend_Deadline/): Adds the option to extend the days until quota deadline using credits. Gets more expensive for each quota that has passed and each day it is extended.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adds Terminal command history.
 - [TerminalFormatter by mrov](https://thunderstore.io/c/lethal-company/p/mrov/TerminalFormatter/): Reworks the terminal's pages visually and makes moons page display weather.
 - [TwoRadarMaps by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/TwoRadarMaps/): Makes switching the radar target in the terminal independent of the radar monitor.
@@ -116,6 +115,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ## Quality of Life
 
+- [Extend_Deadline by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Extend_Deadline/): Adds the option to extend the days until quota deadline using credits. Gets more expensive for each quota that has passed and each day it is extended.
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
 - [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
 - [ProperOxygen](https://thunderstore.io/c/lethal-company/p/FiligraniCringeGang/ProperOxygen/): Adds gradual damage after the suit's oxygen tanks have been depleted, instead of instant death. The damage recovers once the water is left, Super Mario 64 style.
