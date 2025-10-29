@@ -8,9 +8,22 @@ We completely reworked BetterFog's configuration file as we found that, in its c
 
 ### Weather & Moon Scaling
 
+#### Weather Scaling
+
 We took an approach of almost completely neglecting the weather fog density multipliers, only having them factor in very subtly for rainy, flooded, and stormy. For foggy and eclipsed we use custom presets.
 
+- None: 1
+- ~~DustClouds: 1~~
+- Foggy: 1 (Using presets instead)
+- Rainy: 1.001
+- Flooded: 1.001
+- Stormy: 1.002
+- Eclipsed: 1 (Using presets instead)
+
+#### Moon Scaling
+
 Moon scaling (moon-based fog density multipliers) is also less relevant here but the primary distinction for moons using the same preset. Thus, for example, Assurance and Offense (which share the "Dust" preset with Embrion) have different moon scales, which leads to offense being quite a bit less foggy in comparison to Assurance.
+
 
 ### The Presets
 
