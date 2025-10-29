@@ -1,6 +1,7 @@
 Welcome to the Mods & Feature overview!
 
-HUGE WIP & OVERHAUL ONGOING RN
+HUGE WIP & OVERHAUL ONGOING RN:
+- Sort QoL, Performance, Fixes, Libraries & APIs
 
 This page consists of a list of mods contained in Lethal Rebirth and how they tweak the game. As it is the focus to effectively convey alterations to the gameplay there may be mods that are featured in more than one category as mods like ButteRyBalance by ButteryStancakes influence many more categories than just one. For such cases there will often also be a seperate page featured which gives a proper overview of what was done with them.
 
@@ -12,14 +13,13 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
    2. [Interiors](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#interiors)
    3. [Entities](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
    4. [Hazards](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#major-features)
-7. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
-8. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
-9. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
-10. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
-
-- [Patches]
-- [Fixes]
-- [Libraries & APIs]?
+3. [Equipment](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#equipment)
+4. [Scraps](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#scraps)
+5. [Quality of Life](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#quality-of-life)
+6. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
+7. [Performance](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#performance)
+8. [Fixes](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#fixes)
+9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features# ddf)
 
 All other dependencies, such as libraries or APIs, are not featured on this list as it serves to also show all the implemented features.
 
@@ -30,49 +30,15 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 
 ## Unsorted (Temporary)
 
-- [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
-- [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
-- [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
-- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, and proper hazard deactivation signals.
-- [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
-- [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
-- [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adjusts Drop Ship Item limit. Decreases menu music volume. Allows Quota Rollover with team death penalty. Calculates Overtime Bonus based on sold scrap. Increases Starting Money for each player joining the lobby. Makes player (and Mirages) & dropship scannable. Add `F` for flashlight hotkey and allows only one active flashlight. Makes all tool scannable. 
-
-- [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Makes the sprint meter accurate and change when using TZP.
-- [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
-
-- [BetterScanVision by DBJ](https://thunderstore.io/c/lethal-company/p/DBJ/BetterScanVision/): Adds a light night vision effect on every scan; Wholly compatible with [LethalHUD by s1ckboy](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/).
-- [Emblem by Darkbrewery](https://thunderstore.io/c/lethal-company/p/Darkbrewery/Emblem/) & [Lunxaras_Menu_Theme](https://thunderstore.io/c/lethal-company/p/Lunxara/Lunxaras_Menu_Theme/).
-
-- [FinallyCorrectKeys by Rminin](https://thunderstore.io/c/lethal-company/p/Rminin/FinallyCorrectKeys/): Displayed keybinds more often match actual keybinds.
-
-- [HalloweenAction by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/HalloweenAction/): Adds the halloween action sound back for eclipsed weathers with a small chance to replace the common action sound anytime.
-- [HostFixes by CharlesE2](https://thunderstore.io/c/lethal-company/p/CharlesE2/HostFixes/): No damage on ship, **anti-cheat**.
-- [LethalHUD](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/): Overhauls the HUD. Configured bootstrap.cfg to make you use the local, the modpack's, configuration; Reverse this incase you have made your own (global) config.
-- [LethalRichPresenceExperimental by mrov](https://thunderstore.io/c/lethal-company/p/mrov/LethalRichPresenceExperimental/): Makes the discord rich presence more detailed, displaying the current moon, wether you are playing online or LAN, how many players of how many possible players are in your lobby, as well as how much scrap currently is on your ship and which quota you are on.
-- [LethalSettings by willis81808](https://thunderstore.io/c/lethal-company/p/willis81808/LethalSettings/): Allows you to change mod specific settings. Currently only used by [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/).
-- [LethalSponge by Scoops](https://thunderstore.io/c/lethal-company/p/Scoops/LethalSponge/): Decreases RAM & VRAM usage in exchange for longer inital loading time, optimizes general performance greatly.
-- [LoadingScreen by Bertogim](https://thunderstore.io/c/lethal-company/p/Bertogim/LoadingScreen/).
-- [LobbyCompatibility by BMX](https://thunderstore.io/c/lethal-company/p/BMX/LobbyCompatibility/):Let's you know when a lobby is incompatible and why and also adds modded Leaderboards.
-- [LobbyControl_Experimental by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl_Experimental/): Allows re-opening the lobby per terminal in orbit (**late joining**) as well as changing other lobby settings + lobby fixes. More in our [Terminal Guide](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/docs/Terminal.md) (WIP).
-- [LobbyImprovements by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/LobbyImprovements/): Adds lobby codes & IDs as well as LAN & Steam playing improvements.
-- [MelaniesVoice by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/MelaniesVoice/): Adds text-to-speech.
 - [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
-- [SnowyHolidayDropship by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SnowyHolidayDropship/): Brings back the holiday dropship with a high chance on snowy moons, a very small chance elsewhere, and also adds a small chance for the old music from an early teaser video.
-
-
-- [NameplateTweaks by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NameplateTweaks/).
-- [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
-- [Poltergeist by coderCleric](https://thunderstore.io/c/lethal-company/p/coderCleric/Poltergeist/): Adds a free-cam-like spectator mode which allows limited interaction with environment and some entities.
 - [ProperOxygen](https://thunderstore.io/c/lethal-company/p/FiligraniCringeGang/ProperOxygen/): Adds gradual damage after the suit's oxygen tanks have been depleted, instead of instant death. The damage recovers once the water is left, Super Mario 64 style.
-- [QuickQuitToMenu by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/QuickQuitToMenu/).
-- [ToggleMute by quackandcheese](https://thunderstore.io/c/lethal-company/p/quackandcheese/ToggleMute/): Allows to press `M` to mute oneself.
 
 ## Ship
 
 All changes to the ship in- and exterior, its monitors, and more.
 
+- [AudibleHydraulics by dragonmcmx](https://thunderstore.io/c/lethal-company/p/dragonmcmx/AudibleHydraulics/): Makes Enemies capable of hearing the ship door open and close.
 - [BiggerShip by mrov](https://thunderstore.io/c/lethal-company/p/mrov/BiggerShip/): Makes the ship bigger in a vanilla-like way.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds planetpreview akin to v38.
 - [FurnitureLock by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/FurnitureLock/): Allow pre-defined spawn locations and auto unlocking of furniture.
@@ -96,6 +62,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ## Moons
 
+- [Atlas by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/Atlas/): Adds new, and better, HDRI skyboxes to moons.
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Adds different moon & weather-dependent fog presets, which change fog density and hue. [Set-up Details, here](docs/BetterFog.md).
 - [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Enables two-handed scrap climbing & ladder sprint.
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: 
@@ -128,6 +95,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ### Enemies
 
+- [AntiSlimeCamp by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/AntiSlimeCamp/): Makes slimes not camp exits.
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Making Jesters Walk-Through, 
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds snowy giant and charred  skin.
 - [CoilHeadStare by TwinDimensionalProductions](https://thunderstore.io/c/lethal-company/p/TwinDimensionalProductions/CoilHeadStare/): Makes the Coil-Head stare back.
@@ -165,7 +133,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [WeedKillerTweaks by Furiante](https://thunderstore.io/c/lethal-company/p/Furiante/WeedKillerTweaks/): Multiplies capacity by 10 and reduces price to 30 credits.
 - [Wheelbarrow by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Wheelbarrow/): Adds a wheelbarrow to carry items around with, reducing their weight. Can be bought in the store.
 
-## Scrap
+## Scraps
 
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Randomizes knife price upon killing a Butler.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Allows Fancy Lamp to be toggled.
@@ -200,11 +168,58 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [WaluigiSuitLite by Mattomo](https://thunderstore.io/c/lethal-company/p/Mattomo/WaluigiSuitLite/): For the true WAH-Weegie Fans.
 - [VisorColorsCosmetics by crump_laude](https://thunderstore.io/c/lethal-company/p/crump_laude/VisorColorsCosmetics/).
 
+## Quality of Life
+
+- [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
+- [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
+- [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, and proper hazard deactivation signals.
+- [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
+- [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
+- [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adjusts Drop Ship Item limit. Decreases menu music volume. Allows Quota Rollover with team death penalty. Calculates Overtime Bonus based on sold scrap. Increases Starting Money for each player joining the lobby. Makes player (and Mirages) & dropship scannable. Add `F` for flashlight hotkey and allows only one active flashlight. Makes all tool scannable. 
+- [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Makes the sprint meter accurate and change when using TZP.
+- [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
+- [BetterScanVision by DBJ](https://thunderstore.io/c/lethal-company/p/DBJ/BetterScanVision/): Adds a light night vision effect on every scan; Wholly compatible with [LethalHUD by s1ckboy](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/).
+- [Emblem by Darkbrewery](https://thunderstore.io/c/lethal-company/p/Darkbrewery/Emblem/) & [Lunxaras_Menu_Theme](https://thunderstore.io/c/lethal-company/p/Lunxara/Lunxaras_Menu_Theme/).
+- [NameplateTweaks by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NameplateTweaks/).
+- [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
+- [Poltergeist by coderCleric](https://thunderstore.io/c/lethal-company/p/coderCleric/Poltergeist/): Adds a free-cam-like spectator mode which allows limited interaction with environment and some entities.
+- [QuickQuitToMenu by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/QuickQuitToMenu/).
+- [ToggleMute by quackandcheese](https://thunderstore.io/c/lethal-company/p/quackandcheese/ToggleMute/): Allows to press `M` to mute oneself.
+- [FinallyCorrectKeys by Rminin](https://thunderstore.io/c/lethal-company/p/Rminin/FinallyCorrectKeys/): Displayed keybinds more often match actual keybinds.
+- [HalloweenAction by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/HalloweenAction/): Adds the halloween action sound back for eclipsed weathers with a small chance to replace the common action sound anytime.
+- [HostFixes by CharlesE2](https://thunderstore.io/c/lethal-company/p/CharlesE2/HostFixes/): No damage on ship, **anti-cheat**.
+- [LethalHUD](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/): Overhauls the HUD. Configured bootstrap.cfg to make you use the local, the modpack's, configuration; Reverse this incase you have made your own (global) config.
+- [LethalRichPresenceExperimental by mrov](https://thunderstore.io/c/lethal-company/p/mrov/LethalRichPresenceExperimental/): Makes the discord rich presence more detailed, displaying the current moon, wether you are playing online or LAN, how many players of how many possible players are in your lobby, as well as how much scrap currently is on your ship and which quota you are on.
+- [LethalSettings by willis81808](https://thunderstore.io/c/lethal-company/p/willis81808/LethalSettings/): Allows you to change mod specific settings. Currently only used by [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/).
+- [LethalSponge by Scoops](https://thunderstore.io/c/lethal-company/p/Scoops/LethalSponge/): Decreases RAM & VRAM usage in exchange for longer inital loading time, optimizes general performance greatly.
+- [LoadingScreen by Bertogim](https://thunderstore.io/c/lethal-company/p/Bertogim/LoadingScreen/).
+- [LobbyControl_Experimental by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl_Experimental/): Allows re-opening the lobby per terminal in orbit (**late joining**) as well as changing other lobby settings + lobby fixes. More in our [Terminal Guide](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/docs/Terminal.md) (WIP).
+- [LobbyImprovements by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/LobbyImprovements/): Adds lobby codes & IDs as well as LAN & Steam playing improvements.
+- [MelaniesVoice by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/MelaniesVoice/): Adds text-to-speech.
+- [SnowyHolidayDropship by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SnowyHolidayDropship/): Brings back the holiday dropship with a high chance on snowy moons, a very small chance elsewhere, and also adds a small chance for the old music from an early teaser video.
+
+## Fixes
+
+- [Maneater_Damage_Patch by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Maneater_Damage_Patch/): You can now shoot it with the shotgun.
+- [MaskedInvisFix by VirusTLNR](https://thunderstore.io/c/lethal-company/p/VirusTLNR/MaskedInvisFix/)
+- [MaskFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/MaskFixes/)
+- [Matty_Fixes by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/Matty_Fixes/): Meriad of bug fixes.
+- [MeleeFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/MeleeFixes/): Fixes several gamebreaking bugs with shovels and knives.
+- [RagdollDesyncFix by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/RagdollDesyncFix/).
+- [scanForItemsFix by ThePotato](https://thunderstore.io/c/lethal-company/p/ThePotato/scanForItemsFix)
+- [SpiederPositionFix](https://thunderstore.io/c/lethal-company/p/Fandovec03/SpiderPositionFix/)
+- [SlimeTamingFix by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/SlimeTamingFix/): Slimes can now be tamed per Boombox.
+- [TerminalConflictFix by SylviBlossom](https://thunderstore.io/c/lethal-company/p/SylviBlossom/TerminalConflictFix/): Better shortcuts accessing for the terminal. More in our [Terminal Guide](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/docs/Terminal.md) (WIP).
+- [TestAccountFixes by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/TestAccountFixes/).
+- [TypeLoadExceptionFixer by Hamunii](https://thunderstore.io/c/lethal-company/p/Hamunii/TypeLoadExceptionFixer/)
+- [V73dcfix by hu_luo_bo_ya](https://thunderstore.io/c/lethal-company/p/hu_luo_bo_ya/V73dcfix/): Fixes an issue where clients do not disconnect after the host exits the game.
+- [v73ncfic by chuxiaaaa](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/v73ncfix/): Fix issues related to late joining.
+- [VentSpawnFix by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/VentSpawnFix/): Allows indoor enemies to spawn in groups of 2 and more (used for the Barber).
+- [WeedKillerFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/WeedKillerFixes/): Fixes several gamebreaking issues with weed killer.
+
 ## Patch Mods
 
-- [AntiSlimeCamp by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/AntiSlimeCamp/): Makes slimes not camp exits.
-- [AudibleHydraulics by dragonmcmx](https://thunderstore.io/c/lethal-company/p/dragonmcmx/AudibleHydraulics/): Makes Enemies capable of hearing the ship door open and close.
-- [Atlas by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/Atlas/): Adds new, and better, HDRI skyboxes to moons.
 - [AutoScroll by mrov](https://thunderstore.io/c/lethal-company/p/mrov/AutoScroll/): Scrolls the Ship Screen's text.
 - [BagConfig by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/BagConfig/): Also fixes a meriad of bugs.
 - [BarberFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/BarberFixes/): Enables intended spawn behavior.
@@ -216,10 +231,9 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [CoronerMimicsFixEnUS by Turkeysteaks](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerMimicsFixEnUS/).
 - [DissonanceVoiceSettings by lukeprime](https://thunderstore.io/c/lethal-company/p/lukeprime/DissonanceVoiceSettings/): Optimize Voice Chat networking traffic.
 - [DynamicJesterCrank by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/DynamicJesterCrank/): Makes the jester crank faster and faster...
-- [EnemySoundFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/EnemySoundFixes/): Makes sure you always get to hear them.
+
 - [EntranceTeleportOptimizations by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/EntranceTeleportOptimizations/): The enemy activity hint is now also displayed for going outdoors as well, the teleport mechanic is optimized for better performance.
-- [FixCharWarn by huxiaaaa](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/FixCharWarn/).
-- [FixPlayerName by huxiaaaa](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/FixPlayerName/).
+
 - [FontUpdate by rectorado](https://thunderstore.io/c/lethal-company/p/rectorado/FontUpdate/)
 - [InventoryFixPlugin by DOkge](https://thunderstore.io/c/lethal-company/p/DOkge/InventoryFixPlugin/).
 - [KickWithoutBan by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/KickWithoutBan/): Allows for kicking someone without them being banned. Changed [LobbyControl](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl/)'s config to **not auto re-open the lobby.** Manually re-opening per `lobby open` or `open` commands is now required for late- and rejoin.
@@ -240,27 +254,12 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [Loadstone by AdiBTW](https://thunderstore.io/c/lethal-company/p/AdiBTW/Loadstone/): Reduces stutter/lag when loading a level.
 - [LobbyCompatibility by BMX](https://thunderstore.io/c/lethal-company/p/BMX/LobbyCompatibility/): Lets you check a lobbies compatibility and let's you know what was incompatible.
 - [MajorityVote by MrHydralisk](https://thunderstore.io/c/lethal-company/p/MrHydralisk/MajorityVote/): Makes sure that the one dead person won't be able to make the ship go.
-- [Maneater_Damage_Patch by WhiteSpike](https://thunderstore.io/c/lethal-company/p/WhiteSpike/Maneater_Damage_Patch/): You can now shoot it with the shotgun.
-- [MaskedInvisFix by VirusTLNR](https://thunderstore.io/c/lethal-company/p/VirusTLNR/MaskedInvisFix/)
-- [MaskFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/MaskFixes/)
-- [Matty_Fixes by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/Matty_Fixes/): Meriad of bug fixes.
-- [MeleeFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/MeleeFixes/): Fixes several gamebreaking bugs with shovels and knives.
 - [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
 - [NoJumpDelay by DaXcess](https://thunderstore.io/c/lethal-company/p/DaXcess/NoJumpDelay/)
-- [RagdollDesyncFix by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/RagdollDesyncFix/).
 - [ReviveDesyncPatch by DaanSmoki](https://thunderstore.io/c/lethal-company/p/DaanSmoki/ReviveDesyncPatch/): Fix an issue where players would not respawn in lobbys greater than 4.
 - [ReXuvination by XuXiaolan](https://thunderstore.io/c/lethal-company/p/XuXiaolan/ReXuvination/) for optimization to collision performance.
-- [scanForItemsFix by ThePotato](https://thunderstore.io/c/lethal-company/p/ThePotato/scanForItemsFix)
 - [ShipAudioTweaks by toosday](https://thunderstore.io/c/lethal-company/p/toosday/ShipAudioTweaks/): Tweaks and replaces some ship noises.
 - [SmartEnemyPathfinding by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/SmartEnemyPathfinding/): Allows Masked enemies to use elevators in modded interiors and search for players more naturally.
-- [SpiederPositionFix](https://thunderstore.io/c/lethal-company/p/Fandovec03/SpiderPositionFix/)
-- [SlimeTamingFix by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/SlimeTamingFix/): Slimes can now be tamed per Boombox.
-- [TerminalConflictFix by SylviBlossom](https://thunderstore.io/c/lethal-company/p/SylviBlossom/TerminalConflictFix/): Better shortcuts accessing for the terminal. More in our [Terminal Guide](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/docs/Terminal.md) (WIP).
-- [TestAccountVariety by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/TestAccountVariety/): Adds items in reference to the modding community and its creators, and some new hazards.
-- [TestAccountFixes by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/TestAccountFixes/).
+
 - [TransmitPunctuation by Unyucord](https://thunderstore.io/c/lethal-company/p/Unyucord/TransmitPunctuation/): Allows the signal translator to transmit letters like `!`, `?`, and `.`.
-- [TypeLoadExceptionFixer by Hamunii](https://thunderstore.io/c/lethal-company/p/Hamunii/TypeLoadExceptionFixer/)
-- [V73dcfix by hu_luo_bo_ya](https://thunderstore.io/c/lethal-company/p/hu_luo_bo_ya/V73dcfix/): Fixes an issue where clients do not disconnect after the host exits the game.
-- [v73ncfic by chuxiaaaa](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/v73ncfix/): Fix issues related to late joining.
-- [VentSpawnFix by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/VentSpawnFix/): Allows indoor enemies to spawn in groups of 2 and more (used for the Barber).
-- [WeedKillerFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/WeedKillerFixes/): Fixes several gamebreaking issues with weed killer.
+- [TestAccountVariety by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/TestAccountVariety/): Adds items in reference to the modding community and its creators, and some new hazards.
