@@ -15,7 +15,7 @@ These mods are meant for those who may dislike some of the HUD and design decisi
 
 | Reason | Mod | What it does | Client, Host, or needed by all? |
 |---|---|---|---|
-| Epilepsy/Photosensitivity | [RadarEdits by hu_luo_bo_ya](https://thunderstore.io/c/lethal-company/p/hu_luo_bo_ya/RadarEdits/) | Restore pre-v70 Radar. | Needed by all? |
+| Epilepsy/Photosensitivity | [RadarEdits by hu_luo_bo_ya](https://thunderstore.io/c/lethal-company/p/hu_luo_bo_ya/RadarEdits/) | Restore pre-v70 Radar, which is less bright/flashy. | Needed by all? |
 | Preference | [EladsHUD by EladNLG](https://thunderstore.io/c/lethal-company/p/EladNLG/EladsHUD/) | Compatible HUD alternative. Check the [LethalHUD Guide] | Clientside |
 | Preference | [PlayerHUDTweaks by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/PlayerHUDTweaks/) | Compatible HUD alternative. Check the [LethalHUD Guide] | Clientside |
 | Preference | [DisableHelmetVisor by DeathWrench](https://thunderstore.io/c/lethal-company/p/DeathWrench/DisableHelmetVisor/) | Removes the helmet overlay. | Clientside |
