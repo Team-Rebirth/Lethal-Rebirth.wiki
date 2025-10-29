@@ -22,13 +22,13 @@ It also has to be acknowledged that on the snowy moons, like Rend & Dine, there 
 
 | Preset Name | Where | Density | Hue |
 |---|---|---|---|
-| `(Foggy) Experimentation` | For Experimentation; More lenient fog. Adapted hue. | | |
+| `(Foggy) Experimentation` | For Experimentation. | | |
 | `(Foggy) Dust` | For Assurance, Offense, and Embrion. | | |
 | `(Foggy) Forest` | For Vow & March. | | |
-| `(Foggy) Adamance` | For adamance (due to the special foliage). | | |
+| `(Foggy) Adamance` | For Adamance. | | |
 | `(Foggy) Snow` | For Rend & Dine. | | |
 | `(Foggy) Titan` | For Titan. | | |
-| `(Foggy) Artifice` | For Artifice. Adapted hue. | | |
-| `Eclipsed` | For `Eclipsed` weather on all **non-blizzard moons.** | | |
-| `Eclipsed Blizzard` | For `Eclipsed` weather on all **blizzard moons.** | | |
-| `Eclipsed Artifice` | For `Eclipsed` weather on Artifice. | | |
+| `(Foggy) Artifice` | For Artifice. | | |
+| `Eclipsed` | For `Eclipsed` on all **non-blizzard moons.** | | |
+| `Eclipsed Blizzard` | For `Eclipsed` on all **blizzard moons.** | | |
+| `Eclipsed Artifice` | For `Eclipsed` on Artifice. | | |
