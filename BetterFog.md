@@ -20,13 +20,15 @@ For each preset like `Dust` there is a Foggy equivalent like `Foggy Dust`.
 
 It also has to be acknowledged that on the snowy moons, like Rend & Dine, there is a blizzard-like fog-condition, which kind of cycles between more and less density; Just like a blizzard when the wind blows at full strength and shortly calms only to be followed by another blow.
 
-- `(Foggy) Experimentation`: It is the beginner moon and thus has more lenient fog. Its hue is also adapted to fit Experimentation more.
-- `(Foggy) Dust`: For Assurance, Offense, and Embrion.
-- `(Foggy) Forest`: For Vow & March.
-- `(Foggy) Adamance`: For adamance only due to the special foliage.
-- `(Foggy) Snow`: For Rend & Dine.
-- `(Foggy) Titan`: For Titan.
-- `(Foggy) Artifice`: For Artifice, to make for a more unique atmosphere.
-- `Eclipsed`: Used for eclipsed weather on all **non-blizzard moons.**
-- `Eclipsed Blizzard`: Used for eclipsed weather on all **blizzard moons.**
-- `Eclipsed Artifice`: Used for eclipsed weather on Artifice.
+| Preset Name | Where |
+|---|---|
+| `(Foggy) Experimentation` | It is the beginner moon and thus has more lenient fog. Its hue is also adapted to fit Experimentation more. |
+| `(Foggy) Dust` | For Assurance, Offense, and Embrion. |
+| `(Foggy) Forest` | For Vow & March. |
+| `(Foggy) Adamance` | For adamance only due to the special foliage. |
+| `(Foggy) Snow` | For Rend & Dine. |
+| `(Foggy) Titan` | For Titan. |
+| `(Foggy) Artifice` | For Artifice, to make for a more unique atmosphere. |
+| `Eclipsed` | Used for eclipsed weather on all **non-blizzard moons.** |
+| `Eclipsed Blizzard` | Used for eclipsed weather on all **blizzard moons.** |
+| `Eclipsed Artifice` | Used for eclipsed weather on Artifice. |
