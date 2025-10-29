@@ -13,9 +13,9 @@ These are the mods we and our friends tend to play with privately.
 
 These mods are meant for those who may dislike some of the HUD and design decisions in LC or those who have certain sensitivities, phobias, and alike. Please help us extend this list!
 
-| Reason | Mod & What it does | Client, Host, or needed by all? |
-|---|---|---|
-| Epilepsy/Photosensitivity | [RadarEdits](https://thunderstore.io/c/lethal-company/p/hu_luo_bo_ya/RadarEdits/): Restore pre-v70 Radar. | Needed by all? |
-| Preference | [EladsHUD](https://thunderstore.io/c/lethal-company/p/EladNLG/EladsHUD/): Compatible HUD alternative. Check the [LethalHUD Guide] | Clientside |
-| Preference | [PlayerHUDTweaks by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/PlayerHUDTweaks/). Compatible HUD alternative. Check the [LethalHUD Guide] | Clientside |
-| Preference | [DisableHelmetVisor](https://thunderstore.io/c/lethal-company/p/DeathWrench/DisableHelmetVisor/): Removes the helmet overlay. | Clientside |
+| Reason | Mod | What it does | Client, Host, or needed by all? |
+|---|---|---|---|
+| Epilepsy/Photosensitivity | [RadarEdits](https://thunderstore.io/c/lethal-company/p/hu_luo_bo_ya/RadarEdits/) | Restore pre-v70 Radar. | Needed by all? |
+| Preference | [EladsHUD](https://thunderstore.io/c/lethal-company/p/EladNLG/EladsHUD/) | Compatible HUD alternative. Check the [LethalHUD Guide] | Clientside |
+| Preference | [PlayerHUDTweaks by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/PlayerHUDTweaks/) | Compatible HUD alternative. Check the [LethalHUD Guide] | Clientside |
+| Preference | [DisableHelmetVisor](https://thunderstore.io/c/lethal-company/p/DeathWrench/DisableHelmetVisor/) | Removes the helmet overlay. | Clientside |
