@@ -2,6 +2,11 @@ Welcome to the Mods & Feature overview!
 
 This page consists of a list of mods contained in Lethal Rebirth and how they tweak the game. As it is the focus to effectively convey alterations to the gameplay there may be mods that are featured in more than one category as mods like ButteRyBalance by ButteryStancakes influence many more categories than just one. For such cases there will often also be a seperate page featured which gives a proper overview of what was done with them.
 
+> The descriptions of the mods on this list describe the way they are used/configured for this modpack.
+> Many mods have self-explanatory names and thus have no descriptions.
+
+→ If you are curious which features came in with what version, feel free to check our [Changelog](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md)!
+
 ## List of Contents
 
 1. [Ship](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#ship)
@@ -17,14 +22,7 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
 6. [Cosmetics](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#cosmetics)
 7. [Performance](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#performance)
 8. [Fixes](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#fixes)
-9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#libraries--apis)
-
-All other dependencies, such as libraries or APIs, are not featured on this list as it serves to also show all the implemented features.
-
-> The descriptions of the mods on this list describe the way they are used/configured for this modpack.
-> Many mods have self-explanatory names and thus have no descriptions.
-
-→ If you are curious which features came in with what version, feel free to check our [Changelog](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md)!
+9. [Libraries & APIs](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features#libraries--apis) (Missing)
 
 ## Unsorted (Temporary)
 
