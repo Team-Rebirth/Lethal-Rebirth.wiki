@@ -23,12 +23,12 @@ It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Din
 | Preset Name | Where | Density | Hue |
 |---|---|---|---|
 | `(Foggy) Experimentation` | For Experimentation. | 650 (735) | r=0.45,g=0.35,b=0.25 |
-| `(Foggy) Dust` | For Assurance, Offense, and Embrion. | | |
-| `(Foggy) Forest` | For Vow & March. | | |
-| `(Foggy) Adamance` | For Adamance. | | |
-| `(Foggy) Blizzard` | For Rend & Dine. | | |
-| `(Foggy) Titan` | For Titan. | | |
-| `(Foggy) Artifice` | For Artifice. | | |
+| `(Foggy) Dust` | For Assurance, Offense, and Embrion. | 650 (890) | r=0.35,g=0.25,b=0.25|
+| `(Foggy) Forest` | For Vow & March. | 700 (850) | r=0.05,g=0.23,b=0.3 |
+| `(Foggy) Adamance` | For Adamance. | 760 (930) | r=0.05,g=0.17,b=0.25 |
+| `(Foggy) Blizzard` | For Rend & Dine. | 975 (980) | r=2.5,g=2.5,b=3 |
+| `(Foggy) Titan` | For Titan. | 925 (965) | r=0.7,g=0.9,b=1.1 |
+| `(Foggy) Artifice` | For Artifice. | 875 (975) | r==1,g=0.5,b=0.25 |
 | `Eclipsed` | For `Eclipsed` on all **non-blizzard moons.** | | |
 | `Eclipsed Blizzard` | For `Eclipsed` on all **blizzard moons.** | | |
 | `Eclipsed Artifice` | For `Eclipsed` on Artifice. | | |
