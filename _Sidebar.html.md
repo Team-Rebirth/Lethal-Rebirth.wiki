@@ -20,7 +20,7 @@
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Compatible-Mods">Compatible Mods</a> (Missing)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Incompatible-Mods">Incompatible Mods</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Incompatible-Mods">Incompatible Mods</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Denied-Mods">Denied Mods</a></li>
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
