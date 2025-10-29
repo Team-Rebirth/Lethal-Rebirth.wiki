@@ -35,7 +35,7 @@ It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Din
 
 #### Standard Presets
 
-We have maintained the 4 main standard presets Better Fog adds. We do not use them though.
+We have maintained the 4 main default presets Better Fog adds and renamed them. We do not use them though.
 
 | Preset Name | Where | Density | Hue |
 |---|---|---|---|
