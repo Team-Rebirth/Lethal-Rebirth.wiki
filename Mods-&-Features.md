@@ -39,15 +39,21 @@ All other dependencies, such as libraries or APIs, are not featured on this list
 - [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adjusts Drop Ship Item limit. Decreases menu music volume. Allows Quota Rollover with team death penalty. Calculates Overtime Bonus based on sold scrap. Increases Starting Money for each player joining the lobby. Makes player (and Mirages) & dropship scannable. Add `F` for flashlight hotkey and allows only one active flashlight. Makes all tool scannable. 
 
+- [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Makes the sprint meter accurate and change when using TZP.
+- [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
+
+- [BetterScanVision by DBJ](https://thunderstore.io/c/lethal-company/p/DBJ/BetterScanVision/): Adds a light night vision effect on every scan; Wholly compatible with [LethalHUD by s1ckboy](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/).
+
 ## Ship
 
 All changes to the ship in- and exterior, its monitors, and more.
 
+- [BiggerShip by mrov](https://thunderstore.io/c/lethal-company/p/mrov/BiggerShip/): Makes the ship bigger in a vanilla-like way.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds planetpreview akin to v38.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adds better & extra ship monitors, fixes item rotation saving on ship. Adds 15° rotation steps for furniture and adds options for counterclockwise furniture rotation & free rotation. Adds collision check for ship furniture. Adds scan node for lightswitch. Reduces Inverse Teleporter cooldown.
 - [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds various upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
 - [OpenBodyCams by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/OpenBodyCams/): You can now stalk your friends' doings in more detail :3
-- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement. Makes the floodlight rotate and adds aninteractive button panel to influence its behavior.
+- [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement. Increases number on occupancy sign. Makes the floodlight rotate and adds aninteractive button panel to influence its behavior.
 
 ### Terminal
 
@@ -58,11 +64,14 @@ All changes to the ship in- and exterior, its monitors, and more.
 ## Moons
 
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Adds different moon & weather-dependent fog presets, which change fog density and hue. [Set-up Details, here](docs/BetterFog.md).
-- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds rock-type variants for rock props. Adds Snowmen back. Adds Manor main entrances for vanilla moons. Makes March rainy & Gordion Stormy, always (purely visual). Reduces blizzard and storm ambience volume. Makes Foliage & light interaction more fancy. Fixes Titan's global volume (brightness) to be lower and Artifice's global volume to be higher.
+- [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Enables two-handed scrap climbing & ladder sprint.
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: 
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds rock-type variants for rock props. Adds Manor main entrances for vanilla moons. Makes March rainy & Gordion Stormy, always (purely visual). Reduces blizzard and storm ambience volume. Makes Foliage & light interaction more fancy. Fixes Titan's global volume (brightness) to be lower and Artifice's global volume to be higher.
 - [RebalancedMoonsBeta by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/RebalancedMoonsBeta/): Reworks moon environments to be easier to navigate with the cruiser. Adds new ways of traversal (e.g. grope ladders), navigation aiding structures, and similar.
 
 ### Weathers
 
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Multiplayer Weather Multiplier. Always Rainy March.
 - [MrovWeathers by mrov](https://thunderstore.io/c/lethal-company/p/mrov/MrovWeathers/): Adds cloudy & blackout weather conditions.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Reworks Mrov's Blackout weather and enhances DustClouds (if enabled per [Dusted by ZetaArcade](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Dusted/)).
 - [WeatherRegistry by mrov](https://thunderstore.io/c/lethal-company/p/mrov/WeatherRegistry/): Used to alter weather distribution and progression as [detailed here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks).
@@ -70,6 +79,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ### Interiors
 
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: All interior chance adjustments.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds cave rock & manor fake-window variants (which can be turned off now). Fixes door meshes.
 - [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/): Adds the deep(core) mines which serve as an alternative to the vanilla mines.
 - [GenericInteriors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/): Adds interiors in vanilla style with some unique characteristics, including a backrooms-like facility.
@@ -79,6 +89,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ### Enemies
 
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Making Jesters Walk-Through, 
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds snowy giant and charred  skin.
 - [JesterStompShake by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/JesterStompShake/): Adds screenshake for the Jester's steps.
 - [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg).
@@ -97,21 +108,20 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ## Equipment
 
+- [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Increases time until the extension ladder retracts to 1.5 minutes.
+- [BetterSprayPaint by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/BetterSprayPaint/): Makes Spray Paint work more reliably, makes shake more effective, reduces volume, makes cruiser paintable, makes capacity infinite, and adds erase functionality.
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: v49 Jetpack controls.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips. Reworks Zapgun to be able to deactive vanilla-hazards and open shelter doors, which can now be deadly.
+
 
 ## Scrap
 
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Randomizes knife price upon killing a Butler.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Allows Fancy Lamp to be toggled.
 
 ## Minor Features
 
-- [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Might desync with Lategame Upgrades regarding health.
-- [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
-- [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Disables the retraction of the extension ladder, enables ladder sprint.
-- [BetterScanVision by DBJ](https://thunderstore.io/c/lethal-company/p/DBJ/BetterScanVision/): Adds a light night vision effect on every scan; Wholly compatible with [LethalHUD by s1ckboy](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/).
-- [BetterSprayPaint by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/BetterSprayPaint/): Also makes Spray Paint capacity infinite.
-- [BiggerShip by mrov](https://thunderstore.io/c/lethal-company/p/mrov/BiggerShip/): Makes the ship bigger in a vanilla-ish way.
-- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Balance changes to all moons and many enemies. Reverts Zap Gun to v9 (122s use time, 200 credits). [See here for Details](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/).
+
 - [BuyableShotgunShells by MegaPiggy](https://thunderstore.io/c/lethal-company/p/MegaPiggy/BuyableShotgunShells/)
 - [CoilHeadStare by TwinDimensionalProductions](https://thunderstore.io/c/lethal-company/p/TwinDimensionalProductions/CoilHeadStare/): Makes the Coil-Head stare back.
 
