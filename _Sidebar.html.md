@@ -25,7 +25,7 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
   <ul>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (Missing)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">BetterFog</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/WeatherRegistry">Weather Registry</a> (WIP)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
