@@ -56,17 +56,13 @@ Experimentation:3,Assurance:40,Vow:250,Adamance:135,Rend:28,Dine:140,Offense:200
 
 Vanilla weight per Moon:
 
-- March: 100% factory, no weights (probably because of multiple fire exits feature)
-- Adamance: 300 factory, 13 Manor, 135 Mineshaft = 448
 - Rend: 5 factory, 300 Manor, 28 Mineshaft = 333
 - Dine: 7 factory. 300 Manor, 140 Mineshaft = 447
 - Titan: 300 factory, 57 Manor, 115 Mineshaft = 472
 - Artifice: 64 factory, 151 manor, 213 mineshaft = 428
 - Embrion: 300, 10, 44 = 354
-- Liquidation: 118, 300, 0 = 418
-- Assurance: 300 factory, 3 Manor, 40 Mineshaft = 343
-- Vow: 300 factory, 3 Manor, 250 Mineshaft = 553
-- Offense: 300 factory, 4 Manor, 200 Mineshaft = 504
+- March: 100% factory, no weights (probably because of multiple fire exits feature)
+- Adamance: 300 factory, 13 Manor, 135 Mineshaft = 448
 
 **Vanilla Interior Weights & Chances**
 
@@ -77,32 +73,33 @@ Vanilla weight per Moon:
 | Experimentation | 300 (~98.7%) | 1 (~0.33%) | 3 (~0.987%) |
 | Assurance | 300 (~87.5%) | 3 (~0.875%) | 40 (~11.66%) |
 | Vow | 300 (~54.25%) | 3 (~0.54%) | 250 (~45.21%) |
-| Offense | ~59.52% | ~0.79% | ~39.68% |
-| March | 100% | 0% | 0% |
+| Offense | 300 (~59.52%) | 4 (~0.79%) | 200 (~39.68%) |
+| March | ? (100%) | ? (0%) | ? (0%) |
 | Adamance | ~66.96% | ~2.90% | ~30.13% |
 | Rend | ~1.5% | ~90.1% | ~8.4% |
 | Dine | ~1.57% | ~67.11% | ~31.32% |
 | Titan | ~63.56% | ~12.08% | ~24.36% |
 | Artifice |  ~14.95% | ~35.28% | ~49.77% |
 | Embrion | ~84.75% | ~2.82% | ~12.43% |
-| Liquidation | ~28.23% | ~71.77% | 0% |
+| Liquidation | 118 (~28.23%) | 300 (~71.77%) | 0 (0%) |
 
-Experimentation:
-- Facility: 9868
-- Manor: 33
-- Mineshaft: 99
-- DeepcoreMines:
-- LC Office: 
+Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft
+
+| Moon | Facility | Manor | Mineshaft | Deep Mines | Office | Tower | Storehouse | Backrooms | Fractured Complex | Toy Store | Greenhouse | Spooky Manor | Rubber Rooms | Grand Armory | Art Gallery | Atlantean Citadel |
+| Experimentation | 9868 | 33 | 99 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+
+- Deepcore Mines:
+- Office: 
 - Tower:
 - Storehouse:
 - Liminal Facility:
-- Fractured Complext:
+- Fractured Complex:
 - Toy Store:
 - Greenhouse:
 - Spooky Manor:
 - Rubber Rooms:
 - Grand Amory:
-- Expanded Mineshaft:
 - Art Gallery:
 - Atlantean Citadel:
 
