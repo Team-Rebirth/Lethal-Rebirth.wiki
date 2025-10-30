@@ -32,7 +32,7 @@ Our goal with a reweighting of interiors would also be to come closer to how the
 
 The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded & improved variant to be active.
 
-**Vanilla Interior Weights & Chances**
+### Vanilla Interior Weights & Chances
 
 `Weight (Percent)`
 
@@ -50,6 +50,8 @@ The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded
 | Artifice |  ~14.95% | ~35.28% | ~49.77% |
 | Embrion | ~84.75% | ~2.82% | ~12.43% |
 | Liquidation | 118 (~28.23%) | 300 (~71.77%) | 0 (0%) |
+
+### Lethal Rebirth Weights & Chances
 
 Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft
 
