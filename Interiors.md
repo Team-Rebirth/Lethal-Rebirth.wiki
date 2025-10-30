@@ -43,17 +43,19 @@ The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded
 | Vow | 300 (~54.25%) | 3 (~0.54%) | 250 (~45.21%) |
 | Offense | 300 (~59.52%) | 4 (~0.79%) | 200 (~39.68%) |
 | March | ? (100%) | ? (0%) | ? (0%) |
-| Adamance | ~66.96% | ~2.90% | ~30.13% |
-| Rend | ~1.5% | ~90.1% | ~8.4% |
-| Dine | ~1.57% | ~67.11% | ~31.32% |
-| Titan | ~63.56% | ~12.08% | ~24.36% |
-| Artifice |  ~14.95% | ~35.28% | ~49.77% |
-| Embrion | ~84.75% | ~2.82% | ~12.43% |
+| Adamance | 300 (~66.96%) | 13 (~2.90%) | 135 (~30.13%) |
+| Rend | 5 (~1.5%) | 300 (~90.1%) | 28 (~8.4%) |
+| Dine | 7 (~1.57%) | 300 (~67.11%) |  140 (~31.32%) |
+| Titan | 300 (~63.56%) | 57 (~12.08%) | 115 (~24.36%) |
+| Artifice | 64 (~14.95%) | 151 (~35.28%) |  213 (~49.77%) |
+| Embrion | 300 (~84.75%) | 10 (~2.82%) | 44 (~12.43%) |
 | Liquidation | 118 (~28.23%) | 300 (~71.77%) | 0 (0%) |
 
 ### Lethal Rebirth Weights & Chances
 
 Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft
+
+Facility for March = Level1Flow3Exits
 
 | Moon | Facility | Manor | Mineshaft | Deep Mines | Office | Tower | Storehouse | Backrooms | Fractured Complex | Toy Store | Greenhouse | Spooky Manor | Rubber Rooms | Grand Armory | Art Gallery | Atlantean Citadel |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
