@@ -4,23 +4,23 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 
 Here a list of all interiors and their weights across moons.
 
-- [Vanilla] Factory (Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits (for March))
+- [Vanilla] Facility (aka. Factory, Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits)
 - [Vanilla] Manor (aka.Haunted Mansion, Level2Flow)
 - [Vanilla] Mineshaft (Level3Flow)
-- [Modded:Beanie] DeepcoreMines ()
-- [Modded:Piggy] LC Office ()
-- [Modded:Generic] Tower ()
-- [Modded:Generic] Storehouse ()
-- [Modded:Generic] Liminal Facility ()
-- [Modded:Wesley] Fractured Complext ()
-- [Modded:Wesley] Toy Store ()
-- [Modded:Wesley] Greenhouse ()
-- [Modded:Wesley] Spooky Manor ()
-- [Modded:Wesley] Rubber Rooms ()
-- [Modded:Wesley] Grand Amory ()
+- [Modded:Beanie] DeepcoreMines (deepmines)
+- [Modded:Piggy] LC Office (OfficeDungeonFlow)
+- [Modded:Generic] Tower (TowerFlow)
+- [Modded:Generic] Storehouse (StorehouseFlow)
+- [Modded:Generic] Liminal Facility (BackroomsFlow)
+- [Modded:Wesley] Fractured Complex (FracturedComplexFlow)
+- [Modded:Wesley] Toy Store (ToyStoreFlow)
+- [Modded:Wesley] Greenhouse (GreenhouseFlow)
+- [Modded:Wesley] Spooky Manor (SpookyManorFlow)
+- [Modded:Wesley] Rubber Rooms (RubberRoomsFlow)
+- [Modded:Wesley] Grand Armory (GrandArmoryFlow)
 - [Modded:Wesley] Expanded Mineshaft (Level3FlowButCooler)
-- [Modded:Wesley] Art Gallery ()
-- [Modded:Wesley] Atlantean Citadel ()
+- [Modded:Wesley] Art Gallery (MuseumInteriorFlow)
+- [Modded:Wesley] Atlantean Citadel (AquaticDungeonFlow)
 
 ## Interior Weights
 
@@ -198,9 +198,85 @@ Adamance:
 
 
 Rend:
-- Facility: 
-- Manor: 
-- Mineshaft: 
+- Facility: 150
+- Manor: 9010
+- Mineshaft: 840
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Dine:
+- Facility: 157
+- Manor: 6711
+- Mineshaft: 3132
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Titan:
+- Facility: 6356
+- Manor: 1208
+- Mineshaft: 2436
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Artifice:
+- Facility: 1495
+- Manor: 3528
+- Mineshaft: 4977
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Embrion:
+- Facility: 8475
+- Manor: 282
+- Mineshaft: 1243
 - DeepcoreMines:
 - LC Office: 
 - Tower:
