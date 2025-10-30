@@ -4,7 +4,7 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 
 Here a list of all interiors and their weights across moons.
 
-- [Vanilla] Factory (Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits)
+- [Vanilla] Factory (Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits (for March))
 - [Vanilla] Manor (aka.Haunted Mansion, Level2Flow)
 - [Vanilla] Mineshaft (Level3Flow)
 - [Modded:Beanie] DeepcoreMines ()
@@ -54,17 +54,33 @@ Default values Manor: Experimentation:1,Assurance:3,Vow:3,Adamance:13,Rend:300,D
 Default values Mineshaft: 
 Experimentation:3,Assurance:40,Vow:250,Adamance:135,Rend:28,Dine:140,Offense:200,Titan:115,Artifice:213,Embrion:44
 
-Vanilla per Moon:
+Vanilla weight per Moon:
 - Experimentation: 300 factory, 1 Manor, 3 Mineshaft = 304
 - Assurance: 300 factory, 3 Manor, 40 Mineshaft = 343
 - Vow: 300 factory, 3 Manor, 250 Mineshaft = 553
 - Offense: 300 factory, 4 Manor, 200 Mineshaft = 504
-- March: 100% factory, no weights???
+- March: 100% factory, no weights (probably because of multiple fire exits feature)
 - Adamance: 300 factory, 13 Manor, 135 Mineshaft = 448
 - Rend: 5 factory, 300 Manor, 28 Mineshaft = 333
 - Dine: 7 factory. 300 Manor, 140 Mineshaft = 447
 - Titan: 300 factory, 57 Manor, 115 Mineshaft = 472
 - Artifice: 64 factory, 151 manor, 213 mineshaft = 428
+- Embrion: 300, 10, 44 = 354
+- Liquidation: 118, 300, 0 = 418
+
+Vanilla Percentage per Moon:
+- Experimentation: ~98.7%, ~0.33%, ~0.987%
+- Assurance: ~87.5%, ~0.875%, ~11.66%
+- Vow: ~54.25%, ~0.54%, ~45.21%
+- Offense: ~59.52%, ~0.79%, ~39.68%
+- March: 100%, 0%, 0%
+- Adamance: ~66.96%, ~2.9%, ~30.13%
+- Rend: ~1.5%, ~90.1%, ~8.4%
+- Dine: ~1.57%, ~67.11%, ~31.32%
+- Titan: ~63.56%, ~12.08%, ~24.36%
+- Artifice:  ~14.95%, ~35.28&, ~49.77%
+- Embrion: ~84.75%, ~2.82%, ~12.43%
+- Liquidation: ~28.23%, ~71.77%
 
 Experimentation:
 - Facility:
