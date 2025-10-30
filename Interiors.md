@@ -49,6 +49,12 @@ Moon:
 - Art Gallery:
 - Atlantean Citadel:
 
+Default values Facility: Experimentation:300,Assurance:300,Vow:300,Adamance:300,Rend:5,Dine:7,Offense:300,Titan:300,Artifice:64,Liquidation:118,Embrion:300
+Default values Manor: Experimentation:1,Assurance:3,Vow:3,Adamance:13,Rend:300,Dine:300,Offense:4,Titan:57,Artifice:151,Liquidation:300,Embrion:10
+Default values Mineshaft: 
+Experimentation:3,Assurance:40,Vow:250,Adamance:135,Rend:28,Dine:140,Offense:200,Titan:115,Artifice:213,Embrion:44
+
+
 Experimentation:
 - Facility:
 - Manor:
