@@ -3,7 +3,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Moons | Interior Size | Primary Interior | Scrap Count |
 |---|---|---|---|
 | Experimentation | 1 | WIP | 11-15 |
-| Assurance | 1 | WIP | 11-15 |
+| Assurance | 1 | WIP | 12-15 |
 | Vow | 1.15 | WIP | 12-14 |
 | Offense | 1.25 | WIP | 14-18 |
 | March | 1.6 | WIP | 16-20 |
