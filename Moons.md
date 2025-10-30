@@ -15,8 +15,9 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Rend | 1.8 | WIP | 19-23 |
 | Dine | 1.8 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
 
-See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons) 
-See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors)
+See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons).
+
+See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors).
 
 We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)'s AddV73Extra tweak for Dine currently as have modded scrap that would otherwise mix in with the 200+ scrap count, leading to Dine being entirely unbalanced.
 
