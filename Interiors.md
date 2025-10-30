@@ -86,6 +86,7 @@ Vanilla weight per Moon:
 Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft
 
 | Moon | Facility | Manor | Mineshaft | Deep Mines | Office | Tower | Storehouse | Backrooms | Fractured Complex | Toy Store | Greenhouse | Spooky Manor | Rubber Rooms | Grand Armory | Art Gallery | Atlantean Citadel |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Experimentation | 9868 | 33 | 99 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 
