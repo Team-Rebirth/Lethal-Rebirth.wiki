@@ -125,6 +125,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, and proper hazard deactivation signals.
 - [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
 - [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
+- [DiFFoZTweaks](https://thunderstore.io/c/lethal-company/p/DiFFoZ/DiFFoZTweaks/): Limits MoreCompanyCosmetics, makes taskbar flash when game awaits input, fixes Soft Mask Incompatibility, allows BepInEx blacklist.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adjusts Drop Ship Item limit. Decreases menu music volume. Allows Quota Rollover with team death penalty. Calculates Overtime Bonus based on sold scrap. Increases Starting Money for each player joining the lobby. Makes player (and Mirages) & dropship scannable. Add `F` for flashlight hotkey and allows only one active flashlight. Makes all tool scannable. 
 - [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Makes the sprint meter accurate and change when using TZP.
 - [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
@@ -143,7 +144,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [LethalSettings by willis81808](https://thunderstore.io/c/lethal-company/p/willis81808/LethalSettings/): Allows you to change mod specific settings. Currently only used by [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/).
 - [LethalSponge by Scoops](https://thunderstore.io/c/lethal-company/p/Scoops/LethalSponge/): Decreases RAM & VRAM usage in exchange for longer inital loading time, optimizes general performance greatly.
 - [LoadingScreen by Bertogim](https://thunderstore.io/c/lethal-company/p/Bertogim/LoadingScreen/).
-- [LobbyControl_Experimental by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl_Experimental/): Allows re-opening the lobby per terminal in orbit (**late joining**) as well as changing other lobby settings + lobby fixes. More in our [Terminal Guide](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/docs/Terminal.md) (WIP).
+- [LobbyControl_Experimental by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl_Experimental/): Allows re-opening the lobby per terminal in orbit (**late joining**) as well as changing other lobby settings + lobby fixes.
 - [LobbyImprovements by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/LobbyImprovements/): Adds lobby codes & IDs as well as LAN & Steam playing improvements.
 - [MelaniesVoice by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/MelaniesVoice/): Adds text-to-speech.
 - [SnowyHolidayDropship by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SnowyHolidayDropship/): Brings back the holiday dropship with a high chance on snowy moons, a very small chance elsewhere, and also adds a small chance for the old music from an early teaser video.
@@ -206,6 +207,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [SCP_Foundation_Suit](https://thunderstore.io/c/lethal-company/p/TeamClark/SCP_Foundation_Suit/)
 - [SimpleCompany by Smxrez](https://thunderstore.io/c/lethal-company/p/Smxrez/SimpleCompany/): MoreCompany cosmetics.
 - [StarTrekSuitsCore by Nikki](https://thunderstore.io/c/lethal-company/p/Nikki/StarTrekSuitsCore/)
+- [SuitSaver](https://thunderstore.io/c/lethal-company/p/Hexnet111/SuitSaver/): Saves last used suit.
 - [SuitsPlus by FREAKS](https://thunderstore.io/c/lethal-company/p/Nikki/StarTrekSuitsCore/)
 - [suitsTerminal by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/suitsTerminal/): Lets you select suits per terminal with a webcam-like preview.
 - [The_Femmployee_Mod](https://thunderstore.io/c/lethal-company/p/TiltedTomb/The_Femmployee_Mod/): Adds a customizable androgenous-feminine suit with multiple body parts, proportion sliders, and similar.
@@ -215,6 +217,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ## Fixes
 
+- [ApparatusFix](https://thunderstore.io/c/lethal-company/p/mrov/ApparatusFix/): Fixes Apparatus desync.
 - [BagConfig by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/BagConfig/): Fixes a meriad of Bag Belt related bugs.
 - [BarberFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/BarberFixes/): Enables intended spawn behavior.
 - [Boombox_Sync_Fix by FutureSavior](https://thunderstore.io/c/lethal-company/p/FutureSavior/Boombox_Sync_Fix/)
@@ -250,6 +253,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [LethalPerformance by DiFFoZ](https://thunderstore.io/c/lethal-company/p/DiFFoZ/LethalPerformance/): Optimizes CPU time and minimizes GC allocation to remove lag spikes.
 - [LightsOut by mrov](https://thunderstore.io/c/lethal-company/p/mrov/LightsOut/): Makes items that emit light stop emitting light when placed in the ship, improving framerate.
 - [Loadstone by AdiBTW](https://thunderstore.io/c/lethal-company/p/AdiBTW/Loadstone/): Reduces stutter/lag when loading a level.
+- [DissonanceVoiceSettings](https://thunderstore.io/c/lethal-company/p/lukeprime/DissonanceVoiceSettings/): Improves management of voice chat data packages & similar.
 - [ReXuvination by XuXiaolan](https://thunderstore.io/c/lethal-company/p/XuXiaolan/ReXuvination/) for optimization to collision performance.
 
 ## Libraries & APIs
