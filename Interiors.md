@@ -24,7 +24,7 @@ Here a list of all interiors and their weights across moons.
 
 ## Interior Weights
 
-No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 1000 weight for each moon to be able to fine-tune their chances. Anything related to this is a complete WIP and is not yet at all implemented in the modpack; Only chance to the weights we did so far was set all weights to 0 for the vanilla mineshaft in favor of Wesley's expanded one. Other than that we gave some of Wesleys interiors miniscule chances on other vanilla moons as those rarely have Wesley's interiors featured.
+No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 10000 weight for each moon to be able to fine-tune their chances. Anything related to this is a complete WIP and is not yet at all implemented in the modpack; Only chance to the weights we did so far was set all weights to 0 for the vanilla mineshaft in favor of Wesley's expanded one. Other than that we gave some of Wesleys interiors miniscule chances on other vanilla moons as those rarely have Wesley's interiors featured.
 
 Our goal with a reweighting of interiors would also be to come closer to how they are distributed in vanilla.
 
@@ -68,24 +68,139 @@ Vanilla weight per Moon:
 - Embrion: 300, 10, 44 = 354
 - Liquidation: 118, 300, 0 = 418
 
-Vanilla Percentage per Moon:
+Vanilla (ButteRyBalance interference?) Percentage per Moon:
 - Experimentation: ~98.7%, ~0.33%, ~0.987%
 - Assurance: ~87.5%, ~0.875%, ~11.66%
 - Vow: ~54.25%, ~0.54%, ~45.21%
 - Offense: ~59.52%, ~0.79%, ~39.68%
 - March: 100%, 0%, 0%
-- Adamance: ~66.96%, ~2.9%, ~30.13%
+- Adamance: ~66.96%, ~2.90%, ~30.13%
 - Rend: ~1.5%, ~90.1%, ~8.4%
 - Dine: ~1.57%, ~67.11%, ~31.32%
 - Titan: ~63.56%, ~12.08%, ~24.36%
 - Artifice:  ~14.95%, ~35.28&, ~49.77%
 - Embrion: ~84.75%, ~2.82%, ~12.43%
-- Liquidation: ~28.23%, ~71.77%
+- Liquidation: ~28.23%, ~71.77%, 0%
 
 Experimentation:
-- Facility:
-- Manor:
+- Facility: 9868
+- Manor: 33
+- Mineshaft: 99
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Assurance:
+- Facility: 8750
+- Manor: 88
+- Mineshaft: 1162
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Vow:
+- Facility: 5425
+- Manor: 54
+- Mineshaft: 4521
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Offense:
+- Facility: 5259
+- Manor: 79
+- Mineshaft: 3968
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+March:
+- Facility: 10000
+- Manor: 0
 - Mineshaft: 0
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Adamance:
+- Facility: 6696
+- Manor: 290
+- Mineshaft: 3013
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+
+Rend:
+- Facility: 
+- Manor: 
+- Mineshaft: 
 - DeepcoreMines:
 - LC Office: 
 - Tower:
