@@ -55,10 +55,7 @@ Default values Mineshaft:
 Experimentation:3,Assurance:40,Vow:250,Adamance:135,Rend:28,Dine:140,Offense:200,Titan:115,Artifice:213,Embrion:44
 
 Vanilla weight per Moon:
-- Experimentation: 300 factory, 1 Manor, 3 Mineshaft = 304
-- Assurance: 300 factory, 3 Manor, 40 Mineshaft = 343
-- Vow: 300 factory, 3 Manor, 250 Mineshaft = 553
-- Offense: 300 factory, 4 Manor, 200 Mineshaft = 504
+
 - March: 100% factory, no weights (probably because of multiple fire exits feature)
 - Adamance: 300 factory, 13 Manor, 135 Mineshaft = 448
 - Rend: 5 factory, 300 Manor, 28 Mineshaft = 333
@@ -67,20 +64,28 @@ Vanilla weight per Moon:
 - Artifice: 64 factory, 151 manor, 213 mineshaft = 428
 - Embrion: 300, 10, 44 = 354
 - Liquidation: 118, 300, 0 = 418
+- Assurance: 300 factory, 3 Manor, 40 Mineshaft = 343
+- Vow: 300 factory, 3 Manor, 250 Mineshaft = 553
+- Offense: 300 factory, 4 Manor, 200 Mineshaft = 504
 
-Vanilla (ButteRyBalance interference?) Percentage per Moon:
-- Experimentation: ~98.7%, ~0.33%, ~0.987%
-- Assurance: ~87.5%, ~0.875%, ~11.66%
-- Vow: ~54.25%, ~0.54%, ~45.21%
-- Offense: ~59.52%, ~0.79%, ~39.68%
-- March: 100%, 0%, 0%
-- Adamance: ~66.96%, ~2.90%, ~30.13%
-- Rend: ~1.5%, ~90.1%, ~8.4%
-- Dine: ~1.57%, ~67.11%, ~31.32%
-- Titan: ~63.56%, ~12.08%, ~24.36%
-- Artifice:  ~14.95%, ~35.28&, ~49.77%
-- Embrion: ~84.75%, ~2.82%, ~12.43%
-- Liquidation: ~28.23%, ~71.77%, 0%
+**Vanilla Interior Weights & Chances**
+
+`Weight (Percent)`
+
+| Moon | Facility | Manor | Mineshaft |
+|---|---|---|---|
+| Experimentation | 300 (~98.7%) | 1 (~0.33%) | 3 (~0.987%) |
+| Assurance | 300 (~87.5%) | 3 (~0.875%) | 40 (~11.66%) |
+| Vow | 300 (~54.25%) | 3 (~0.54%) | 250 (~45.21%) |
+| Offense | ~59.52% | ~0.79% | ~39.68% |
+| March | 100% | 0% | 0% |
+| Adamance | ~66.96% | ~2.90% | ~30.13% |
+| Rend | ~1.5% | ~90.1% | ~8.4% |
+| Dine | ~1.57% | ~67.11% | ~31.32% |
+| Titan | ~63.56% | ~12.08% | ~24.36% |
+| Artifice |  ~14.95% | ~35.28% | ~49.77% |
+| Embrion | ~84.75% | ~2.82% | ~12.43% |
+| Liquidation | ~28.23% | ~71.77% | 0% |
 
 Experimentation:
 - Facility: 9868
