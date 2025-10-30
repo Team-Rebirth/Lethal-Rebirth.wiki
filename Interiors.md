@@ -5,7 +5,7 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 Here a list of all interiors and their weights across moons.
 
 - [Vanilla] Facility (Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits)
-- [Vanilla] Haunted Mansion (Level2Flow)
+- [Vanilla] Manor (aka.Haunted Mansion, Level2Flow)
 - [Vanilla] Mineshaft (Level3Flow)
 - [Modded:Beanie] DeepcoreMines ()
 - [Modded:Piggy] LC Office ()
@@ -24,13 +24,34 @@ Here a list of all interiors and their weights across moons.
 
 ## Interior Weights
 
-No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 1000 weight for each moon to be able to fine-tune their chances.
+No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 1000 weight for each moon to be able to fine-tune their chances. Anything related to this is a complete WIP and is not yet at all implemented in the modpack; Only chance to the weights we did so far was set all weights to 0 for the vanilla mineshaft in favor of Wesley's expanded one. Other than that we gave some of Wesleys interiors miniscule chances on other vanilla moons as those rarely have Wesley's interiors featured.
+
+Our goal with a reweighting of interiors would also be to come closer to how they are distributed in vanilla.
 
 The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded & improved variant to be active.
 
 Moon:
 - Facility:
-- Haunted Mansion:
+- Manor:
+- Mineshaft: 0
+- DeepcoreMines:
+- LC Office: 
+- Tower:
+- Storehouse:
+- Liminal Facility:
+- Fractured Complext:
+- Toy Store:
+- Greenhouse:
+- Spooky Manor:
+- Rubber Rooms:
+- Grand Amory:
+- Expanded Mineshaft:
+- Art Gallery:
+- Atlantean Citadel:
+
+Experimentation:
+- Facility:
+- Manor:
 - Mineshaft: 0
 - DeepcoreMines:
 - LC Office: 
