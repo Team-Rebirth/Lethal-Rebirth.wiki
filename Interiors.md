@@ -2,27 +2,27 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 
 ## Interiors List
 
-Here a list of all interiors and their weights across moons.
+Here is a list of all interiors featured in this modpack with all name variants and such that you may encounter/find. The "Rarity" is simply orientation; Common interiors are usually among the most likely ones on many moons while uncommon interiors only have low chances and max. 1-2 moons that are an exception to this. Rare interiors do not have any moons they have high chances on.
 
-| Vanilla/Modded | Creator | Name(s) | Dungeon Flow |
-|---|---|---|---|
-| Vanilla | Zeekers | Facility (aka. Factory) | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits |
-| Vanilla | Zeekers | Manor (aka. Haunted Mansion) | Level2Flow |
-| Vanilla | Zeekers | Mineshaft | Level3Flow |
-| Modded | Beanie | Deep Mines (aka. Deepcore Mines) | deepmines |
-| Modded | Piggy | Office | OfficeDungeonFlow |
-| Modded | Generic | Tower | TowerFlow |
-| Modded | Generic | Storehouse | StorehouseFlow |
-| Modded | Generic | Backrooms (aka. Liminal Facility) | BackroomsFlow |
-| Modded | Wesley | Fractured Complex | FracturedComplexFlow |
-| Modded | Wesley | Toy Store | ToyStoreFlow |
-| Modded | Wesley | Greenhouse | GreenhouseFlow |
-| Modded | Wesley | Spooky Manor | SpookyManorFlow |
-| Modded | Wesley | Rubber Rooms | RubberRoomsFlow |
-| Modded | Wesley | Grand Armory | GrandArmoryFlow |
-| Modded | Wesley | Expanded Mineshaft | Level3FlowButCooler |
-| Modded | Wesley | Art Gallery | MuseumInteriorFlow |
-| Modded | Wesley | Atlantean Citadel | AquaticDungeonFlow |
+| Vanilla/Modded | Creator | Name(s) | Dungeon Flow | Rarity |
+|---|---|---|---|---|
+| Vanilla | Zeekers | Facility (aka. Factory) | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Common |
+| Vanilla | Zeekers | Manor (aka. Haunted Mansion) | Level2Flow | Uncommon |
+| Vanilla | Zeekers | Mineshaft | Level3Flow | Disabled |
+| Modded | Beanie | Deep Mines (aka. Deepcore Mines) | deepmines | Uncommon |
+| Modded | Piggy | Office | OfficeDungeonFlow | Rare |
+| Modded | Generic | Tower | TowerFlow | Common |
+| Modded | Generic | Storehouse | StorehouseFlow | Common |
+| Modded | Generic | Backrooms (aka. Liminal Facility) | BackroomsFlow | Uncommon |
+| Modded | Wesley | Fractured Complex | FracturedComplexFlow | Common |
+| Modded | Wesley | Toy Store | ToyStoreFlow | Uncommon |
+| Modded | Wesley | Greenhouse | GreenhouseFlow | Rare |
+| Modded | Wesley | Spooky Manor | SpookyManorFlow | Uncommon |
+| Modded | Wesley | Rubber Rooms | RubberRoomsFlow | Rare |
+| Modded | Wesley | Grand Armory | GrandArmoryFlow | Rare |
+| Modded | Wesley | Expanded Mineshaft | Level3FlowButCooler | Common |
+| Modded | Wesley | Art Gallery | MuseumInteriorFlow | Rare |
+| Modded | Wesley | Atlantean Citadel | AquaticDungeonFlow | Rare |
 
 ## Interior Weights
 
