@@ -8,7 +8,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Offense | 1.25 | WIP | 14-18 |
 | March | 1.6 | WIP | 16-20 |
 | Adamance | 1.18 | WIP | 19-23 |
-| Rend | 1.8 | WIP | 19-23 |
+| Rend | 1.8 | WIP | 18-26 |
 | Dine | 1.8 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
 | Titan | 2.2 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
 | Artifice | 1.8 | WIP | 26-31 |
