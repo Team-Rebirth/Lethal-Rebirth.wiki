@@ -32,7 +32,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [AudibleHydraulics by dragonmcmx](https://thunderstore.io/c/lethal-company/p/dragonmcmx/AudibleHydraulics/): Makes Enemies capable of hearing the ship door open and close.
 - [BiggerShip by mrov](https://thunderstore.io/c/lethal-company/p/mrov/BiggerShip/): Makes the ship bigger in a vanilla-like way.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds planetpreview akin to v38.
-- [FurnitureLock by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/FurnitureLock/): Allow pre-defined spawn locations and auto unlocking of furniture.
+- [FurnitureLock by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/FurnitureLock/): Allows pre-defined spawn locations and auto unlocking of furniture.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adds better & extra ship monitors, fixes item rotation saving on ship. Adds 15° rotation steps for furniture and adds options for counterclockwise furniture rotation & free rotation. Adds collision check for ship furniture. Adds scan node for lightswitch. Reduces Inverse Teleporter cooldown.
 - [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds various upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)
 - [Lethal_Doors_Fixed by Entity378](https://thunderstore.io/c/lethal-company/p/Entity378/Lethal_Doors_Fixed/): Makes the ship doors lethal to both players and enemies.
