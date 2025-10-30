@@ -4,23 +4,25 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 
 Here a list of all interiors and their weights across moons.
 
-- [Vanilla] Facility (aka. Factory, Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits)
-- [Vanilla] Manor (aka.Haunted Mansion, Level2Flow)
-- [Vanilla] Mineshaft (Level3Flow)
-- [Modded:Beanie] Deep Mines (aka. Deepcore Mines, deepmines)
-- [Modded:Piggy] Office (OfficeDungeonFlow)
-- [Modded:Generic] Tower (TowerFlow)
-- [Modded:Generic] Storehouse (StorehouseFlow)
-- [Modded:Generic] Backrooms (aka. Liminal Facility, BackroomsFlow)
-- [Modded:Wesley] Fractured Complex (FracturedComplexFlow)
-- [Modded:Wesley] Toy Store (ToyStoreFlow)
-- [Modded:Wesley] Greenhouse (GreenhouseFlow)
-- [Modded:Wesley] Spooky Manor (SpookyManorFlow)
-- [Modded:Wesley] Rubber Rooms (RubberRoomsFlow)
-- [Modded:Wesley] Grand Armory (GrandArmoryFlow)
-- [Modded:Wesley] Expanded Mineshaft (Level3FlowButCooler)
-- [Modded:Wesley] Art Gallery (MuseumInteriorFlow)
-- [Modded:Wesley] Atlantean Citadel (AquaticDungeonFlow)
+| Vanilla/Modded | Creator | Name(s) | Dungeon Flow |
+|---|---|---|---|
+| Vanilla | Zeekers | Facility (aka. Factory) | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits |
+| Vanilla | Zeekers | Manor (aka. Haunted Mansion) | Level2Flow |
+| Vanilla | Zeekers | Mineshaft | Level3Flow |
+| Modded | Beanie | Deep Mines (aka. Deepcore Mines) | deepmines |
+| Modded | Piggy | Office | OfficeDungeonFlow |
+| Modded | Generic | Tower | TowerFlow |
+| Modded | Generic | Storehouse | StorehouseFlow |
+| Modded | Generic | Backrooms (aka. Liminal Facility) | BackroomsFlow |
+| Modded | Wesley | Fractured Complex | FracturedComplexFlow |
+| Modded | Wesley | Toy Store | ToyStoreFlow |
+| Modded | Wesley | Greenhouse | GreenhouseFlow |
+| Modded | Wesley | Spooky Manor | SpookyManorFlow |
+| Modded | Wesley | Rubber Rooms | RubberRoomsFlow |
+| Modded | Wesley | Grand Armory | GrandArmoryFlow |
+| Modded | Wesley | Expanded Mineshaft | Level3FlowButCooler |
+| Modded | Wesley | Art Gallery | MuseumInteriorFlow |
+| Modded | Wesley | Atlantean Citadel | AquaticDungeonFlow |
 
 ## Interior Weights
 
