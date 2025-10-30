@@ -5,7 +5,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 1. [Rend](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Moons#Rend)
 
 | Moons | Interior Size | Primary Interior | Scrap Count |
-|---|---|---|
+|---|---|---|---|
 | Experimentation | 1 | WIP | 11-15 |
 | Assurance | 1 | WIP | 11-15 |
 | Vow | 1.15 | WIP | 12-14 |
@@ -15,7 +15,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Rend | 1.8 | WIP | 19-23 |
 
 See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons) 
-See [here for concrete interior weights](
+See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors)
 
 ## Rend
 
