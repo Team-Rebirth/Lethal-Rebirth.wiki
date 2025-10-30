@@ -30,40 +30,6 @@ Our goal with a reweighting of interiors would also be to come closer to how the
 
 The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded & improved variant to be active.
 
-Moon:
-- Facility:
-- Manor:
-- Mineshaft: 0
-- DeepcoreMines:
-- LC Office: 
-- Tower:
-- Storehouse:
-- Liminal Facility:
-- Fractured Complext:
-- Toy Store:
-- Greenhouse:
-- Spooky Manor:
-- Rubber Rooms:
-- Grand Amory:
-- Expanded Mineshaft:
-- Art Gallery:
-- Atlantean Citadel:
-
-Default values Factory: Experimentation:300,Assurance:300,Vow:300,Adamance:300,Rend:5,Dine:7,Offense:300,Titan:300,Artifice:64,Liquidation:118,Embrion:300
-Default values Manor: Experimentation:1,Assurance:3,Vow:3,Adamance:13,Rend:300,Dine:300,Offense:4,Titan:57,Artifice:151,Liquidation:300,Embrion:10
-Default values Mineshaft: 
-Experimentation:3,Assurance:40,Vow:250,Adamance:135,Rend:28,Dine:140,Offense:200,Titan:115,Artifice:213,Embrion:44
-
-Vanilla weight per Moon:
-
-- Rend: 5 factory, 300 Manor, 28 Mineshaft = 333
-- Dine: 7 factory. 300 Manor, 140 Mineshaft = 447
-- Titan: 300 factory, 57 Manor, 115 Mineshaft = 472
-- Artifice: 64 factory, 151 manor, 213 mineshaft = 428
-- Embrion: 300, 10, 44 = 354
-- March: 100% factory, no weights (probably because of multiple fire exits feature)
-- Adamance: 300 factory, 13 Manor, 135 Mineshaft = 448
-
 **Vanilla Interior Weights & Chances**
 
 `Weight (Percent)`
