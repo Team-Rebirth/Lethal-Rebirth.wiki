@@ -1,8 +1,4 @@
-In this page we intend to detail our vision and reasoning for the way we balance and add moons.
-
-## List of Contents
-
-1. [Rend](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Moons#Rend)
+In this page we intend to detail our vision and reasoning for the way we balance and add moons. WIP.
 
 | Moons | Interior Size | Primary Interior | Scrap Count |
 |---|---|---|---|
