@@ -54,6 +54,12 @@ Default values Manor: Experimentation:1,Assurance:3,Vow:3,Adamance:13,Rend:300,D
 Default values Mineshaft: 
 Experimentation:3,Assurance:40,Vow:250,Adamance:135,Rend:28,Dine:140,Offense:200,Titan:115,Artifice:213,Embrion:44
 
+Per Moon:
+- Experimentation: 300 facility, 1 Manor, 3 Mineshaft = 304
+- Assurance: 300 facility, 3 Manor, 40 Mineshaft = 343
+- Vow: 300 Facility, 3 Manor, 250 Mineshaft = 553
+- Offense: 300 facility, 4 Manor, 200 Mineshaft = 504
+- March: ???
 
 Experimentation:
 - Facility:
