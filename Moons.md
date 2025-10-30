@@ -11,7 +11,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Rend | 1.8 | WIP | 19-23 |
 | Dine | 1.8 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
 | Titan | 2.2 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
-| Artifice | 1.8 | WIP | 19-23 |
+| Artifice | 1.8 | WIP | 26-30 |
 | Embrion | 1.4 | Grand Armory, Mineshaft | 15-23 |
 
 See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons).
