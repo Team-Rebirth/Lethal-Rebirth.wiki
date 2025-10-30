@@ -1,3 +1,5 @@
+> This is planning for a future version!
+
 In this page we intend to detail our vision and reasoning for the way we balance and add moons. WIP.
 
 | Moons | Interior Size | Primary Interior | Scrap Count |
