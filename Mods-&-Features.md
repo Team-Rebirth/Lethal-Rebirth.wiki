@@ -94,6 +94,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds snowy giant and charred  skin.
 - [CoilHeadStare by TwinDimensionalProductions](https://thunderstore.io/c/lethal-company/p/TwinDimensionalProductions/CoilHeadStare/): Makes the Coil-Head stare back.
 - [DynamicJesterCrank by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/DynamicJesterCrank/): Makes the jester crank faster and faster...
+- [FairAI by TheFluff](https://thunderstore.io/c/lethal-company/p/TheFluff/FairAI/): Allows mines and spiketraps to kill enemies and quicksand to slow them.
 - [JesterStompShake by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/JesterStompShake/): Adds screenshake for the Jester's steps.
 - [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg). <mark>YesFox is bracklisted in DiFFoZTweaks, thus this mod has not effect.</mark>
 - [Locker by zealsprince](https://thunderstore.io/c/lethal-company/p/zealsprince/Locker/): Adds a new hazard-like monster that can be used both for and against you.
@@ -110,6 +111,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 ### Hazards
 
 - [DoorBreach by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/DoorBreach/): Landmines and Turrets can now destroy doors.
+- [FairAI by TheFluff](https://thunderstore.io/c/lethal-company/p/TheFluff/FairAI/): Allows mines and spiketraps to kill enemies and quicksand to slow them.
 - [LaserPointerDetonator by Kittenji](https://thunderstore.io/c/lethal-company/p/Kittenji/LaserPointerDetonator/): The laserpointer can detonate landmines now.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds proper hazard deactivation signals and makes closing shelter doors lethal.
 - [TestAccountVariety by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/TestAccountVariety/): Adds new prison mine hazard.
