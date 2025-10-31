@@ -30,6 +30,7 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
 All changes to the ship in- and exterior, its monitors, and more.
 
 - [AudibleHydraulics by dragonmcmx](https://thunderstore.io/c/lethal-company/p/dragonmcmx/AudibleHydraulics/): Makes Enemies capable of hearing the ship door open and close.
+- [AutoScroll by mrov](https://thunderstore.io/c/lethal-company/p/mrov/AutoScroll/): Scrolls the Ship Screen's text.
 - [BiggerShip by mrov](https://thunderstore.io/c/lethal-company/p/mrov/BiggerShip/): Makes the ship bigger in a vanilla-like way.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds planetpreview akin to v38.
 - [FurnitureLock by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/FurnitureLock/): Allows pre-defined spawn locations and auto unlocking of furniture.
@@ -55,7 +56,6 @@ All changes to the ship in- and exterior, its monitors, and more.
 ## Moons
 
 - [Atlas by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/Atlas/): Adds new, and better, HDRI skyboxes to moons.
-- [AutoScroll by mrov](https://thunderstore.io/c/lethal-company/p/mrov/AutoScroll/): Scrolls the Ship Screen's text.
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Adds different moon & weather-dependent fog presets, which change fog density and hue. [Set-up Details, here](docs/BetterFog.md).
 - [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Enables two-handed scrap climbing & ladder sprint.
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: 
