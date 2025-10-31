@@ -45,24 +45,25 @@ For each preset like `Dust` there is a Foggy equivalent like `Foggy Dust` which 
 
 It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Dine, there is a blizzard-like fog-condition, which kind of cycles between more and less density; Just like a blizzard when the wind blows at full strength and shortly calms only to be followed by another blow.
 
-| Preset Name | Where | Density | Hue |
-|---|---|---|---|
-| `(Foggy) Experimentation` | For Experimentation. | 650 (735) | r=0.45,g=0.35,b=0.25 |
-| `(Foggy) Dust` | For Assurance, Offense, and Embrion. | 650 (890) | r=0.35,g=0.25,b=0.25|
-| `(Foggy) Forest` | For Vow & March. | 700 (850) | r=0.05,g=0.23,b=0.3 |
-| `(Foggy) Adamance` | For Adamance. | 760 (930) | r=0.05,g=0.17,b=0.25 |
-| `(Foggy) Blizzard` | For Rend & Dine. | 975 (980) | r=2.5,g=2.5,b=3 |
-| `(Foggy) Titan` | For Titan. | 925 (965) | r=0.7,g=0.9,b=1.1 |
-| `(Foggy) Artifice` | For Artifice. | 875 (975) | r==1,g=0.5,b=0.25 |
-| `Eclipsed (Blizzard)` | For `Eclipsed` on all **non-blizzard moons (/blizzard moons).** | 900 (970) | r=0.19,g=0.05,b=0 |
-| `Eclipsed Experimentaion` | For `Eclipsed` on Experimentation. | WIP | WIP |
-| `Eclipsed Artifice` | For `Eclipsed` on Artifice. | WIP | WIP |
+
+| Preset Name               | Where                                                           | Density   | Hue                  |
+| ------------------------- | --------------------------------------------------------------- | --------- | -------------------- |
+| `(Foggy) Experimentation` | For Experimentation.                                            | 650 (735) | r=0.45,g=0.35,b=0.25 |
+| `(Foggy) Dust`            | For Assurance, Offense, and Embrion.                            | 650 (890) | r=0.35,g=0.25,b=0.25 |
+| `(Foggy) Forest`          | For Vow & March.                                                | 700 (850) | r=0.05,g=0.23,b=0.3  |
+| `(Foggy) Adamance`        | For Adamance.                                                   | 760 (930) | r=0.05,g=0.17,b=0.25 |
+| `(Foggy) Blizzard`        | For Rend & Dine.                                                | 975 (980) | r=2.5,g=2.5,b=3      |
+| `(Foggy) Titan`           | For Titan.                                                      | 925 (965) | r=0.7,g=0.9,b=1.1    |
+| `(Foggy) Artifice`        | For Artifice.                                                   | 875 (975) | r==1,g=0.5,b=0.25    |
+| `Eclipsed (Blizzard)`     | For `Eclipsed` on all **non-blizzard moons (/blizzard moons).** | 900 (970) | r=0.19,g=0.05,b=0    |
+| `Eclipsed Experimentaion` | For `Eclipsed` on Experimentation.                              | WIP       | WIP                  |
+| `Eclipsed Artifice`       | For `Eclipsed` on Artifice.                                     | WIP       | WIP                  |
 
 #### Standard Presets
 
 We have maintained the 4 main default presets Better Fog adds and renamed them. We do not use them though.
 
-| Preset Name | Where | Density | Hue |
-|---|---|---|---|
+| Preset Name           | Where   | Density       | Hue                  |
+| --------------------- | ------- | ------------- | -------------------- |
 | (Foggy/Misty) Default | Unused. | 735 (870/620) | r=0.19,g=0.28,b=0.37 |
-| Mist | Unused. | 0 | r=1,g=1,b=1 |
+| Mist                  | Unused. | 0             | r=1,g=1,b=1          |
