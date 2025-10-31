@@ -4,17 +4,17 @@ In this page we intend to detail our vision and reasoning for the way we balance
 
 | Moons | Interior Size | Primary Interior | Scrap Count |
 |---|---|---|---|
-| Experimentation | 1 | WIP | 11-14 |
-| Assurance | 1 | WIP | 12-15 |
-| Vow | 1.15 | WIP | 12-14 |
-| Offense | 1.25 | WIP | 14-18 |
-| March | 1.6 | WIP | 16-20 |
-| Adamance | 1.18 | WIP | 19-23 |
-| Rend | 1.6 | WIP | 18-26 |
-| Dine | 1.8 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
-| Titan | 2.2 | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
-| Artifice | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (1.8-2) | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (31-37) |
-| Embrion | 1.6 | Grand Armory, Mineshaft | 19-27 |
+| Experimentation | 1 | Facility, Mineshaft | 11-14 |
+| Assurance | 1 | Facility, Mineshaft | 12-15 |
+| Vow | 1.15 | Mineshaft, Facility | 12-14 |
+| Offense | 1.25 | Mineshaft, Facility | 14-18 |
+| March | 1.6 | Facility | 16-20 |
+| Adamance | 1.18 | Facility, Mineshaft | 19-23 |
+| Rend | 1.6 | Manor, Mineshaft | 18-26 |
+| Dine | 1.8 | Manor, Mineshaft | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
+| Titan | 2.2 | Mineshaft, Facility | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
+| Artifice | Facility, Mineshaft Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (1.8-2) | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (31-37) |
+| Embrion | 1.6 | Mineshaft, Facility | 19-27 |
 
 See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons).
 
