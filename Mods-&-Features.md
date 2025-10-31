@@ -95,7 +95,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [CoilHeadStare by TwinDimensionalProductions](https://thunderstore.io/c/lethal-company/p/TwinDimensionalProductions/CoilHeadStare/): Makes the Coil-Head stare back.
 - [DynamicJesterCrank by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/DynamicJesterCrank/): Makes the jester crank faster and faster...
 - [JesterStompShake by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/JesterStompShake/): Adds screenshake for the Jester's steps.
-- [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg).
+- [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg). <mark>YesFox is bracklisted in DiFFoZTweaks, thus this mod has not effect.</mark>
 - [Locker by zealsprince](https://thunderstore.io/c/lethal-company/p/zealsprince/Locker/): Adds a new hazard-like monster that can be used both for and against you.
 - [LooseJesterSpring by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/LooseJesterSpring/): Makes the jester pop when hit too much.
 - [Mimics by x753](https://thunderstore.io/c/lethal-company/p/x753/Mimics/): Adds rare mimic fire exits that kill the player. It has tells.
@@ -105,7 +105,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [SmartEnemyPathfinding by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/SmartEnemyPathfinding/): Allows Masked enemies to use elevators in modded interiors and search for players more naturally.
 - [TheCabinet](https://thunderstore.io/c/lethal-company/p/Cabinet_crew/TheCabinet/): Adds a shy, clingy, and potentially helpful creature.
 - [Wesleys_Ememy_Variants by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/Wesleys_Ememy_Variants/): Adds Enemy variants for Wesley's Weathers and Interiors.
-- [YesFox by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/YesFox/): Re-enables vain shroud spawning and the kidnapper fox.
+- [YesFox by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/YesFox/): Re-enables vain shroud spawning and the kidnapper fox. <mark>YesFox is bracklisted in DiFFoZTweaks, thus this mod has not effect.</mark>
 
 ### Hazards
 
