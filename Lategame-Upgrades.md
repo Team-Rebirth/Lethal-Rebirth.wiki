@@ -20,7 +20,7 @@ Overview of all upgrades that are enabled to be bought or auto-enabled:
 
 | Upgrade Name | Effect | To buy/Enabled |
 |---|---|---|
-| 
+| Sigurd Access | Allows Company buy chance to go up to 125% on any day | Enabled |
 
 ## Pricing System
 
