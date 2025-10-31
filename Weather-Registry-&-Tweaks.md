@@ -48,13 +48,14 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 
 ### Bad Weathers
 
-- Foggy: 60
-- Rainy: 60
+- Foggy: 50
+- Rainy: 50
 - Flooded: 40
 - Stormy: 40
 - Eclipsed: 20
 - Blackout: 40
-- Hurricane: 60
+- Earthquake: 40
+- Hurricane: 40
 - Forsaken: 25
 - ~~Hallowed: 0~~
 
@@ -90,13 +91,14 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 
 - Any None: 335
 - Any Cloudy: 140
-- Any Foggy: 105
-- Any Rainy: 176
+- Any Foggy: 95
+- Any Rainy: 166
 - Any Flooded: 83
 - Any Stormy: 171
 - Any Eclipsed: 53
 - Any Blackout: 116
-- Any Hurricane: 60
+- Any Earthquake: 40
+- Any Hurricane: 40
 - Any Forsaken: 25
 
 ## Relational Weather Weights
