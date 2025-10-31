@@ -6,26 +6,26 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 
 Here is a list of all interiors featured in this modpack with all name variants and such that you may encounter/find. The "Rarity" is simply orientation; Common interiors are usually among the most likely ones on many moons while uncommon interiors only have low chances and max. 1-2 moons that are an exception to this. Rare interiors do not have any moons they have high chances on.
 
-| Vanilla/Modded | Creator | Name(s) | Dungeon Flow | Rarity |
-|---|---|---|---|---|
-| Vanilla | Zeekers | Facility (aka. Factory) | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Disabled |
-| Vanilla | Zeekers | Manor (aka. Haunted Mansion) | Level2Flow | Uncommon |
-| Vanilla | Zeekers | Mineshaft | Level3Flow | Disabled |
-| Modded | Beanie | Deep Mines (aka. Deepcore Mines) | deepmines | Uncommon |
-| Modded | Piggy | Office | OfficeDungeonFlow | Rare |
-| Modded | Generic | Tower | TowerFlow | Common |
-| Modded | Generic | Storehouse | StorehouseFlow | Common |
-| Modded | Generic | Backrooms (aka. Liminal Facility) | BackroomsFlow | Uncommon |
-| Modded | Wesley | Fractured Complex | FracturedComplexFlow | Common |
-| Modded | Wesley | Toy Store | ToyStoreFlow | Uncommon |
-| Modded | Wesley | Greenhouse | GreenhouseFlow | Rare |
-| Modded | Wesley | Spooky Manor | SpookyManorFlow | Uncommon |
-| Modded | Wesley | Rubber Rooms | RubberRoomsFlow | Rare |
-| Modded | Wesley | Grand Armory | GrandArmoryFlow | Rare |
-| Modded | Wesley | Expanded Facility | ExpandedFacility | Common |
-| Modded | Wesley | Expanded Mineshaft | Level3FlowButCooler | Common |
-| Modded | Wesley | Art Gallery | MuseumInteriorFlow | Rare |
-| Modded | Wesley | Atlantean Citadel | AquaticDungeonFlow | Rare |
+| Vanilla/Modded | Creator | Name(s)                           | Dungeon Flow                                     | Rarity   |
+| -------------- | ------- | --------------------------------- | ------------------------------------------------ | -------- |
+| Vanilla        | Zeekers | Facility (aka. Factory)           | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Disabled |
+| Vanilla        | Zeekers | Manor (aka. Haunted Mansion)      | Level2Flow                                       | Uncommon |
+| Vanilla        | Zeekers | Mineshaft                         | Level3Flow                                       | Disabled |
+| Modded         | Beanie  | Deep Mines (aka. Deepcore Mines)  | deepmines                                        | Uncommon |
+| Modded         | Piggy   | Office                            | OfficeDungeonFlow                                | Rare     |
+| Modded         | Generic | Tower                             | TowerFlow                                        | Common   |
+| Modded         | Generic | Storehouse                        | StorehouseFlow                                   | Common   |
+| Modded         | Generic | Backrooms (aka. Liminal Facility) | BackroomsFlow                                    | Uncommon |
+| Modded         | Wesley  | Fractured Complex                 | FracturedComplexFlow                             | Common   |
+| Modded         | Wesley  | Toy Store                         | ToyStoreFlow                                     | Uncommon |
+| Modded         | Wesley  | Greenhouse                        | GreenhouseFlow                                   | Rare     |
+| Modded         | Wesley  | Spooky Manor                      | SpookyManorFlow                                  | Uncommon |
+| Modded         | Wesley  | Rubber Rooms                      | RubberRoomsFlow                                  | Rare     |
+| Modded         | Wesley  | Grand Armory                      | GrandArmoryFlow                                  | Rare     |
+| Modded         | Wesley  | Expanded Facility                 | ExpandedFacility                                 | Common   |
+| Modded         | Wesley  | Expanded Mineshaft                | Level3FlowButCooler                              | Common   |
+| Modded         | Wesley  | Art Gallery                       | MuseumInteriorFlow                               | Rare     |
+| Modded         | Wesley  | Atlantean Citadel                 | AquaticDungeonFlow                               | Rare     |
 
 ## Interior Weights
 
@@ -39,20 +39,20 @@ The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded
 
 `Weight (Percent)`
 
-| Moon | Facility | Manor | Mineshaft |
-|---|---|---|---|
-| Experimentation | 300 (~98.7%) | 1 (~0.33%) | 3 (~0.987%) |
-| Assurance | 300 (~87.5%) | 3 (~0.875%) | 40 (~11.66%) |
-| Vow | 300 (~54.25%) | 3 (~0.54%) | 250 (~45.21%) |
-| Offense | 300 (~59.52%) | 4 (~0.79%) | 200 (~39.68%) |
-| March | ? (100%) | ? (0%) | ? (0%) |
-| Adamance | 300 (~66.96%) | 13 (~2.90%) | 135 (~30.13%) |
-| Rend | 5 (~1.5%) | 300 (~90.1%) | 28 (~8.4%) |
-| Dine | 7 (~1.57%) | 300 (~67.11%) |  140 (~31.32%) |
-| Titan | 300 (~63.56%) | 57 (~12.08%) | 115 (~24.36%) |
-| Artifice | 64 (~14.95%) | 151 (~35.28%) |  213 (~49.77%) |
-| Embrion | 300 (~84.75%) | 10 (~2.82%) | 44 (~12.43%) |
-| Liquidation | 118 (~28.23%) | 300 (~71.77%) | 0 (0%) |
+| Moon            | Facility      | Manor         | Mineshaft     |
+| --------------- | ------------- | ------------- | ------------- |
+| Experimentation | 300 (~98.7%)  | 1 (~0.33%)    | 3 (~0.987%)   |
+| Assurance       | 300 (~87.5%)  | 3 (~0.875%)   | 40 (~11.66%)  |
+| Vow             | 300 (~54.25%) | 3 (~0.54%)    | 250 (~45.21%) |
+| Offense         | 300 (~59.52%) | 4 (~0.79%)    | 200 (~39.68%) |
+| March           | ? (100%)      | ? (0%)        | ? (0%)        |
+| Adamance        | 300 (~66.96%) | 13 (~2.90%)   | 135 (~30.13%) |
+| Rend            | 5 (~1.5%)     | 300 (~90.1%)  | 28 (~8.4%)    |
+| Dine            | 7 (~1.57%)    | 300 (~67.11%) | 140 (~31.32%) |
+| Titan           | 300 (~63.56%) | 57 (~12.08%)  | 115 (~24.36%) |
+| Artifice        | 64 (~14.95%)  | 151 (~35.28%) | 213 (~49.77%) |
+| Embrion         | 300 (~84.75%) | 10 (~2.82%)   | 44 (~12.43%)  |
+| Liquidation     | 118 (~28.23%) | 300 (~71.77%) | 0 (0%)        |
 
 ### Lethal Rebirth Weights & Chances
 
@@ -60,16 +60,21 @@ Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft, Facility = Expand
 
 Facility for March = Level1Flow3Exits
 
-| Moon | Facility | Manor | Mineshaft | Deep Mines | Office | Tower | Storehouse | Backrooms | Fractured Complex | Toy Store | Greenhouse | Spooky Manor | Rubber Rooms | Grand Armory | Art Gallery | Atlantean Citadel |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Experimentation | 9868 | 33 | 99 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Assurance | 8750 | 88 | 1162 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Vow | 5425 | 54 | 4521 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Offense | 5952 | 79 | 3969 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| March | 10000 | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Adamance | 6696 | 290 | 3014 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Rend | 150 | 9010 | 840 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dine | 157 | 6711 | 3132 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Titan | 6357 | 1206 | 2437 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Artifice | 1495 | 3528 | 4977 |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Embrion | 8475 | 282 | 1243 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
+| ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
+| Facility          | 9868            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
+| Manor             | 33              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
+| Mineshaft         | 99              | 1162      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
+| Deep Mines        |                 |           |      |         |       |          |      |      |       |          |         |
+| Office            |                 |           |      |         |       |          |      |      |       |          |         |
+| Tower             |                 |           |      |         |       |          |      |      |       |          |         |
+| Storehouse        |                 |           |      |         |       |          |      |      |       |          |         |
+| Backrooms         |                 |           |      |         |       |          |      |      |       |          |         |
+| Fractured Complex |                 |           |      |         |       |          |      |      |       |          |         |
+| Toy Store         |                 |           |      |         |       |          |      |      |       |          |         |
+| Greenhouse        |                 |           |      |         |       |          |      |      |       |          |         |
+| Spooky Manor      |                 |           |      |         |       |          |      |      |       |          |         |
+| Rubber Rooms      |                 |           |      |         |       |          |      |      |       |          |         |
+| Grand Armory      |                 |           |      |         |       |          |      |      |       |          |         |
+| Art Gallery       |                 |           |      |         |       |          |      |      |       |          |         |
+| Atlantean Citadel |                 |           |      |         |       |          |      |      |       |          |         |
