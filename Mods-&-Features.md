@@ -96,6 +96,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [JesterStompShake by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/JesterStompShake/): Adds screenshake for the Jester's steps.
 - [KidnapperFoxSettings by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/KidnapperFoxSettings/): Now only has 5 health, does not insta kill; Three-hit (45 dmg).
 - [Locker by zealsprince](https://thunderstore.io/c/lethal-company/p/zealsprince/Locker/): Adds a new hazard-like monster that can be used both for and against you.
+- [LooseJesterSpring by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/LooseJesterSpring/): Makes the jester pop when hit too much.
 - [Mimics by x753](https://thunderstore.io/c/lethal-company/p/x753/Mimics/): Adds rare mimic fire exits that kill the player. It has tells.
 - [Mirage](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/): Makes **Masked look like you and use audio clips of your voice** (which are only temporarily saved).
 - [NutCrackerDontKickWhenNotAggrod by qwcan](https://thunderstore.io/c/lethal-company/p/qwcan/NutcrackerDontKickWhenNotAggrod/): Makes the Nutcracker aggro onto a player it ran into instead of kicking them when not aggroed.
@@ -232,6 +233,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [MaskFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/MaskFixes/)
 - [Matty_Fixes by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/Matty_Fixes/): Meriad of bug fixes.
 - [MeleeFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/MeleeFixes/): Fixes several gamebreaking bugs with shovels and knives.
+- [NetworkMetricsFix](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/NetworkMetricsFix/): Optimize network analyzer
 - [RagdollDesyncFix by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/RagdollDesyncFix/).
 - [ReviveDesyncPatch by DaanSmoki](https://thunderstore.io/c/lethal-company/p/DaanSmoki/ReviveDesyncPatch/): Fix an issue where players would not respawn in lobbys greater than 4.
 - [scanForItemsFix by ThePotato](https://thunderstore.io/c/lethal-company/p/ThePotato/scanForItemsFix)
