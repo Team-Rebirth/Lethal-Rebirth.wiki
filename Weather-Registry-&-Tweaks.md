@@ -233,20 +233,20 @@ Here are general ideas we had in mind for it:
 ### Bad Weather Multipliers
 
 - Foggy: 1.1⨉Q, 1⨉V
-- Rainy: 1.15⨉Q, 1⨉V
-- Flooded: 0.75⨉Q, 1.4⨉V
-- Stormy: 1.15⨉Q, 1.25⨉V
-- Eclipsed: 1.15⨉Q, 1.35⨉V
-- Blackout: 0.7⨉Q, 1.6⨉V
+- Rainy: 1.1⨉Q, 1⨉V
+- Flooded: 1⨉Q, 1.25⨉V
+- Stormy: 1⨉Q, 1.25⨉V
+- Eclipsed: 1.1⨉Q, 1.35⨉V
+- Blackout: 0.8⨉Q, 1.45⨉V
 - Hurricane: 1.2⨉Q, 1⨉V
 - Forsaken: 0.9⨉Q, 1.3⨉V
 - ~~Hallowed: 1⨉Q, 1⨉V~~
 
 ### Transitional Weather Multipliers
 
-- None > Stormy: 1.1⨉Q, 1.2⨉V
-- Stormy > Rainy: 1.1⨉Q, 1.2⨉V
-- None > Blackout: 0.8⨉Q, 1.3⨉V
+- None > Stormy: 1⨉Q, 1.2⨉V
+- Stormy > Rainy: 1.15⨉Q, 1.1⨉V
+- None > Blackout: 0.85⨉Q, 1.3⨉V
 - ~~None > Foggy: 1.1⨉Q, 1.1⨉V~~
 - ~~Foggy > None: 1⨉Q, 1⨉V~~
 - ~~Eclipsed > Foggy: 1.1⨉Q, 1.1⨉V~~
@@ -255,16 +255,16 @@ Here are general ideas we had in mind for it:
 
 ### Combined Weather Multipliers
 
-- Foggy + Rainy: 1.2⨉Q, 1⨉V
-- Foggy + Flooded: 1.1⨉Q, 1.4⨉V
-- Foggy + Blackout: 0.9⨉Q, 1.5⨉V
-- Rainy + Blackout: 0.8⨉Q, 1.6⨉V
-- Stormy + Rainy: 1.2⨉Q, 1.25⨉V
-- Stormy + Flooded: 1.15⨉Q, 1.5⨉V
-- Stormy + Rainy + Eclipsed: 1.2⨉Q, 1.55⨉V
-- Stormy + Rainy + Flooded: 1.25⨉Q, 1.5⨉V
-- Stormy + Rainy + Flooded + Eclipsed: 1.4⨉Q, 1.75⨉V
+- Foggy + Rainy: 1.1⨉Q, 1.1⨉V
+- Foggy + Flooded: 1.1⨉Q, 1.25⨉V
+- Foggy + Blackout: 1⨉Q, 1.45⨉V
+- Rainy + Blackout: 0.9⨉Q, 1.45⨉V
+- Stormy + Rainy: 1.1⨉Q, 1.25⨉V
+- Stormy + Flooded: 1⨉Q, 1.5⨉V
+- Stormy + Rainy + Eclipsed: 1.2⨉Q, 1.6⨉V
+- Stormy + Rainy + Flooded: 1.2⨉Q, 1.5⨉V
+- Stormy + Rainy + Flooded + Eclipsed: 1.25⨉Q, 1.7⨉V
 - Eclipsed + Rainy: 1.2⨉Q, 1.35⨉V
-- Eclipsed + Flooded: 1.15⨉Q, 1.6⨉V
-- Eclipsed + Blackout: 1.5⨉Q, 1.65⨉V
+- Eclipsed + Flooded: 1.15⨉Q, 1.5⨉V
+- Eclipsed + Blackout: 1⨉Q, 1.6⨉V
 - ~~Foggy + Eclipsed: 1.6875⨉Q, 1.8375⨉V~~
