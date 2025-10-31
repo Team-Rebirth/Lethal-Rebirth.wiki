@@ -14,6 +14,14 @@ We use the alternative currency system provided by LGU which uses "Player Credit
 
 Reworked the [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/) to use the alternative currency, Player Credits (PC). 75 credits in a fulfilled quota equal one player credit, while 50 common credits are equal to one player credit. When converting PC to credits, you obtain 25 credits for each PC. The configuration for the item progression has also been extended to properly consider every apparatus for unlocking the next cheapest upgrade. Additionally, the deep pockets upgrade has been disabled and there have been price rebalances across the board to make most initial increments cost less for less effect, which is then balanced out with additional or more costly increments after.
 
+## Upgrades
+
+Overview of all upgrades that are enabled to be bought or auto-enabled:
+
+| Upgrade Name | Effect | To buy/Enabled |
+|---|---|---|
+| 
+
 ## Pricing System
 
 [explanation missing]
