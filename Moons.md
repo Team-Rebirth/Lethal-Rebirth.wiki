@@ -1,4 +1,4 @@
-> This is planning for a future version!
+> This is planning for a future version! Currently we let all but interior weights be handled by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)
 
 In this page we intend to detail our vision and reasoning for the way we balance and add moons. WIP.
 
