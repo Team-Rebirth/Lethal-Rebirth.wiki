@@ -44,6 +44,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 - [DarmuhsTerminalStuff by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/darmuhsTerminalStuff/): Overhauls and extends the functionality of the Terminal. Check the "other" terminal page for detail.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adds Terminal command history.
+- [suitsTerminal by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/suitsTerminal/): Lets you select suits per terminal with a webcam-like preview.
 - [TerminalFormatter by mrov](https://thunderstore.io/c/lethal-company/p/mrov/TerminalFormatter/): Reworks the terminal's pages visually and makes moons page display weather.
 - [TwoRadarMaps by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/TwoRadarMaps/): Makes switching the radar target in the terminal independent of the radar monitor.
 
@@ -210,7 +211,6 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [StarTrekSuitsCore by Nikki](https://thunderstore.io/c/lethal-company/p/Nikki/StarTrekSuitsCore/)
 - [SuitSaver](https://thunderstore.io/c/lethal-company/p/Hexnet111/SuitSaver/): Saves last used suit.
 - [SuitsPlus by FREAKS](https://thunderstore.io/c/lethal-company/p/Nikki/StarTrekSuitsCore/)
-- [suitsTerminal by darmuh](https://thunderstore.io/c/lethal-company/p/darmuh/suitsTerminal/): Lets you select suits per terminal with a webcam-like preview.
 - [The_Femmployee_Mod](https://thunderstore.io/c/lethal-company/p/TiltedTomb/The_Femmployee_Mod/): Adds a customizable androgenous-feminine suit with multiple body parts, proportion sliders, and similar.
 - [TooManySuits by Verity](https://thunderstore.io/c/lethal-company/p/Verity/TooManySuits/): Adds pages to the suit racket.
 - [WaluigiSuitLite by Mattomo](https://thunderstore.io/c/lethal-company/p/Mattomo/WaluigiSuitLite/): For the true WAH-Weegie Fans.
