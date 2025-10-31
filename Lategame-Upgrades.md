@@ -20,4 +20,4 @@ Reworked the [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malc
 
 ## Available Upgrades
 
-[list missing]
+- list
