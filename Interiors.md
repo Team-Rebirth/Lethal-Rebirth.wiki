@@ -8,7 +8,7 @@ Here is a list of all interiors featured in this modpack with all name variants 
 
 | Vanilla/Modded | Creator | Name(s) | Dungeon Flow | Rarity |
 |---|---|---|---|---|
-| Vanilla | Zeekers | Facility (aka. Factory) | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Common |
+| Vanilla | Zeekers | Facility (aka. Factory) | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Disabled |
 | Vanilla | Zeekers | Manor (aka. Haunted Mansion) | Level2Flow | Uncommon |
 | Vanilla | Zeekers | Mineshaft | Level3Flow | Disabled |
 | Modded | Beanie | Deep Mines (aka. Deepcore Mines) | deepmines | Uncommon |
@@ -22,6 +22,7 @@ Here is a list of all interiors featured in this modpack with all name variants 
 | Modded | Wesley | Spooky Manor | SpookyManorFlow | Uncommon |
 | Modded | Wesley | Rubber Rooms | RubberRoomsFlow | Rare |
 | Modded | Wesley | Grand Armory | GrandArmoryFlow | Rare |
+| Modded | Wesley | Expanded Facility | ExpandedFacility | Common |
 | Modded | Wesley | Expanded Mineshaft | Level3FlowButCooler | Common |
 | Modded | Wesley | Art Gallery | MuseumInteriorFlow | Rare |
 | Modded | Wesley | Atlantean Citadel | AquaticDungeonFlow | Rare |
