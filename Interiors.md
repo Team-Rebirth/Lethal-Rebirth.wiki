@@ -56,7 +56,7 @@ The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded
 
 ### Lethal Rebirth Weights & Chances
 
-Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft
+Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft, Facility = Expanded Facility
 
 Facility for March = Level1Flow3Exits
 
