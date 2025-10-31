@@ -16,11 +16,13 @@ Reworked the [Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malc
 
 ## Upgrades
 
+`0 = Auto Enabled`
+
 Overview of all upgrades that are enabled to be bought or auto-enabled:
 
-| Upgrade Name | Effect | To buy/Enabled | Reason |
-|---|---|---|---|
-| Sigurd Access | Allows Company buy chance to go up to 125% on any day (3%). | Enabled | Rewards selling early sometimes, mixes up the gameplay loop & rewards attentionate players |
+| Upgrade Name | Price | Effect | Shared/Individual | Reason |
+|---|---|---|---|---|
+| Sigurd Access | 0 | Allows Company buy chance to go up to 125% on any day (3%). | Shared | Rewards selling early sometimes, mixes up the gameplay loop & rewards attentionate players |
 
 ## Pricing System
 
@@ -33,3 +35,7 @@ Overview of all upgrades that are enabled to be bought or auto-enabled:
 ### Disabled Upgrades
 
 These upgrades are disabled for various reasons.
+
+| Upgrade Name | Effect | Reason |
+|---|---|---|
+| Deeper Pockets | Allows carrying more than one two-handed scrap item. | Rewards selling early sometimes, mixes up the gameplay loop & rewards attentionate players |
