@@ -24,9 +24,9 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack">Modpack</a></strong> — Our Intention &amp; Overview
   <ul>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like">Definition of Vanilla-like</a> (WIP)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Operation-Rebirth-Contract">Operation Rebirth Contract (Lore)</a> (WIP)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a> (WIP)</li>
+    <li><a title="Our philosophy and understanding of vanilla." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Definition-of-Vanilla%E2%80%90like">Definition of Vanilla-like</a> (WIP)</li>
+    <li><a title="All about the operation and its backgrounds." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Operation-Rebirth-Contract">Operation Rebirth Contract (Lore)</a> (WIP)</li>
+    <li><a title="A holistic overview of all mods and features." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Compatible-Mods">Compatible Mods</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Incompatible-Mods">Incompatible Mods</a></li>
@@ -39,7 +39,7 @@
     <li><a title="Complete detail about the weights of featured Interiors" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a> (WIP)</li>
     <li><a title="Complete technical detail of our fog preset" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">Fog Presets</a></li>
     <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks">Weathers</a> (WIP)</li>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
+    <li><a title="All about LGU and our decisions in their implementation." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
   </ul>
   <strong>External Resources</strong>
   <ul>
