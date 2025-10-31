@@ -28,11 +28,7 @@ Overview of all upgrades that are enabled to be bought or auto-enabled:
 
 [explanation missing]
 
-## Available Upgrades
-
-- list
-
-### Disabled Upgrades
+## Disabled Upgrades
 
 These upgrades are disabled for various reasons.
 
