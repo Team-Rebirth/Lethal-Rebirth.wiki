@@ -13,7 +13,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Rend | 1.6 | Manor, Mineshaft | 18-26 |
 | Dine | 1.8 | Manor, Mineshaft | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
 | Titan | 2.2 | Mineshaft, Facility | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) |
-| Artifice | Facility, Mineshaft Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (1.8-2) | WIP | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (31-37) |
+| Artifice | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (1.8-2) | Facility, Mineshaft  | Managed by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (31-37) |
 | Embrion | 1.6 | Mineshaft, Facility | 19-27 |
 
 See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons).
