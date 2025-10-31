@@ -62,19 +62,19 @@ Facility for March = Level1Flow3Exits
 
 | Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
 | ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
-| Facility          | 9868            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
-| Manor             | 33              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
+| Facility          | 7868            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
+| Manor             | 22              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
 | Mineshaft         | 99              | 1162      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
-| Deep Mines        |                 |           |      |         |       |          |      |      |       |          |         |
+| Deep Mines        | 0               |           |      |         |       |          |      |      |       |          |         |
 | Office            |                 |           |      |         |       |          |      |      |       |          |         |
 | Tower             |                 |           |      |         |       |          |      |      |       |          |         |
 | Storehouse        |                 |           |      |         |       |          |      |      |       |          |         |
 | Backrooms         |                 |           |      |         |       |          |      |      |       |          |         |
-| Fractured Complex |                 |           |      |         |       |          |      |      |       |          |         |
+| Fractured Complex | 2000            |           |      |         |       |          |      |      |       |          |         |
 | Toy Store         |                 |           |      |         |       |          |      |      |       |          |         |
 | Greenhouse        |                 |           |      |         |       |          |      |      |       |          |         |
-| Spooky Manor      |                 |           |      |         |       |          |      |      |       |          |         |
+| Spooky Manor      | 11              |           |      |         |       |          |      |      |       |          |         |
 | Rubber Rooms      |                 |           |      |         |       |          |      |      |       |          |         |
 | Grand Armory      |                 |           |      |         |       |          |      |      |       |          |         |
 | Art Gallery       |                 |           |      |         |       |          |      |      |       |          |         |
-| Atlantean Citadel |                 |           |      |         |       |          |      |      |       |          |         |
+| Citadel           |                 |           |      |         |       |          |      |      |       |          |         |
