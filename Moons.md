@@ -2,6 +2,9 @@
 
 In this page we intend to detail our vision and reasoning for the way we balance and add moons. WIP.
 
+- `Facility` = `Expanded Facility`
+- `Mineshaft` = `Expanded Mineshaft`
+
 | Moons | Interior Size | Primary Interior | Scrap Count |
 |---|---|---|---|
 | Experimentation | 1 | Facility, Fractured Complex | 11-14 |
