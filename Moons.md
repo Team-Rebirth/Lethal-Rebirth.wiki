@@ -57,8 +57,18 @@ March is a rainy, floral, and very extensive moon which is also reflected in its
 
 - Watertower: Added a watertower which serves orientation and is close to a fire exit.
 
+### Embrion
+
+Our interpretation of Embrion will be one placing it between the intermediate and advanced moons as it costs to travel to and also is a secret moon. As it is Old Bird focused it was a no-brainer to put the Grand Armory as its main interior.
+
 ## Advanced Moons
 
 ### Rend
 
 We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
+
+### Titan
+
+The high tier Mineshaft & Deep Mines moon in accordance with lore, structure, and looks and the high risk and high reward planet.
+
+### Artifice
