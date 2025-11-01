@@ -12,7 +12,7 @@ This is by far the most important aspect of maintaining a vanilla-like modpack; 
 
 ### Examples
 
-An example of this is the decision to add "NutcrackerDontKickWhenNotAggrod", which makes Nutcrackers not kick kill you instantly when running into you unless aggroed, which seems like a neat change on the surface level until you ask the following:
+An example of this is the decision to add a mod which makes Nutcrackers not kick kill you instantly when running into you unless aggroed, which seems like a neat change on the surface level until you ask the following:
 
 - Does the nutcracker work as an enemy? Is there a need to tweak it?
 - What does it *give* the nutcracker as an enemy if we implement this? What does it take away?
