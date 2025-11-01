@@ -42,9 +42,9 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 
 - [Preview for all of Wesley's Interiors](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/)
 
-Wesley's interiors are **exceptional** and uniquely fitting for a vanilla-like modpack as **nearly all interiors** made by him very effectively *tie back into ideas and concepts of the vanilla game* and fill the nieches that the vanilla game lacks, managing to also tie those back though references to vanilla content.
+Wesley's interiors are **exceptional** and uniquely fitting for a vanilla-like modpack as **nearly all interiors** made by him very effectively *tie back into ideas and concepts of the vanilla game* and fill the nieches that the vanilla game lacks, managing to also tie those back through references to vanilla content.
 
-Additionally, Wesley has recently begun to feature **alternative and expanded variants of the vanilla interiors**, which completely fit their style while making them much more diverse, varied, and exciting to explore. Minor mechanics which also serve to make the game have more variety fit this extremely well too. 
+Additionally, Wesley has recently begun to feature **alternative and expanded variants of the vanilla interiors**, which completely fit their style while making them much more diverse, varied, and exciting to explore. Minor mechanics which also serve to make the game have more variety are added as well. 
 
 In all of these interiors you will feel right at home if you like the vanilla game but will be met with new challenges, interior specific traps and circumstances, and more.
 
@@ -54,24 +54,27 @@ In all of these interiors you will feel right at home if you like the vanilla ga
 
 The office, originally made by [Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/) and now maintained by [JacobG5](https://thunderstore.io/c/lethal-company/p/JacobG5/), is an interior that is based on [The Upturned](https://store.steampowered.com/app/1717770/The_Upturned/), which is another game made by Zeekers, borrowing its assets and some of its ideas.
 
+It fits very well into vanilla as it is once again a horror-oriented, abandoned facility. It is extremely diverse and expands on the idea of having multiple floors which is given by the Mineshaft. You'll find it is oddly comforting as an interior... How deceitful.
+
 ## Interior Weights
 
-No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 10000 weight for each moon to be able to fine-tune their chances. Anything related to this is a complete WIP and is not yet at all implemented in the modpack; Only chance to the weights we did so far was set all weights to 0 for the vanilla mineshaft in favor of Wesley's expanded one. Other than that we gave some of Wesleys interiors miniscule chances on other vanilla moons as those rarely have Wesley's interiors featured.
+Our goal with the way we rebalanced the weights of the interiors is to come closer to how they are distributed in vanilla.
 
-Our goal with a reweighting of interiors would also be to come closer to how they are distributed in vanilla.
+The vanilla Facility and Mineshaft are completely replaced by Wesley's expanded variants. 
 
-The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded & improved variant to be active.
+There are interiors which we consider to be alternatives to vanilla ones and thus aim to substitute part of the chances for these most of the time. 
 
-- [Here you can check for vanilla interior weights](https://1a3.uk/games/lethal-company/diffs/?tab=3)
+- Spooky Manor for Manor.
+- The Fractured Complex for Facility.
+- Deep Mines for Mineshaft.
+
+- [Here you can check for vanilla interior weights](https://1a3.uk/games/lethal-company/diffs/?tab=3) for comparison.
 
 ### Lethal Rebirth Weights & Chances
 
-Only percents bc 98.68% = 9868/10000 weight, Mineshaft = Expanded Mineshaft, Facility = Expanded Facility
+The weights equal the percents:
 
-Facility for March = Level1Flow3Exits
-
-Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generally be treated as alternatives to the Manor, Facility, and Mineshaft respectively as they cover very similar themes, have similar aesthetics, and thus fill the same nieches. They will commonly also have a lower chance than their vanilla counterparts.
-
+- 9900 weight = 99.00%
 
 | Interior          | Experiment. | Assurance | Vow    | Offense | March | Adamance | Rend  | Dine   | Titan  | Embrion | Artifice |
 | ----------------- | ----------- | --------- | ------ | ------- | ----- | -------- | ----- | ------ | ------ | ------- | -------- |
