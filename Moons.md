@@ -16,7 +16,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Rend            | 1.6           | Manor, Toystore             | Mansion                 | 18-26       |
 | Dine            | 1.8           | Manor, Mineshaft            | WIP                     | BRB         |
 | Titan           | 2.2           | Mineshaft, Deep Mines       | Tundra, Mansion         | BRB         |
-| Embrion         | 1.6           | Grand Armory, Mineshaft     | Jade, Factory           | 19-27       |
+| Embrion         | 1.6           | Grand Armory, Citadel       | Jade, Factory           | 19-27       |
 | Artifice        | BRB (1.8-2)   | Office, Art Gallery         | Rocky, Mansion          | BRB (31-37) |
 
 
