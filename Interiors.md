@@ -44,27 +44,28 @@ The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded
 
 ### Lethal Rebirth Weights & Chances
 
-Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft, Facility = Expanded Facility
+Only percents bc 98.68% = 9868/10000 weight, Mineshaft = Expanded Mineshaft, Facility = Expanded Facility
 
 Facility for March = Level1Flow3Exits
 
 Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generally be treated as alternatives to the Manor, Facility, and Mineshaft respectively as they cover very similar themes, have similar aesthetics, and thus fill the same nieches. They will commonly also have a lower chance than their vanilla counterparts.
 
-| Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Embrion | Artifice |
-| ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | ------- | -------- |
-| Facility          | 4443            | 3700      | 3175 | 5951    | 2200  | 2235     | 100  | 157  | 1393  | 600     | 500      |
-| Manor             | 22              | 66        | 30   | 60      | 0     | 220      | 3810 | 5961 | 1000  | 150     | 1228     |
-| Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 1714     | 500  | 3132 | 2457  | 1223    | 500      |
-| Deep Mines        | 0               | 157       | 121  |         | 0     | 1500     | 200  |      | 1537  | 920     | 277      |
-| Office            | 1100            | 1000      | 0    |         | 2700  | 850      | 0    |      | 200   | 175     | 1500     |
-| Tower             | 500             | 1500      | 400  |         | 0     | 200      | 0    |      | 800   | 0       | 100      |
-| Storehouse        | 1700            | 700       | 300  |         | 142   | 200      | 0    |      | 1000  | 100     | 300      |
-| Backrooms         | 25              | 50        | 100  |         | 10    | 50       | 0    |      | 100   | 50      | 45       |
-| Fractured Complex | 2100            | 1800      | 1100 |         | 3800  | 1800     | 50   |      | 1000  | 450     | 400      |
-| Toy Store         | 0               | 0         | 0    |         | 0     | 450      | 3800 |      | 0     | 0       | 450      |
-| Greenhouse        | 0               | 0         | 50   |         | 900   | 550      | 0    |      | 0     | 100     | 400      |
-| Spooky Manor      | 11              | 22        | 24   | 19      | 0     | 70       | 1000 | 700  | 206   | 82      | 200      |
-| Rubber Rooms      | 0               | 5         | 40   |         | 5     | 150      | 200  |      | 100   | 0       | 400      |
-| Grand Armory      | 0               | 0         | 0    |         | 140   | 0        | 0    |      | 100   | 3800    | 300      |
-| Art Gallery       | 0               | 0         | 0    | 1       | 3     | 1        | 140  | 50   | 7     | 100     | 1250     |
-| Citadel           | 0               | 0         | 10   |         | 100   | 10       | 200  |      | 100   | 2250    | 1150     |
+
+| Interior          | Experiment. | Assurance | Vow    | Offense | March | Adamance | Rend  | Dine   | Titan  | Embrion | Artifice |
+| ----------------- | ----------- | --------- | ------ | ------- | ----- | -------- | ----- | ------ | ------ | ------- | -------- |
+| Facility          | 44.43%      | 37%       | 31.75% | 59.51%  | 22%   | 22.35%   | 1%    | 1.57%  | 13.93% | 6%      | 5%       |
+| Manor             | 0.22%       | 0.66%     | 0.3%   | 0.6%    | 0%    | 2.2%     | 38.1% | 59.61% | 10%    | 1.5%    | 12.28%   |
+| Mineshaft         | 0.99%       | 10%       | 46.5%  | 39.69%  | 0%    | 17.14%   | 5%    | 31.32% | 2457   | 12.23%  | 5%       |
+| Deep Mines        | 0%          | 1.57%     | 1.21%  |         | 0%    | 15%      | 2%    |        | 15.37% | 9.2%    | 2.77%    |
+| Office            | 11%         | 10%       | 0%     |         | 27%   | 8.5%     | 0%    |        | 2%     | 1.75%   | 15%      |
+| Tower             | 5%          | 15%       | 4%     |         | 0%    | 2%       | 0%    |        | 8%     | 0%      | 1%       |
+| Storehouse        | 17%         | 7%        | 3%     |         | 1.42% | 2%       | 0%    |        | 10%    | 1%      | 3%       |
+| Backrooms         | 0.25%       | 0.5%      | 1%     |         | 0.1%  | 0.5%     | 0%    |        | 1%     | 0.5%    | 0.45%    |
+| Fractured Complex | 21%         | 18%       | 11%    |         | 38%   | 18%      | 0.5%  |        | 10%    | 4.5%    | 4%       |
+| Toy Store         | 0%          | 0%        | 0%     |         | 0%    | 4.5%     | 38%   |        | 0%     | 0%      | 4.5%     |
+| Greenhouse        | 0%          | 0%        | 0.5%   |         | 9%    | 5.5%     | 0%    |        | 0%     | 1%      | 4%       |
+| Spooky Manor      | 0.11%       | 0.22%     | 0.24%  | 0.19%   | 0%    | 0.7%     | 10%   | 7%     | 2.06%  | 0.82%   | 2%       |
+| Rubber Rooms      | 0%          | 0.05%     | 0.4%   |         | 0.05% | 1.5%     | 2%    |        | 1%     | 0%      | 4%       |
+| Grand Armory      | 0%          | 0%        | 0%     |         | 1.4%  | 0%       | 0%    |        | 1%     | 38%     | 3%       |
+| Art Gallery       | 0%          | 0%        | 0%     | 0.01%   | 0.03% | 0.01%    | 1.4%  | 0.5%   | 0.07%  | 1%      | 12.5%    |
+| Citadel           | 0%          | 0%        | 0.1%   |         | 1%    | 0.1%     | 2%    |        | 1%     | 22.5%   | 11.5%    |
