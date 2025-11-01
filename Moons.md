@@ -12,7 +12,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Vow             | 1.15                   | Mineshaft, Facility         | Vanilla, Valley, Jungle | 12-14                  |
 | Offense         | 1.25                   | Mineshaft, Facility         | WIP                     | 14-18                  |
 | March           | 1.6                    | Fractured Complex, Office   | Jungle                  | 16-20                  |
-| Adamance        | 1.18                   | Facility, Mineshaft         | WIP                     | 19-23                  |
+| Adamance        | 1.18                   | Facility, Fractured Complex | WIP                     | 19-23                  |
 | Rend            | 1.6                    | Manor, Toystore             | Mansion                 | 18-26                  |
 | Dine            | 1.8                    | Manor, Mineshaft            | WIP                     | Managed by BRB         |
 | Titan           | 2.2                    | Mineshaft, Facility         | WIP                     | Managed by BRB         |
