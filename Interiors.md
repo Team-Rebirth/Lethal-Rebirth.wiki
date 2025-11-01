@@ -35,10 +35,24 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 | Modded         | Wesley  | Art Gallery                           | MuseumInteriorFlow             | Rare     |
 | Modded         | Wesley  | Atlantean Citadel                     | AquaticDungeonFlow             | Rare     |
 
-- [Preview for all of Wesley's Interiors](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/)
 - [Preview for the Deepcore Mines](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/)
 - [Preview for Generic's Interiors](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/)
+
+### Wesley's Interiors
+
+- [Preview for all of Wesley's Interiors](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/)
+
+Wesley's interiors are **exceptional** and uniquely fitting for a vanilla-like modpack as **nearly all interiors** made by him very effectively *tie back into ideas and concepts of the vanilla game* and fill the nieches that the vanilla game lacks, managing to also tie those back though references to vanilla content.
+
+Additionally, Wesley has recently begun to feature **alternative and expanded variants of the vanilla interiors**, which completely fit their style while making them much more diverse, varied, and exciting to explore. Minor mechanics which also serve to make the game have more variety fit this extremely well too. 
+
+In all of these interiors you will feel right at home if you like the vanilla game but will be met with new challenges, interior specific traps and circumstances, and more.
+
+### The Office 
+
 - [Preview for LC Office](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/)
+
+The office, originally made by [Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/) and now maintained by [JacobG5](https://thunderstore.io/c/lethal-company/p/JacobG5/), is an interior that is based on [The Upturned](https://store.steampowered.com/app/1717770/The_Upturned/), which is another game made by Zeekers, borrowing its assets and some of its ideas.
 
 ## Interior Weights
 
