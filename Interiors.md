@@ -6,26 +6,26 @@ Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/
 
 Here is a list of all interiors featured in this modpack with all name variants and such that you may encounter/find. The "Rarity" is simply orientation; Common interiors are usually among the most likely ones on many moons while uncommon interiors only have low chances and max. 1-2 moons that are an exception to this. Rare interiors do not have any moons they have high chances on.
 
-| Vanilla/Modded | Creator | Name(s)                           | Dungeon Flow                                     | Rarity   |
-| -------------- | ------- | --------------------------------- | ------------------------------------------------ | -------- |
-| Vanilla        | Zeekers | Facility (aka. Factory)           | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Disabled |
-| Vanilla        | Zeekers | Manor (aka. Haunted Mansion)      | Level2Flow                                       | Uncommon |
-| Vanilla        | Zeekers | Mineshaft                         | Level3Flow                                       | Disabled |
-| Modded         | Beanie  | Deep Mines (aka. Deepcore Mines)  | deepmines                                        | Uncommon |
-| Modded         | Piggy   | Office                            | OfficeDungeonFlow                                | Rare     |
-| Modded         | Generic | Tower                             | TowerFlow                                        | Common   |
-| Modded         | Generic | Storehouse                        | StorehouseFlow                                   | Common   |
-| Modded         | Generic | Backrooms (aka. Liminal Facility) | BackroomsFlow                                    | Uncommon |
-| Modded         | Wesley  | Fractured Complex                 | FracturedComplexFlow                             | Common   |
-| Modded         | Wesley  | Toy Store                         | ToyStoreFlow                                     | Uncommon |
-| Modded         | Wesley  | Greenhouse                        | GreenhouseFlow                                   | Rare     |
-| Modded         | Wesley  | Spooky Manor                      | SpookyManorFlow                                  | Uncommon |
-| Modded         | Wesley  | Rubber Rooms                      | RubberRoomsFlow                                  | Rare     |
-| Modded         | Wesley  | Grand Armory                      | GrandArmoryFlow                                  | Rare     |
-| Modded         | Wesley  | Expanded Facility                 | ExpandedFacility                                 | Common   |
-| Modded         | Wesley  | Expanded Mineshaft                | Level3FlowButCooler                              | Common   |
-| Modded         | Wesley  | Art Gallery                       | MuseumInteriorFlow                               | Rare     |
-| Modded         | Wesley  | Atlantean Citadel                 | AquaticDungeonFlow                               | Rare     |
+| Vanilla/Modded | Creator | Name(s)                               | Dungeon Flow                                     | Rarity   |
+| -------------- | ------- | ------------------------------------- | ------------------------------------------------ | -------- |
+| Vanilla        | Zeekers | Facility (aka. Factory)               | Level1Flow/Level1FlowExtraLarge/Level1Flow3Exits | Disabled |
+| Vanilla        | Zeekers | Manor (aka. Haunted Mansion)          | Level2Flow                                       | Uncommon |
+| Vanilla        | Zeekers | Mineshaft                             | Level3Flow                                       | Disabled |
+| Modded         | Beanie  | Deep Mines (aka. Deepcore Mines)      | deepmines                                        | Uncommon |
+| Modded         | Piggy   | Office                                | OfficeDungeonFlow                                | Rare     |
+| Modded         | Generic | Tower                                 | TowerFlow                                        | Common   |
+| Modded         | Generic | Storehouse                            | StorehouseFlow                                   | Common   |
+| Modded         | Generic | Backrooms (aka. Liminal Facility)     | BackroomsFlow                                    | Uncommon |
+| Modded         | Wesley  | Fractured Complex                     | FracturedComplexFlow                             | Common   |
+| Modded         | Wesley  | Toy Store                             | ToyStoreFlow                                     | Uncommon |
+| Modded         | Wesley  | Greenhouse                            | GreenhouseFlow                                   | Rare     |
+| Modded         | Wesley  | Spooky Manor (aka. Dilapidated Manor) | SpookyManorFlow                                  | Uncommon |
+| Modded         | Wesley  | Rubber Rooms                          | RubberRoomsFlow                                  | Rare     |
+| Modded         | Wesley  | Grand Armory                          | GrandArmoryFlow                                  | Rare     |
+| Modded         | Wesley  | Expanded Facility                     | ExpandedFacility                                 | Common   |
+| Modded         | Wesley  | Expanded Mineshaft                    | Level3FlowButCooler                              | Common   |
+| Modded         | Wesley  | Art Gallery                           | MuseumInteriorFlow                               | Rare     |
+| Modded         | Wesley  | Atlantean Citadel                     | AquaticDungeonFlow                               | Rare     |
 
 ## Interior Weights
 
@@ -64,19 +64,19 @@ Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generall
 
 | Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
 | ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
-| Facility          | 4408            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
-| Manor             | 22              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
-| Mineshaft         | 99              | 1100      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
-| Deep Mines        | 0               | 62        |      |         |       |          |      |      |       |          |         |
-| Office            | 900             |           |      |         |       |          |      |      |       |          |         |
-| Tower             | 1300            |           |      |         |       |          |      |      |       |          |         |
-| Storehouse        | 1400            |           |      |         |       |          |      |      |       |          |         |
-| Backrooms         | 60              |           |      |         |       |          |      |      |       |          |         |
-| Fractured Complex | 1800            |           |      |         |       |          |      |      |       |          |         |
-| Toy Store         | 0               |           |      |         |       |          |      |      |       |          |         |
-| Greenhouse        | 0               |           |      |         |       |          |      |      |       |          |         |
-| Spooky Manor      | 11              |           |      |         |       |          |      |      |       |          |         |
-| Rubber Rooms      | 0               |           |      |         |       |          |      |      |       |          |         |
-| Grand Armory      | 0               |           |      |         |       |          |      |      |       |          |         |
-| Art Gallery       | 0               |           |      |         |       |          |      |      |       |          |         |
-| Citadel           | 0               |           |      |         |       |          |      |      |       |          |         |
+| Facility          | 4443            | 4000      | 3075 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
+| Manor             | 22              | 66        | 30   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
+| Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
+| Deep Mines        | 0               | 157       | 121  |         |       |          |      |      |       |          |         |
+| Office            | 1100            | 700       | 500  |         |       |          |      |      |       |          |         |
+| Tower             | 500             | 1500      | 400  |         |       |          |      |      |       |          |         |
+| Storehouse        | 1700            | 700       |      |         |       |          |      |      |       |          |         |
+| Backrooms         | 25              | 50        |      |         |       |          |      |      |       |          |         |
+| Fractured Complex | 2100            | 1800      | 1100 |         |       |          |      |      |       |          |         |
+| Toy Store         | 0               | 0         |      |         |       |          |      |      |       |          |         |
+| Greenhouse        | 0               | 0         | 50   |         |       |          |      |      |       |          |         |
+| Spooky Manor      | 11              | 22        | 24   |         |       |          |      |      |       |          |         |
+| Rubber Rooms      | 0               | 5         | 50   |         |       |          |      |      |       |          |         |
+| Grand Armory      | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
+| Art Gallery       | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
+| Citadel           | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
