@@ -25,6 +25,21 @@ See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-
 
 We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)'s AddV73Extra tweak for Dine currently as have modded scrap that would otherwise mix in with the 200+ scrap count, leading to Dine being entirely unbalanced.
 
+## Experimentation
+
+As the beginner moon, experimentation has a unique and important role. It is not supposed to be a baseline for other moons and more so meant to be an introduction to the game and as such it is to be kept simple, basic, and easier than other moons. We have made the following changes to aid this:
+
+- No infestations: Infestations, while an intriguing mechanics, are entirely unsuited for a beginner-friendly moon as they heavily impact interior balance and interaction with the enemies.
+- No Forest Keeper: Forest Keepers are very unfitting on this moon as it features nearly no cover. Vow makes for a better introduction of them by a mile.
+
+## Vow
+
+As Vow is one of the first three moons it has a tutorial role, introducing the Mineshaft, Brackens, and Forest Keepers.  To aid this role we have made the following changes:
+
+- No Turrets, Mines, and Spiketraps: With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
+- No Coilheads: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
+- Ropeladder: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit and rewards exploration.
+
 ## Rend
 
 We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
