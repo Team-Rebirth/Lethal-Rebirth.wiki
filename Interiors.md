@@ -66,11 +66,11 @@ Facility for March = Level1Flow3Exits
 | Manor             | 22              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
 | Mineshaft         | 99              | 1162      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
 | Deep Mines        | 0               |           |      |         |       |          |      |      |       |          |         |
-| Office            | 1200             |           |      |         |       |          |      |      |       |          |         |
-| Tower             | 1200            |           |      |         |       |          |      |      |       |          |         |
-| Storehouse        | 1500            |           |      |         |       |          |      |      |       |          |         |
+| Office            | 1100             |           |      |         |       |          |      |      |       |          |         |
+| Tower             | 1300            |           |      |         |       |          |      |      |       |          |         |
+| Storehouse        | 1400            |           |      |         |       |          |      |      |       |          |         |
 | Backrooms         | 60              |           |      |         |       |          |      |      |       |          |         |
-| Fractured Complex | 1500            |           |      |         |       |          |      |      |       |          |         |
+| Fractured Complex | 1600            |           |      |         |       |          |      |      |       |          |         |
 | Toy Store         | 0               |           |      |         |       |          |      |      |       |          |         |
 | Greenhouse        | 0               |           |      |         |       |          |      |      |       |          |         |
 | Spooky Manor      | 11              |           |      |         |       |          |      |      |       |          |         |
