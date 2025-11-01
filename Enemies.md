@@ -1,3 +1,5 @@
+> This is not yet implemented, only planned.
+
 | Enemy              | Exper. | Assur. | Vow    | March  | Ada.   | Rend   | Dine   | Offen. | Titan  | Artif. | Embri. |
 | ------------------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | Blob               | 13.66% | 7.80%  | 7.78%  | 4.76%  | 4.19%  | 1.45%  | 2.33%  | 14.04% | 3.62%  | 6.05%  | 13.25% |
