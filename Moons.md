@@ -34,11 +34,12 @@ As the beginner moon, experimentation has a unique and important role. It is not
 
 ## Vow
 
-As Vow is one of the first three moons it has a tutorial role, introducing the Mineshaft, Brackens, and Forest Keepers.  To aid this role we have made the following changes:
+As Vow is one of the first three moons it has a tutorial role, introducing more interiors, with a focus on the Mineshaft, Brackens, and Forest Keepers. To aid this role we have made the following changes:
 
 - No Turrets, Mines, and Spiketraps: With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
 - No Coilheads: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
 - Ropeladder: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit and rewards exploration.
+- Increased Mineshaft chance, traded Facility chance for other interior chances.
 
 ## Rend
 
