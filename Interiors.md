@@ -68,7 +68,7 @@ There are interiors which we consider to be alternatives to vanilla ones and thu
 - The Fractured Complex for Facility.
 - Deep Mines for Mineshaft.
 
-- [Here you can check for vanilla interior weights](https://1a3.uk/games/lethal-company/diffs/?tab=3) for comparison.
+[Here you can check for vanilla interior weights](https://1a3.uk/games/lethal-company/diffs/?tab=3) for comparison.
 
 ### Lethal Rebirth Weights & Chances
 
