@@ -62,21 +62,21 @@ Facility for March = Level1Flow3Exits
 
 Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generally be treated as alternatives to the Manor, Facility, and Mineshaft respectively as they cover very similar themes, have similar aesthetics, and thus fill the same nieches. They will commonly also have a lower chance than their vanilla counterparts.
 
-| Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
-| ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
-| Facility          | 4443            | 3700      | 3175 | 5952    | 2200  | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
-| Manor             | 22              | 66        | 30   | 60      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
-| Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
-| Deep Mines        | 0               | 157       | 121  |         | 0     |          |      |      |       |          |         |
-| Office            | 1100            | 1000      | 0    |         | 2700  |          |      |      |       |          |         |
-| Tower             | 500             | 1500      | 400  |         | 0     |          |      |      |       |          |         |
-| Storehouse        | 1700            | 700       | 300  |         | 185   |          |      |      |       |          |         |
-| Backrooms         | 25              | 50        | 100  |         | 10    |          |      |      |       |          |         |
-| Fractured Complex | 2100            | 1800      | 1100 |         | 3800  |          |      |      |       |          |         |
-| Toy Store         | 0               | 0         | 0    |         | 0     |          |      |      |       |          |         |
-| Greenhouse        | 0               | 0         | 50   |         | 900   |          |      |      |       |          |         |
-| Spooky Manor      | 11              | 22        | 24   | 19      | 0     |          |      |      |       |          |         |
-| Rubber Rooms      | 0               | 5         | 40   |         | 5     |          |      |      |       |          |         |
-| Grand Armory      | 0               | 0         | 0    |         | 100   |          |      |      |       |          |         |
-| Art Gallery       | 0               | 0         | 0    |         | 0     |          |      |      |       |          |         |
-| Citadel           | 0               | 0         | 10   |         | 100   |          |      |      |       |          |         |
+| Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Embrion | Artifice |
+| ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | ------- | -------- |
+| Facility          | 4443            | 3700      | 3175 | 5952    | 2200  | 2236     | 100  | 157  | 1400  | 600    | 1495     |
+| Manor             | 22              | 66        | 30   | 60      | 0     | 220      | 3810 | 6711 | 1000  | 150     | 2528     |
+| Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 1714     | 500  | 3132 | 2457  | 2143    | 4977     |
+| Deep Mines        | 0               | 157       | 121  |         | 0     | 1500     | 200  |      | 1537  | 1200    |          |
+| Office            | 1100            | 1000      | 0    |         | 2700  | 850      | 0    |      | 200   | 175     |          |
+| Tower             | 500             | 1500      | 400  |         | 0     | 200      | 0    |      | 800   | 0       |          |
+| Storehouse        | 1700            | 700       | 300  |         | 142   | 200      | 0    |      | 1000  | 100     |          |
+| Backrooms         | 25              | 50        | 100  |         | 10    | 50       | 0    |      | 100   | 50      |          |
+| Fractured Complex | 2100            | 1800      | 1100 |         | 3800  | 1800     | 50   |      | 1000  | 450     |          |
+| Toy Store         | 0               | 0         | 0    |         | 0     | 450      | 3800 |      | 0     | 0       |          |
+| Greenhouse        | 0               | 0         | 50   |         | 900   | 550      | 0    |      | 0     | 0       |          |
+| Spooky Manor      | 11              | 22        | 24   | 19      | 0     | 70       | 1000 |      | 206   | 82      |          |
+| Rubber Rooms      | 0               | 5         | 40   |         | 5     | 150      | 200  |      | 100   | 0       |          |
+| Grand Armory      | 0               | 0         | 0    |         | 140   | 0        | 0    |      | 100   | 4000    |          |
+| Art Gallery       | 0               | 0         | 0    |         | 3     | 0        | 140  |      | 0     | 100     |          |
+| Citadel           | 0               | 0         | 10   |         | 100   | 10       | 200  |      | 100   | 950     |          |
