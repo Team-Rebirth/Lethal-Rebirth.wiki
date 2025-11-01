@@ -72,3 +72,5 @@ We revert Rend to be more of a Manor moon again, as it was before Mineshafts wer
 The high tier Mineshaft & Deep Mines moon in accordance with lore, structure, and looks and the high risk and high reward planet.
 
 ### Artifice
+
+Artifice is **the finale** of the vanilla moons and as such it has the most equalized chances with a focus on the Manor, the Office, the Citadel, and of course the Art Gallery, which contains references to *everything* Lethal Company has to offer, including a focus on a not-implemented entity... The lasso man.
