@@ -6,7 +6,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 - `Mineshaft` = `Expanded Mineshaft`
 
 | Moons | Interior Size | Primary Interior | Tags | Scrap Count |
-|---|---|---|---|
+|---|---|---|---|---|
 | Experimentation | 1 | Facility, Fractured Complex | WIP | 11-14 |
 | Assurance | 1 | Facility, Mineshaft | WIP | 12-15 |
 | Vow | 1.15 | Mineshaft, Facility | Vanilla, Valley, Jungle | 12-14 |
