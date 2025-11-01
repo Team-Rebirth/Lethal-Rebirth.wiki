@@ -4,7 +4,7 @@ In the following we intend to better explain the thought processes and decision 
 
 1. [No Change for No Reason](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR#no-change-for-no-reason)
    1. [Examples](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR#examples)
-2. [Definition of Vanilla-Like]()
+2. [Definition of Vanilla-Like](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR#definition-of-vanilla-like)
 
 ## No Change for No Reason
 
