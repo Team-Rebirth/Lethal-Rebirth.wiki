@@ -59,7 +59,7 @@ March is a rainy, floral, and very extensive moon which is also reflected in its
 
 ### Embrion
 
-Our interpretation of Embrion will be one placing it between the intermediate and advanced moons as it costs to travel to and also is a secret moon. As it is Old Bird focused it was a no-brainer to put the Grand Armory as its main interior.
+Our interpretation of Embrion will be one placing it between the intermediate and advanced moons as it costs to travel to and also is a secret moon. As it is Old Bird focused it was a no-brainer to put the Grand Armory as its main interior, followed by the Citadel (Factory-style) as both are styled to be factory-like, are made out of metal, look imposing, and offer this moon a more unique player experience. 
 
 ## Advanced Moons
 
