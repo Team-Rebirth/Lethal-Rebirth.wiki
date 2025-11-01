@@ -26,7 +26,7 @@ See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-
 
 We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)'s AddV73Extra tweak for Dine currently as have modded scrap that would otherwise mix in with the 200+ scrap count, leading to Dine being entirely unbalanced.
 
-## Beginner Moons
+## Tutorial Moons
 
 ### Experimentation
 
@@ -45,6 +45,10 @@ As Vow is one of the first three moons it has a tutorial role, introducing more 
 - Increased Mineshaft chance, traded Facility chance for other interior chances *except the office, **as it severely hinders Vow's role as an introduction to Brackens***.
 
 ## Intermediate Moons
+
+### Offense
+
+HIGH RISK, HIGH REWARD.
 
 ### March
 
