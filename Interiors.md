@@ -27,6 +27,10 @@ Here is a list of all interiors featured in this modpack with all name variants 
 | Modded         | Wesley  | Art Gallery                           | MuseumInteriorFlow                               | Rare     |
 | Modded         | Wesley  | Atlantean Citadel                     | AquaticDungeonFlow                               | Rare     |
 
+- [Preview for all of Wesley's Interiors](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/)
+- [Preview for the Deepcore Mines](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/)
+- [Preview for Generic's Interiors](
+
 ## Interior Weights
 
 No system behind it yet, might go with a similar approach to the weatherregistry configuration: Always make the interiors total at 10000 weight for each moon to be able to fine-tune their chances. Anything related to this is a complete WIP and is not yet at all implemented in the modpack; Only chance to the weights we did so far was set all weights to 0 for the vanilla mineshaft in favor of Wesley's expanded one. Other than that we gave some of Wesleys interiors miniscule chances on other vanilla moons as those rarely have Wesley's interiors featured.
