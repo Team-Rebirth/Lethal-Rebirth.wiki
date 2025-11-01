@@ -39,7 +39,7 @@ As Vow is one of the first three moons it has a tutorial role, introducing more 
 - No Turrets, Mines, and Spiketraps: With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
 - No Coilheads: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
 - Ropeladder: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit and rewards exploration.
-- Increased Mineshaft chance, traded Facility chance for other interior chances.
+- Increased Mineshaft chance, traded Facility chance for other interior chances *except the office, **as it severely hinders Vow's role as an introduction to Brackens***.
 
 ## Rend
 
