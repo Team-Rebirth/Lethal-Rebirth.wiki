@@ -62,15 +62,15 @@ Facility for March = Level1Flow3Exits
 
 | Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
 | ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
-| Facility          | 6008            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
+| Facility          | 4408            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
 | Manor             | 22              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
 | Mineshaft         | 99              | 1162      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
 | Deep Mines        | 0               |           |      |         |       |          |      |      |       |          |         |
-| Office            | 600             |           |      |         |       |          |      |      |       |          |         |
-| Tower             | 1000            |           |      |         |       |          |      |      |       |          |         |
-| Storehouse        | 1200            |           |      |         |       |          |      |      |       |          |         |
+| Office            | 1200             |           |      |         |       |          |      |      |       |          |         |
+| Tower             | 1200            |           |      |         |       |          |      |      |       |          |         |
+| Storehouse        | 1500            |           |      |         |       |          |      |      |       |          |         |
 | Backrooms         | 60              |           |      |         |       |          |      |      |       |          |         |
-| Fractured Complex | 1000            |           |      |         |       |          |      |      |       |          |         |
+| Fractured Complex | 1500            |           |      |         |       |          |      |      |       |          |         |
 | Toy Store         | 0               |           |      |         |       |          |      |      |       |          |         |
 | Greenhouse        | 0               |           |      |         |       |          |      |      |       |          |         |
 | Spooky Manor      | 11              |           |      |         |       |          |      |      |       |          |         |
