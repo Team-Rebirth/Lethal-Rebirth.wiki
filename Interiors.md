@@ -1,10 +1,18 @@
 > This is planning for a future version!
 
-Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/), [Generic_Interiors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/), [LC_Office by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/), and [WesleysInteriors by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/) as its extra interiors. All configuration is currently handled directly per [LethalLevelLoader by IAmBatby](https://thunderstore.io/c/lethal-company/p/IAmBatby/LethalLevelLoader/).
+This page details the interiors included in Lethal Rebirth and the thoughts, ideas, and systems in place for their management and balancing.
+
+> Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/), [Generic_Interiors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/), [LC_Office by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/), and [WesleysInteriors by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/) as its extra interiors.
 
 ## Interiors List
 
-Here is a list of all interiors featured in this modpack with all name variants and such that you may encounter/find. The "Rarity" is simply orientation; Common interiors are usually among the most likely ones on many moons while uncommon interiors only have low chances and max. 1-2 moons that are an exception to this. Rare interiors do not have any moons they have high chances on.
+Here is a list of all interiors featured in this modpack with all name variants and such that you may encounter/find. 
+
+The "Rarity" is an arbituary categorization we use to get a better idea of the role of each interior:
+
+- `Common` interiors are usually among the most likely ones on multiple moons and generally well represented.
+- `Uncommon` interiors only have low chances (<~10%) and max. 1-2 moons that are an exception to that.
+- `Rare` interiors do not have any moons they have high chances (>~10%) on or have really low chances (>~5%) with one exception maximum.
 
 | Vanilla/Modded | Creator | Name(s)                               | Dungeon Flow                                     | Rarity   |
 | -------------- | ------- | ------------------------------------- | ------------------------------------------------ | -------- |
@@ -12,12 +20,12 @@ Here is a list of all interiors featured in this modpack with all name variants 
 | Vanilla        | Zeekers | Manor (aka. Haunted Mansion)          | Level2Flow                                       | Uncommon |
 | Vanilla        | Zeekers | Mineshaft                             | Level3Flow                                       | Disabled |
 | Modded         | Beanie  | Deep Mines (aka. Deepcore Mines)      | deepmines                                        | Uncommon |
-| Modded         | Piggy   | Office                                | OfficeDungeonFlow                                | Rare     |
-| Modded         | Generic | Tower                                 | TowerFlow                                        | Common   |
-| Modded         | Generic | Storehouse                            | StorehouseFlow                                   | Common   |
-| Modded         | Generic | Backrooms (aka. Liminal Facility)     | BackroomsFlow                                    | Uncommon |
+| Modded         | Piggy   | Office                                | OfficeDungeonFlow                                | Uncommon |
+| Modded         | Generic | Tower                                 | TowerFlow                                        | Uncommon |
+| Modded         | Generic | Storehouse                            | StorehouseFlow                                   | Uncommon |
+| Modded         | Generic | Backrooms (aka. Liminal Facility)     | BackroomsFlow                                    | Rare     |
 | Modded         | Wesley  | Fractured Complex                     | FracturedComplexFlow                             | Common   |
-| Modded         | Wesley  | Toy Store                             | ToyStoreFlow                                     | Uncommon |
+| Modded         | Wesley  | Toy Store                             | ToyStoreFlow                                     | Rare     |
 | Modded         | Wesley  | Greenhouse                            | GreenhouseFlow                                   | Rare     |
 | Modded         | Wesley  | Spooky Manor (aka. Dilapidated Manor) | SpookyManorFlow                                  | Uncommon |
 | Modded         | Wesley  | Rubber Rooms                          | RubberRoomsFlow                                  | Rare     |
@@ -54,8 +62,8 @@ Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generall
 | Interior          | Experiment. | Assurance | Vow    | Offense | March | Adamance | Rend  | Dine   | Titan  | Embrion | Artifice |
 | ----------------- | ----------- | --------- | ------ | ------- | ----- | -------- | ----- | ------ | ------ | ------- | -------- |
 | Facility          | 44.43%      | 37%       | 31.75% | 59.51%  | 22%   | 22.35%   | 1%    | 1.57%  | 13.93% | 6%      | 5%       |
-| Manor             | 0.22%       | 0.66%     | 0.3%   | 0.6%    | 0%    | 2.2%     | 38.1% | 59.61% | 10%    | 1.5%    | 12.28%   |
-| Mineshaft         | 0.99%       | 10%       | 46.5%  | 39.69%  | 0%    | 17.14%   | 5%    | 31.32% | 2457   | 12.23%  | 5%       |
+| Manor             | 0.22%       | 0.66%     | 0.3%   | 0.6%    | 0%    | 2.2%     | 38.1% | 46.61% | 10%    | 1.5%    | 12.28%   |
+| Mineshaft         | 0.99%       | 10%       | 46.5%  | 39.69%  | 0%    | 17.14%   | 5%    | 31.32% | 24.57% | 12.23%  | 5%       |
 | Deep Mines        | 0%          | 1.57%     | 1.21%  |         | 0%    | 15%      | 2%    |        | 15.37% | 9.2%    | 2.77%    |
 | Office            | 11%         | 10%       | 0%     |         | 27%   | 8.5%     | 0%    |        | 2%     | 1.75%   | 15%      |
 | Tower             | 5%          | 15%       | 4%     |         | 0%    | 2%       | 0%    |        | 8%     | 0%      | 1%       |
@@ -64,7 +72,7 @@ Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generall
 | Fractured Complex | 21%         | 18%       | 11%    |         | 38%   | 18%      | 0.5%  |        | 10%    | 4.5%    | 4%       |
 | Toy Store         | 0%          | 0%        | 0%     |         | 0%    | 4.5%     | 38%   |        | 0%     | 0%      | 4.5%     |
 | Greenhouse        | 0%          | 0%        | 0.5%   |         | 9%    | 5.5%     | 0%    |        | 0%     | 1%      | 4%       |
-| Spooky Manor      | 0.11%       | 0.22%     | 0.24%  | 0.19%   | 0%    | 0.7%     | 10%   | 7%     | 2.06%  | 0.82%   | 2%       |
+| Spooky Manor      | 0.11%       | 0.22%     | 0.24%  | 0.19%   | 0%    | 0.7%     | 10%   | 20%    | 2.06%  | 0.82%   | 2%       |
 | Rubber Rooms      | 0%          | 0.05%     | 0.4%   |         | 0.05% | 1.5%     | 2%    |        | 1%     | 0%      | 4%       |
 | Grand Armory      | 0%          | 0%        | 0%     |         | 1.4%  | 0%       | 0%    |        | 1%     | 38%     | 3%       |
 | Art Gallery       | 0%          | 0%        | 0%     | 0.01%   | 0.03% | 0.01%    | 1.4%  | 0.5%   | 0.07%  | 1%      | 12.5%    |
