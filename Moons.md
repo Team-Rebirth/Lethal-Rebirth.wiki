@@ -67,6 +67,10 @@ Our interpretation of Embrion will be one placing it between the intermediate an
 
 We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
 
+### Dine
+
+Dine is a massacre.
+
 ### Titan
 
 The high tier Mineshaft & Deep Mines moon in accordance with lore, structure, and looks and the high risk and high reward planet.
