@@ -30,6 +30,7 @@ Here is a list of all interiors featured in this modpack with all name variants 
 - [Preview for all of Wesley's Interiors](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/)
 - [Preview for the Deepcore Mines](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/)
 - [Preview for Generic's Interiors](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/)
+- [Preview for LC Office](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/)
 
 ## Interior Weights
 
