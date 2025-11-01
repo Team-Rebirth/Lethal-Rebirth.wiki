@@ -8,7 +8,7 @@ In the following we intend to better explain the thought processes and decision 
 
 ## No Change for No Reason
 
-This is by far the most important aspect of maintaining a vanilla-like modpack; If it works, ***it godamn works***. This is something, I, Shayde, also have to actively keep in mind whenever new ideas and mods get on my radar. Only add things that make sense and either just fit extremely well or address an issue/inadequacy. If there is nothing that needs changing, just don't do it.
+This is by far the most important aspect of maintaining a vanilla-like modpack; If it works, ***it goddamn works***. This is something, I, Shayde, also have to actively keep in mind whenever new ideas and mods get on my radar. Only add things that make sense and either just fit extremely well or address an issue/inadequacy. If there is nothing that needs changing, just don't do it.
 
 ### Examples
 
