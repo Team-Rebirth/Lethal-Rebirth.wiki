@@ -17,7 +17,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 | Dine            | 1.8                    | Manor, Mineshaft            | WIP                     | Managed by BRB         |
 | Titan           | 2.2                    | Mineshaft, Deep Mines       | Tundra, Mansion         | Managed by BRB         |
 | Artifice        | Managed by BRB (1.8-2) | Facility, Mineshaft         | WIP                     | Managed by BRB (31-37) |
-| Embrion         | 1.6                    | Mineshaft, Facility         | WIP                     | 19-27                  |
+| Embrion         | 1.6                    | Mineshaft, Facility         | Factory                 | 19-27                  |
 
 
 See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons).
