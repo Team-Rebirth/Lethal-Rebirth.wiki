@@ -60,17 +60,19 @@ Only weights bc 9869 = 98.68%, Mineshaft = Expanded Mineshaft, Facility = Expand
 
 Facility for March = Level1Flow3Exits
 
+Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generally be treated as alternatives to the Manor, Facility, and Mineshaft respectively as they cover the same themes, have similar aesthetics, and thus fill the same nieches. They will commonly also have a lower chance than their vanilla counterparts.
+
 | Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
 | ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
 | Facility          | 4408            | 8750      | 5425 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
 | Manor             | 22              | 88        | 54   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
-| Mineshaft         | 99              | 1162      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
-| Deep Mines        | 0               |           |      |         |       |          |      |      |       |          |         |
-| Office            | 1100            |           |      |         |       |          |      |      |       |          |         |
+| Mineshaft         | 99              | 1100      | 4521 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
+| Deep Mines        | 0               | 62        |      |         |       |          |      |      |       |          |         |
+| Office            | 900             |           |      |         |       |          |      |      |       |          |         |
 | Tower             | 1300            |           |      |         |       |          |      |      |       |          |         |
 | Storehouse        | 1400            |           |      |         |       |          |      |      |       |          |         |
 | Backrooms         | 60              |           |      |         |       |          |      |      |       |          |         |
-| Fractured Complex | 1600            |           |      |         |       |          |      |      |       |          |         |
+| Fractured Complex | 1800            |           |      |         |       |          |      |      |       |          |         |
 | Toy Store         | 0               |           |      |         |       |          |      |      |       |          |         |
 | Greenhouse        | 0               |           |      |         |       |          |      |      |       |          |         |
 | Spooky Manor      | 11              |           |      |         |       |          |      |      |       |          |         |
