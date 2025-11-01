@@ -25,14 +25,16 @@ See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-
 
 We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)'s AddV73Extra tweak for Dine currently as have modded scrap that would otherwise mix in with the 200+ scrap count, leading to Dine being entirely unbalanced.
 
-## Experimentation
+## Beginner Moons
+
+### Experimentation
 
 As the beginner moon, experimentation has a unique and important role. It is not supposed to be a baseline for other moons and more so meant to be an introduction to the game and as such it is to be kept simple, basic, and easier than other moons. We have made the following changes to aid this:
 
 - No infestations: Infestations, while an intriguing mechanics, are entirely unsuited for a beginner-friendly moon as they heavily impact interior balance and interaction with the enemies.
 - No Forest Keeper: Forest Keepers are very unfitting on this moon as it features nearly no cover. Vow makes for a better introduction of them by a mile.
 
-## Vow
+### Vow
 
 As Vow is one of the first three moons it has a tutorial role, introducing more interiors, with a focus on the Mineshaft, Brackens, and Forest Keepers. To aid this role we have made the following changes:
 
@@ -41,12 +43,16 @@ As Vow is one of the first three moons it has a tutorial role, introducing more 
 - Ropeladder: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit and rewards exploration.
 - Increased Mineshaft chance, traded Facility chance for other interior chances *except the office, **as it severely hinders Vow's role as an introduction to Brackens***.
 
-## March
+## Intermediate Moons
+
+### March
 
 March is a rainy, floral, and very extensive moon which is also reflected in its interior size; It relies on having 3 fire exits and an exterior that is worth exploring for them. In vanilla its interior choice is restricted to **Facility only** but as Lethal Rebirth adds multiple, spacious and expansive interior we have restricted March to those.
 
 - Watertower: Added a watertower which serves orientation and is close to a fire exit.
 
-## Rend
+## Advanced Moons
+
+### Rend
 
 We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
