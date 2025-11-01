@@ -64,19 +64,19 @@ Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generall
 
 | Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Artifice | Embrion |
 | ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | -------- | ------- |
-| Facility          | 4443            | 4000      | 3075 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
+| Facility          | 4443            | 3700      | 3175 | 5952    | 10000 | 6696     | 150  | 157  | 6357  | 1495     | 8475    |
 | Manor             | 22              | 66        | 30   | 79      | 0     | 290      | 9010 | 6711 | 1206  | 3528     | 282     |
 | Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 3014     | 840  | 3132 | 2437  | 4977     | 1243    |
 | Deep Mines        | 0               | 157       | 121  |         |       |          |      |      |       |          |         |
-| Office            | 1100            | 700       | 500  |         |       |          |      |      |       |          |         |
+| Office            | 1100            | 1000      | 0    |         |       |          |      |      |       |          |         |
 | Tower             | 500             | 1500      | 400  |         |       |          |      |      |       |          |         |
-| Storehouse        | 1700            | 700       |      |         |       |          |      |      |       |          |         |
-| Backrooms         | 25              | 50        |      |         |       |          |      |      |       |          |         |
+| Storehouse        | 1700            | 700       | 300  |         |       |          |      |      |       |          |         |
+| Backrooms         | 25              | 50        | 100  |         |       |          |      |      |       |          |         |
 | Fractured Complex | 2100            | 1800      | 1100 |         |       |          |      |      |       |          |         |
-| Toy Store         | 0               | 0         |      |         |       |          |      |      |       |          |         |
+| Toy Store         | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
 | Greenhouse        | 0               | 0         | 50   |         |       |          |      |      |       |          |         |
 | Spooky Manor      | 11              | 22        | 24   |         |       |          |      |      |       |          |         |
-| Rubber Rooms      | 0               | 5         | 50   |         |       |          |      |      |       |          |         |
+| Rubber Rooms      | 0               | 5         | 40   |         |       |          |      |      |       |          |         |
 | Grand Armory      | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
 | Art Gallery       | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
-| Citadel           | 0               | 0         | 0    |         |       |          |      |      |       |          |         |
+| Citadel           | 0               | 0         | 10   |         |       |          |      |      |       |          |         |
