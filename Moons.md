@@ -41,6 +41,12 @@ As Vow is one of the first three moons it has a tutorial role, introducing more 
 - Ropeladder: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit and rewards exploration.
 - Increased Mineshaft chance, traded Facility chance for other interior chances *except the office, **as it severely hinders Vow's role as an introduction to Brackens***.
 
+## March
+
+March is a rainy, floral, and very extensive moon which is also reflected in its interior size; It relies on having 3 fire exits and an exterior that is worth exploring for them. In vanilla its interior choice is restricted to **Facility only** but as Lethal Rebirth adds multiple, spacious and expansive interior we have restricted March to those.
+
+- Watertower: Added a watertower which serves orientation and is close to a fire exit.
+
 ## Rend
 
 We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
