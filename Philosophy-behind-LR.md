@@ -23,7 +23,7 @@ Another prime example is enemy balancing; I have started to think about and work
 
 ## Definition of Vanilla-Like
 
-A vanilla-like modpack is one that [does not change things for no reason](), one that aims to maintain the playing experience of the original game despite expansions, enhancements, overhauls, and reworks. This is less of a common definition and more so about **guidelines and goals** that we aim to fulfill with this modpack. For this, the following points are deemed essential:
+A vanilla-like modpack is one that [does not change things for no reason](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR#no-change-for-no-reason), one that aims to maintain the playing experience of the original game despite expansions, enhancements, overhauls, and reworks. This is less of a common definition and more so about **guidelines and goals** that we aim to fulfill with this modpack. For this, the following points are deemed essential:
 
 - Stay in Genre: Lethal Company is a horror-party game. Random, funny, things and unseriousness is an important part but should never overtake the horror aspect.
 - Stay Connected: All modded content must link back to vanilla aspects and concepts. Interiors/Moons/Enemies/Hazards/Items must expand on, modify, or reinterpret already existing content or fill nieches that the vanilla game is lacking in.
