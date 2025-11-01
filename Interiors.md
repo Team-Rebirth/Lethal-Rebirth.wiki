@@ -40,24 +40,7 @@ Our goal with a reweighting of interiors would also be to come closer to how the
 
 The vanilla Mineshaft always has a weight of 0 as we only want Wesley's expanded & improved variant to be active.
 
-### Vanilla Interior Weights & Chances
-
-`Weight (Percent)`
-
-| Moon            | Facility      | Manor         | Mineshaft     |
-| --------------- | ------------- | ------------- | ------------- |
-| Experimentation | 300 (~98.7%)  | 1 (~0.33%)    | 3 (~0.987%)   |
-| Assurance       | 300 (~87.5%)  | 3 (~0.875%)   | 40 (~11.66%)  |
-| Vow             | 300 (~54.25%) | 3 (~0.54%)    | 250 (~45.21%) |
-| Offense         | 300 (~59.52%) | 4 (~0.79%)    | 200 (~39.68%) |
-| March           | ? (100%)      | ? (0%)        | ? (0%)        |
-| Adamance        | 300 (~66.96%) | 13 (~2.90%)   | 135 (~30.13%) |
-| Rend            | 5 (~1.5%)     | 300 (~90.1%)  | 28 (~8.4%)    |
-| Dine            | 7 (~1.57%)    | 300 (~67.11%) | 140 (~31.32%) |
-| Titan           | 300 (~63.56%) | 57 (~12.08%)  | 115 (~24.36%) |
-| Artifice        | 64 (~14.95%)  | 151 (~35.28%) | 213 (~49.77%) |
-| Embrion         | 300 (~84.75%) | 10 (~2.82%)   | 44 (~12.43%)  |
-| Liquidation     | 118 (~28.23%) | 300 (~71.77%) | 0 (0%)        |
+- [Here you can check for vanilla interior weights](https://1a3.uk/games/lethal-company/diffs/?tab=3)
 
 ### Lethal Rebirth Weights & Chances
 
