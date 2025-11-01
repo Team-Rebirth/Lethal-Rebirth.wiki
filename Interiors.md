@@ -64,10 +64,10 @@ Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generall
 
 | Interior          | Experimentation | Assurance | Vow  | Offense | March | Adamance | Rend | Dine | Titan | Embrion | Artifice |
 | ----------------- | --------------- | --------- | ---- | ------- | ----- | -------- | ---- | ---- | ----- | ------- | -------- |
-| Facility          | 4443            | 3700      | 3175 | 5952    | 2200  | 2236     | 100  | 157  | 1400  | 600     | 500      |
+| Facility          | 4443            | 3700      | 3175 | 5951    | 2200  | 2235     | 100  | 157  | 1393  | 600     | 500      |
 | Manor             | 22              | 66        | 30   | 60      | 0     | 220      | 3810 | 6011 | 1000  | 150     | 1228     |
-| Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 1714     | 500  | 3132 | 2457  | 2143    | 500      |
-| Deep Mines        | 0               | 157       | 121  |         | 0     | 1500     | 200  |      | 1537  | 1200    | 277      |
+| Mineshaft         | 99              | 1000      | 4650 | 3969    | 0     | 1714     | 500  | 3132 | 2457  | 1623    | 500      |
+| Deep Mines        | 0               | 157       | 121  |         | 0     | 1500     | 200  |      | 1537  | 1020    | 277      |
 | Office            | 1100            | 1000      | 0    |         | 2700  | 850      | 0    |      | 200   | 175     | 1500     |
 | Tower             | 500             | 1500      | 400  |         | 0     | 200      | 0    |      | 800   | 0       | 100      |
 | Storehouse        | 1700            | 700       | 300  |         | 142   | 200      | 0    |      | 1000  | 100     | 300      |
@@ -78,5 +78,5 @@ Interiors like the Spooky Manor, Fractured Complex, and Deep Mines will generall
 | Spooky Manor      | 11              | 22        | 24   | 19      | 0     | 70       | 1000 | 700  | 206   | 82      | 200      |
 | Rubber Rooms      | 0               | 5         | 40   |         | 5     | 150      | 200  |      | 100   | 0       | 400      |
 | Grand Armory      | 0               | 0         | 0    |         | 140   | 0        | 0    |      | 100   | 4000    | 300      |
-| Art Gallery       | 0               | 0         | 0    |         | 3     | 0        | 140  |      | 0     | 100     | 1250     |
-| Citadel           | 0               | 0         | 10   |         | 100   | 10       | 200  |      | 100   | 950     | 1150     |
+| Art Gallery       | 0               | 0         | 0    | 1       | 3     | 1        | 140  |      | 7     | 100     | 1250     |
+| Citadel           | 0               | 0         | 10   |         | 100   | 10       | 200  |      | 100   | 1650    | 1150     |
