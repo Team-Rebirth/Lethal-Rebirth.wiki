@@ -4,7 +4,7 @@ In this page we intend to detail our vision and reasoning for the way we balance
 
 | Moons | Interior Size | Primary Interior | Scrap Count |
 |---|---|---|---|
-| Experimentation | 1 | Facility, Mineshaft | 11-14 |
+| Experimentation | 1 | Facility, Fractured Complex | 11-14 |
 | Assurance | 1 | Facility, Mineshaft | 12-15 |
 | Vow | 1.15 | Mineshaft, Facility | 12-14 |
 | Offense | 1.25 | Mineshaft, Facility | 14-18 |
