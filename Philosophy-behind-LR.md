@@ -28,7 +28,6 @@ A vanilla-like modpack is one that [does not change things for no reason](), one
 - Stay in Genre: Lethal Company is a horror-party game. Random, funny, things and unseriousness is an important part but should never overtake the horror aspect.
 - Stay Connected: All modded content must link back to vanilla aspects and concepts. Interiors/Moons/Enemies/Hazards/Items must expand on, modify, or reinterpret already existing content or fill nieches that the vanilla game is lacking in.
   - This does not make for the exclusion of references to people/media outside of the game, given it is minor (like through scrap items) and/or any form of player custimization given it fits stylistically.
-  - Example: All Interiors added, 
 - Stay Expansive: A vanilla-like modpack should not just aim to only add content that expands on what was given but also to fill in aspects that are lacking, such as details like the Eyeless Dogs being unable to hear the ship door in vanilla.
 - Cover the Flaws: In a Vanilla-Like modpack many flaws from the vanilla game can be addressed and we aim to do so to.
 - Adjust for All: The vanilla game is enjoyed by a big variety of players; Casuals, Pros, Speedrunners, Ship People, and more- Our changes should make the game more attractive to all of them
