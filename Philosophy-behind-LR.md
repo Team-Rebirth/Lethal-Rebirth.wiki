@@ -17,7 +17,7 @@ An example of this is the decision to add "NutcrackerDontKickWhenNotAggrod", whi
 - Does the nutcracker work as an enemy? Is there a need to tweak it?
 - What does it *give* the nutcracker as an enemy if we implement this? What does it take away?
 
-Once I asked myself these questions the decision was easy: It takes away from the nutcracker as a significant part of its pressure is balancing to not be detected while staying away for it not to kick you. In what other situation are you realistically being trampled by it anyway? This is intentional, vanilla, design.
+Once I asked myself these questions the decision was easy: It takes away from the nutcracker as a significant part of its pressure is balancing to not be detected while staying away for it not to kick you. In what other situation are you realistically being trampled by it anyway? This is intentional, vanilla, design which we take out if we have this mod.
 
 Another prime example is enemy balancing; I have started to think about and work on implementing a weight system that works just like those I set in place for Interiors & weather *just for enemies*. The question "Do enemy weights need tweaking?" quickly made me dump that effort though as this is over engineering at its finest. I do not need perfect overview and control over everything; We do not add nearly as many enemies as we do interiors, thus all spawn rates are still staying close to vanilla and the little tweaks I intend to implement do not require this extensive overview.
 
