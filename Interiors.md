@@ -58,7 +58,11 @@ It fits very well into vanilla as it is once again a horror-oriented, abandoned 
 
 ### Generic's Interiors
 
+Nowadays we often associate generic with being bad, or less, but in this case it is more the meaning of "being in line"; These interior fit vanilla extremely well, filling nieches that I did not know that needed to be filled. [WIP]
+
 ### Deep Mines
+
+Beanie's answer to the question of an alternative Mineshaft. [WIP]
 
 ## Interior Weights
 
