@@ -20,7 +20,7 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 | Vanilla        | Zeekers | Manor (aka. Haunted Mansion)          | Level2Flow                     | Uncommon |
 | Vanilla        | Zeekers | Mineshaft                             | Level3Flow                     | Disabled |
 | Modded         | Beanie  | Deep Mines (aka. DeepcoreMines)       | deepmines                      | Uncommon |
-| Modded         | Piggy   | Office                                | OfficeDungeonFlow              | Uncommon |
+| Modded         | Piggy   | Office (aka. LC Office)               | OfficeDungeonFlow              | Uncommon |
 | Modded         | Generic | Tower                                 | TowerFlow                      | Uncommon |
 | Modded         | Generic | Storehouse                            | StorehouseFlow                 | Uncommon |
 | Modded         | Generic | Backrooms (aka. Liminal Facility)     | BackroomsFlow                  | Rare     |
