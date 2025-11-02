@@ -56,6 +56,10 @@ The office, originally made by [Piggy](https://thunderstore.io/c/lethal-company/
 
 It fits very well into vanilla as it is once again a horror-oriented, abandoned facility. It is extremely diverse and expands on the idea of having multiple floors which is given by the Mineshaft. You'll find it is oddly comforting as an interior... How deceitful.
 
+### Generic's Interiors
+
+### Deep Mines
+
 ## Interior Weights
 
 Our goal with the way we rebalanced the weights of the interiors is to come closer to how they are distributed in vanilla.
