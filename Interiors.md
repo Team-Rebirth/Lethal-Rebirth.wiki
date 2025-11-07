@@ -81,7 +81,7 @@ There are interiors which we consider to be alternatives to vanilla ones and thu
 
 ### Lethal Rebirth Weights & Chances
 
-The weights equal the percents:
+The weights equal the percentages:
 
 - 9900 weight = 99.00%
 
