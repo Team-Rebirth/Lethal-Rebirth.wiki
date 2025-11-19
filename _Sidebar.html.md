@@ -45,6 +45,7 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#others-work">Other's Work</a></strong>
   <ul>
     <li><a title="" href="">Arduous Hardships/Journey</a></li> 
+  </ul>
   <strong>External Resources</strong>
   <ul>
     <li><a title="(Invite) Official Lethal Company Modding Discord" href="https://discord.gg/ffCEu5KC5D">Lethal Company Modding Discord</a></li> 
