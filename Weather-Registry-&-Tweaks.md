@@ -149,6 +149,8 @@ Forsaken to:
 
 ## Moon Based Weather
 
+> Implemented as described here, yet not final.
+
 We configured the weather to mostly match vanilla, also blacklisting some weathers for some moons and adjusting weights of weather to fit with difficulty, lore, and atmosphere.
 
 Through combination with Relational Weather weights these weights can lead to underweight (<1000 total) or overweight (>1000 total) when the moon based weather modifies weathers not affected by the relational weights. Thus Rend, Titan, and Embrion currently have less easily readable weather chances. **(Don't mind me going crazy trying to figure this stuff out below)** 
