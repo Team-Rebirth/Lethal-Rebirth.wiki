@@ -101,12 +101,10 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [LooseJesterSpring by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/LooseJesterSpring/): Makes the jester pop when hit too much.
 - [Mimics by x753](https://thunderstore.io/c/lethal-company/p/x753/Mimics/): Adds rare mimic fire exits that kill the player. It has tells.
 - [Mirage](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/): Makes **Masked look like you and use audio clips of your voice** (which are only temporarily saved).
-- [NutCrackerDontKickWhenNotAggrod by qwcan](https://thunderstore.io/c/lethal-company/p/qwcan/NutcrackerDontKickWhenNotAggrod/): Makes the Nutcracker aggro onto a player it ran into instead of kicking them when not aggroed.
-- [PoisonPuffer by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/PoisonPuffer/): Makes the spore lizard's spores poisonous.
 - [SmartEnemyPathfinding by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/SmartEnemyPathfinding/): Allows Masked enemies to use elevators in modded interiors and search for players more naturally.
 - [TheCabinet](https://thunderstore.io/c/lethal-company/p/Cabinet_crew/TheCabinet/): Adds a shy, clingy, and potentially helpful creature.
 - [Wesleys_Ememy_Variants by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/Wesleys_Ememy_Variants/): Adds Enemy variants for Wesley's Weathers and Interiors.
-- [YesFox by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/YesFox/): Re-enables vain shroud spawning and the kidnapper fox. <mark>YesFox is bracklisted in DiFFoZTweaks, thus this mod has not effect.</mark>
+- [YesFox by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/YesFox/): Re-enables vain shroud spawning and the kidnapper fox. <mark>YesFox is bracklisted in DiFFoZTweaks, thus this mod has not effect and is effectively disabled.</mark>
 
 ### Hazards
 
