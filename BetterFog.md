@@ -1,6 +1,6 @@
 [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/) is a mod used to rework vanilla fog, allowing modpack curators to change color and density of fog, making presets that can automatically be enabled per the autosync function depending on moon and weather condition. 
 
-> ℹ️ Some weather conditions, such as Wesley's & mrov's overwrite the fog presets!
+> ℹ️ Some weather conditions, such as Wesley's overwrite the fog presets!
 
 ## Our Approach
 
@@ -56,8 +56,8 @@ It also has to be acknowledged that on the snowy/blizzard moons, like Rend & Din
 | `(Foggy) Titan`           | For Titan.                                                      | 925 (965) | r=0.7,g=0.9,b=1.1    |
 | `(Foggy) Artifice`        | For Artifice.                                                   | 875 (975) | r==1,g=0.5,b=0.25    |
 | `Eclipsed (Blizzard)`     | For `Eclipsed` on all **non-blizzard moons (/blizzard moons).** | 900 (970) | r=0.19,g=0.05,b=0    |
-| `Eclipsed Experimentaion` | For `Eclipsed` on Experimentation.                              | 720       | r=0.19,g=0.05,b=0    |
-| `Eclipsed Artifice`       | For `Eclipsed` on Artifice.                                     | 950       | r=0.65,g=0.25,b=0.2  |
+| `Eclipsed Experimentaion` (Planned)| For `Eclipsed` on Experimentation.                              | 720       | r=0.19,g=0.05,b=0    |
+| `Eclipsed Artifice` (Planned)| For `Eclipsed` on Artifice.                                     | 950       | r=0.65,g=0.25,b=0.2  |
 
 #### Standard Presets
 
