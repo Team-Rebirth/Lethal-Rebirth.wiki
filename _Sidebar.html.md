@@ -17,7 +17,7 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-challenges">Challenges</a></strong> — Guide to Challenges in LR
   <ul>
-    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman">For Ironmen</a> (WIP)</li>
+    <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Ironman">For Ironmen</a> (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Collectors">For Collectors</a> (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-Speedrunners">For Speedrunners</a> (Missing)</li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Guide-for-High%E2%80%90Quotas">For High-Quotas</a> (Missing)</li>
