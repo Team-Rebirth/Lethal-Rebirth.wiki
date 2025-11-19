@@ -3,6 +3,8 @@
 This page details the interiors included in Lethal Rebirth and the thoughts, ideas, and systems in place for their management and balancing.
 
 > Our Modpack features the [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/), [Generic_Interiors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/), [LC_Office by Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/), and [WesleysInteriors by Magic_Wesley](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/) as its extra interiors.
+>
+> To see a bunch of the featured interiors (and many that are not yet featured) check out [ThecheeseXD's video presenting these interiors](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
 
 ## Interiors List
 
