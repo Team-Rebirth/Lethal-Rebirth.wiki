@@ -1,4 +1,4 @@
-> This is not yet implemented, only planned.
+> We will not rework enemy spawnweights with this detail, probably....
 
 Currently this table only has vanilla values.
 
