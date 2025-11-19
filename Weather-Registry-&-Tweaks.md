@@ -16,7 +16,9 @@ WeatherTweaks' difficulty multipliers have been disabled for better overview and
 
 ### Combined Weather Toolkit
 
-This mod will be featued in versions past V2.0.0 and used to give combined weathers more flavor (e.g. replacing Rainy + Flooded with Heavy Rain for example), add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed).
+> Not yet included, on the Roadmap
+
+This mod will be featued in some version past V2 and used to give combined weathers more flavor (e.g. replacing Rainy + Flooded with Heavy Rain for example), add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed).
 
 I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator for the toolkit, apologies here:
 
