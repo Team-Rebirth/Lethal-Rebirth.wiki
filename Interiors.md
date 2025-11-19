@@ -41,6 +41,7 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 ### Wesley's Interiors
 
 - [Preview for all of Wesley's Interiors](https://thunderstore.io/c/lethal-company/p/Magic_Wesley/WesleysInteriors/)
+- Also to be seen in [ThecheeseXD's interior Video](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
 
 Wesley's interiors are **exceptional** and uniquely fitting for a vanilla-like modpack as **nearly all interiors** made by him very effectively *tie back into ideas and concepts of the vanilla game* and fill the nieches that the vanilla game lacks, managing to also tie those back through references to vanilla content.
 
@@ -51,6 +52,7 @@ In all of these interiors you will feel right at home if you like the vanilla ga
 ### The Office 
 
 - [Preview for LC Office](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/)
+- Also to be seen in [ThecheeseXD's interior Video](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
 
 The office, originally made by [Piggy](https://thunderstore.io/c/lethal-company/p/Piggy/) and now maintained by [JacobG5](https://thunderstore.io/c/lethal-company/p/JacobG5/), is an interior that is based on [The Upturned](https://store.steampowered.com/app/1717770/The_Upturned/), which is another game made by Zeekers, borrowing its assets and some of its ideas.
 
@@ -59,12 +61,14 @@ It fits very well into vanilla as it is once again a horror-oriented, abandoned 
 ### Generic's Interiors
 
 - [Preview for Generic's Interiors](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/)
+- Also to be seen in [ThecheeseXD's interior Video](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
 
 Nowadays we often associate generic with being bad, or less, but in this case it is more the meaning of "being in line"; These interiors fit vanilla extremely well, filling nieches that we did not know that needed to be filled. [WIP]
 
 ### Deep Mines
 
 - [Preview for the Deepcore Mines](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/)
+- Also to be seen in [ThecheeseXD's interior Video](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
 
 Beanie's answer to the question of an alternative Mineshaft. [WIP]
 
