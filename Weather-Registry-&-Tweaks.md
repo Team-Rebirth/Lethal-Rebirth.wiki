@@ -103,7 +103,9 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 - Any Hurricane: 40
 - Any Forsaken: 25
 
-## Relational Weather Weights
+## Relational Weights
+
+> aka. Weather to Weather (w2w) Weights
 
 - Cloudy has a heightened chance to become foggy, any rainy, any stormy, any flooded, and combinations involving them, reducing Forsaken.
 - Eclipsed condition can not go to another eclipsed condition, being more likely to go to None or Blackout.
@@ -149,12 +151,13 @@ Forsaken to:
 
 We configured the weather to mostly match vanilla, also blacklisting some weathers for some moons and adjusting weights of weather to fit with difficulty, lore, and atmosphere.
 
-Relational Weather weights only leads to underweight (<1000 total) or overweight (>1000 total) when the moon based weather modifies weathers not affected and thus not accounted for by the relation weather weights. Thus Rend, Titan, and Embrion currently have less easily readable weather chances. **(Don't mind me going crazy trying to figure this stuff out below)** 
+Through combination with Relational Weather weights these weights can lead to underweight (<1000 total) or overweight (>1000 total) when the moon based weather modifies weathers not affected by the relational weights. Thus Rend, Titan, and Embrion currently have less easily readable weather chances. **(Don't mind me going crazy trying to figure this stuff out below)** 
 
 Crossed out weathers have been blacklisted.
 
-- March has a higher chance for cloudy, rainy and rainy + stormy weather and blacklisted Forsaken.
+- March has a higher chance for cloudy (leading to more rainy weathers) and blacklisted Forsaken.
 - The Blizzard planets (Rend, Dine, Titan, Artifice) have higher cloudy and lower none weights.
+- Weathers that are not featured on some moons in vanilla have been removed too, being the main reason for less clear weather weights.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
