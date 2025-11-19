@@ -10,14 +10,14 @@ In the following we intend to better explain the thought processes and decision 
 
 A vanilla-like modpack is one that [does not change things for no reason](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR#no-change-for-no-reason), one that aims to maintain the playing experience of the original game despite expansions, enhancements, overhauls, and reworks. This is less of a common definition and more so about **guidelines and goals** that we aim to fulfill with this modpack. For this, the following points are deemed essential:
 
-- Stay in Genre: Lethal Company is a horror-party game. Random, funny, things and unseriousness is an important part but should never overtake the horror aspect.
-- Stay Connected: All modded content must link back to vanilla aspects and concepts. Interiors/Moons/Enemies/Hazards/Items must expand on, modify, or reinterpret already existing content or fill nieches that the vanilla game is lacking in.
+- **Stay in Genre**: Lethal Company is a horror-party game. Random, funny, things and unseriousness is an important part but should never overtake the horror aspect.
+- **Stay Connected**: All modded content must link back to vanilla aspects and concepts. Interiors/Moons/Enemies/Hazards/Items must expand on, modify, or reinterpret already existing content or fill nieches that the vanilla game is lacking in.
   - This does not make for the exclusion of references to people/media outside of the game, given it is minor (like through scrap items) and/or any form of player custimization given it fits stylistically.
-- Stay Expansive: A vanilla-like modpack should not just aim to only add content that expands on what was given but also to fill in aspects that are lacking, such as details like the Eyeless Dogs being unable to hear the ship door in vanilla.
-- Cover the Flaws: In a Vanilla-Like modpack many flaws from the vanilla game can be addressed and we aim to do so to.
-- Adjust for All: The vanilla game is enjoyed by a big variety of players; Casuals, Pros, Speedrunners, Ship People, and more- Our changes should make the game more attractive to all of them
+- **Stay Expansive**: A vanilla-like modpack should not just aim to only add content that expands on what was given but also to fill in aspects that are lacking, such as details like the Eyeless Dogs being unable to hear the ship door in vanilla.
+- **Cover the Flaws**: In a Vanilla-Like modpack many flaws from the vanilla game can be addressed and we aim to do so to.
+- **Adjust for All**: The vanilla game is enjoyed by a big variety of players; Casuals, Pros, Speedrunners, Ship People, and more- Our changes should make the game more attractive to all of them
   - An exception for this is the fixing of *clearly unintended exploits*, which can impact pro players and challenge runners. We hope to be able to compensate this with much more interesting changes.
-- Keep the Options: We do not want our modpack to be restrictive, which is why we will work on providing compatibilities (through configuration) with other mods that can be manually added. A good example of this is the [Recommended Mods page](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods) which is meant to spread awareness for mods that do not entirely fit the intention of this modpack while still offering something many players might enjoy to have.
+- **Keep the Options**: We do not want our modpack to be restrictive, which is why we will work on providing compatibilities (through configuration) with other mods that can be manually added. A good example of this is the [Recommended Mods page](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods) which is meant to spread awareness for mods that do not entirely fit the intention of this modpack while still offering something many players might enjoy to have.
 
 ## No Change for No Reason
 
