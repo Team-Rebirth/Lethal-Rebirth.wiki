@@ -190,7 +190,7 @@ Cloudy:
 - ~~Foggy + Flooded: 25~~ (-25)
 - ~~Rainy + Flooded: 30~~ (-30)
 - ~~Stormy + Rainy: 75~~ (-75)
-300 Weight lost with filter
+- -> 300 Weight lost with filter
 
 Embrion
 - None: 245 (-0)
