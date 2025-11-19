@@ -44,7 +44,7 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#others-work">Other's Work</a></strong> — To check out!
   <ul>
-    <li><a title="Rough overview & introduction to LC's hardest modpacks!" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Arduous-Hardships-&-Journeys">Arduous Hardships/Journey</a></li> 
+    <li><a title="Rough overview & introduction to LC's hardest modpacks!" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Arduous-Hardships-&-Journeys">Arduous Hardships/Journeys</a> (Missing)</li> 
   </ul>
   <strong>External Resources</strong>
   <ul>
