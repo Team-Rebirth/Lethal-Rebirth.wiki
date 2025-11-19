@@ -34,3 +34,9 @@ The Modpack pages are meant to provide a comprehensible and total overview over 
 This category specifically is about the way we configured the biggest mods in Lethal Rebirth so that the systems we put in place can be understood and properly discussed.
 
 → Navigate to them per Sidebar!
+
+### Other's Work
+
+This category is meant to introduce you to and who off some other projects related to Lethal Company!
+
+→ Navigate to them per Sidebar!
