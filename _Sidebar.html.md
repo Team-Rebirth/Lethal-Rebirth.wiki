@@ -42,7 +42,7 @@
     <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Weather-Registry-&-Tweaks">Moon Conditions (Weathers)</a></li>
     <li><a title="All about LGU and our decisions in their implementation." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
   </ul>
-  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#others-work">Other's Work</a></strong>
+  <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#others-work">Other's Work</a> — To check out!</strong>
   <ul>
     <li><a title="" href="">Arduous Hardships/Journey</a></li> 
   </ul>
