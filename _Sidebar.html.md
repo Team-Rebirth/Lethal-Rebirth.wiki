@@ -24,7 +24,7 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack">Modpack</a></strong> — Our Intention &amp; Overview
   <ul>
-    <li><a title="Our philosophy and understanding of vanilla." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR">Our Philosophy</a> (WIP)</li>
+    <li><a title="Our philosophy and understanding of vanilla." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR">Our Philosophy</a></li>
     <li><a title="All about the operation and its backgrounds." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Operation-Rebirth-Contract">Operation Rebirth Contract (Lore)</a> (WIP)</li>
     <li><a title="A holistic overview of all mods and features." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a></li>
