@@ -37,6 +37,7 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 | Modded         | Wesley  | Art Gallery                           | MuseumInteriorFlow             | Rare     |
 | Modded         | Wesley  | Atlantean Citadel                     | AquaticDungeonFlow             | Rare     |
 | Modded         | Wesley  | Deep Sewers                           | DeepSewersFlow                 | (WIP)    |
+| Modded         | Wesley  | Decrepit Store                        | StoreFlow                      | (WIP)    |
 
 ### Wesley's Interiors
 
