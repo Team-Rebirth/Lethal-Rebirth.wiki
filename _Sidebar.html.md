@@ -53,7 +53,7 @@
     <li><a title="(Link) Official Lethal Rebirth Discord Thread" href="https://discord.com/channels/1168655651455639582/1433832543060496404
 ">Modpack Thread on LC Modding Discord</a></li>
     <li><a title="lethal.miraheze.org/wiki" href="https://lethal.miraheze.org/wiki/">Lethal Company Wiki (miraheze.org)</a></li>
-    <li><a title="https://1a3.uk/games/lethal-company/" href="https://1a3.uk/games/lethal-company/diffs/?tab=0">LC Changelog & Data Overview (1a3.uk/games)</a></li>
+    <li><a title="https://1a3.uk/games/lethal-company/" href="https://1a3.uk/games/lethal-company/diffs/?tab=0">LC Data Overview (1a3.uk/games)</a></li>
     <li><a title="Offical Lethal Company Modding Subreddit" href="https://www.reddit.com/r/lethalcompany_mods/">Lethal Company Modding Subreddit</a></li>
   </ul>
 </nav>
