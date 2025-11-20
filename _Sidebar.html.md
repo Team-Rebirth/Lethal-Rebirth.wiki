@@ -25,7 +25,6 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-modpack">Modpack</a></strong> — Our Intention &amp; Overview
   <ul>
     <li><a title="Our philosophy and understanding of vanilla." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Philosophy-behind-LR">Our Philosophy</a></li>
-    <li><a title="How we balance the modpack." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Difficulty">Difficulty</a></li>
     <li><a title="All about the operation and its backgrounds." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Operation-Rebirth-Contract">Operation Rebirth Contract (Lore)</a> (WIP)</li>
     <li><a title="A holistic overview of all mods and features." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Mods-&-Features">Mods &amp; Features List</a></li>
     <li><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Recommended-Mods">Recommended Mods</a></li>
@@ -35,6 +34,7 @@
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
   <ul>
+    <li><a title="How we balance the modpack." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Difficulty">Difficulty</a></li>
     <li><a title="Complete detail about the balancing of featured Moons" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Moons">Moons</a> (WIP)</li>
     <li><a title="Complete detail about the weights of featured Interiors" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a></li>
     <li><a title="Complete detail about all enemies featured" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Enemies">Enemies</a> (Missing)</li>
