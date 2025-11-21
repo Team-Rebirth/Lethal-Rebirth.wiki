@@ -4,6 +4,8 @@ This page consists of a list of mods contained in Lethal Rebirth and how they tw
 
 > The descriptions of the mods on this list describe the way they are used/configured for this modpack.
 > Many mods have self-explanatory names and thus have no descriptions.
+>
+> We use the order on this page to order our [Loading Tips](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/config/LoadingTips.txt).
 
 → If you are curious which features came in with what version, feel free to check our [Changelog](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/CHANGELOG.md)!
 
