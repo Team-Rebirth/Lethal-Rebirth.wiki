@@ -60,14 +60,14 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/): Adds different moon & weather-dependent fog presets, which change fog density and hue. [Set-up Details, here](docs/BetterFog.md).
 - [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Enables two-handed scrap climbing & ladder sprint.
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: 
-- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds rock-type variants for rock props. Adds Manor main entrances for vanilla moons. Makes March rainy & Gordion Stormy, always (purely visual). Reduces blizzard and storm ambience volume. Makes Foliage & light interaction more fancy. Fixes Titan's global volume (brightness) to be lower and Artifice's global volume to be higher.
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds rock-type variants for rock props. Adds Manor main entrances for vanilla moons. Reduces blizzard and storm ambience volume. Makes Foliage & light interaction more fancy. Fixes Titan's global volume (brightness) to be lower and Artifice's global volume to be higher.
 - [RebalancedMoonsBeta by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/RebalancedMoonsBeta/): Reworks moon environments to be easier to navigate with the cruiser. Adds new ways of traversal (e.g. grope ladders), navigation aiding structures, and similar.
 - [SnowyWeeds by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/SnowyWeeds/): Snowy vain shrouds on snowy moons.
 
 ### Weathers
 
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Multiplayer Weather Multiplier.
-- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Always rainy March (cosmetic).
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Always rainy March & stormy Gordion (cosmetic).
 - [LunarConfig by Crafty](https://thunderstore.io/c/lethal-company/p/Crafty/LunarConfig/): Rebalanced interior weights/chances, altered/expanded moon tags.
 - [MrovWeathers by mrov](https://thunderstore.io/c/lethal-company/p/mrov/MrovWeathers/): Adds cloudy & blackout weather conditions.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Reworks Mrov's Blackout weather and enhances DustClouds (if enabled per [Dusted by ZetaArcade](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Dusted/)).
