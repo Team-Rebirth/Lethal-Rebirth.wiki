@@ -66,7 +66,8 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ### Weathers
 
-- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Multiplayer Weather Multiplier. Always Rainy March.
+- [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Multiplayer Weather Multiplier.
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Always rainy March (cosmetic).
 - [LunarConfig by Crafty](https://thunderstore.io/c/lethal-company/p/Crafty/LunarConfig/): Rebalanced interior weights/chances, altered/expanded moon tags.
 - [MrovWeathers by mrov](https://thunderstore.io/c/lethal-company/p/mrov/MrovWeathers/): Adds cloudy & blackout weather conditions.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Reworks Mrov's Blackout weather and enhances DustClouds (if enabled per [Dusted by ZetaArcade](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Dusted/)).
