@@ -77,7 +77,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 ### Interiors
 
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: All interior chance adjustments.
-- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds cave rock & manor fake-window variants (which can be turned off now). Fixes door meshes.
+- [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds cave rock & manor fake-window variants (which can be turned off now). Fixes door meshes and adds manor-styled main entrances.
 - [Deepcore_Mines by Beaniebe](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/): Adds the deep(core) mines which serve as an alternative to the vanilla mines.
 - [Fairer_Fire_Exits by MikuOreo](https://thunderstore.io/c/lethal-company/p/MikuOreo/Fairer_Fire_Exits/): Makes Fire Exits generate farther away from the main entrance.
 - [GenericInteriors by Generic_GMD](https://thunderstore.io/c/lethal-company/p/Generic_GMD/Generic_Interiors/): Adds interiors in vanilla style with some unique characteristics, including a backrooms-like facility.
