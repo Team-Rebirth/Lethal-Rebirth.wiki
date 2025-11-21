@@ -121,7 +121,9 @@ All changes to the ship in- and exterior, its monitors, and more.
 ## Quality of Life
 
 - [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Makes the sprint meter accurate and change when using TZP.
+- [AnnounceMoonAndWeatherChange by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/AnnounceMoonAndWeatherChange/): Announces when routing to another moon.
 - [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
+- [BetterPaycheck by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterPaycheck/): Improves the paycheck's format and readability.
 - [BetterScanVision by DBJ](https://thunderstore.io/c/lethal-company/p/DBJ/BetterScanVision/): Adds a light night vision effect on every scan; Wholly compatible with [LethalHUD by s1ckboy](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/).
 - [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
 - [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
@@ -135,6 +137,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adjusts Drop Ship Item limit. Decreases menu music volume. Allows Quota Rollover with team death penalty. Calculates Overtime Bonus based on sold scrap. Increases Starting Money for each player joining the lobby. Makes player (and Mirages) & dropship scannable. Add `F` for flashlight hotkey and allows only one active flashlight. Makes all tool scannable.
 - [HalloweenAction by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/HalloweenAction/): Adds the halloween action sound back for eclipsed weathers with a small chance to replace the common action sound anytime.
 - [HostFixes by CharlesE2](https://thunderstore.io/c/lethal-company/p/CharlesE2/HostFixes/): No damage on ship, **anti-cheat**.
+- [Interior_Title_Cards by lethal_coder](https://thunderstore.io/c/lethal-company/p/lethal_coder/Interior_Title_Cards/): When entering the interior you shall be greeted with its name.
 - [KickWithoutBan by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/KickWithoutBan/): Allows for kicking someone without them being banned. Changed [LobbyControl](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl/)'s config to **not auto re-open the lobby.** Manually re-opening per `lobby open` or `open` commands is now required for late- and rejoin.
 - [LateGameUpgrades_GUI by slayer6409](https://thunderstore.io/c/lethal-company/p/slayer6409/LateGameUpgrades_Gui/): A GUI to use your Player Credits from Lategame Upgrades in.
 - [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
@@ -163,6 +166,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [QuickQuitToMenu by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/QuickQuitToMenu/).
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
 - [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
+- [SafeSoloScrap by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SafeSoloScrap/): Safes all the scrap from the days before you died when you are playing solo. 
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds Better Shotgun tooltips, specific scrap or scrap with a value of 0c being retained (like beloved plushies to collect), minor ship clean-up (removing tubes & wires, helmet, stray batteries) & collision fixes regarding teleporter placement, and proper hazard deactivation signals.
 - [SnowyHolidayDropship by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SnowyHolidayDropship/): Brings back the holiday dropship with a high chance on snowy moons, a very small chance elsewhere, and also adds a small chance for the old music from an early teaser video.
 - [ToggleMute by quackandcheese](https://thunderstore.io/c/lethal-company/p/quackandcheese/ToggleMute/): Allows to press `M` to mute oneself.
