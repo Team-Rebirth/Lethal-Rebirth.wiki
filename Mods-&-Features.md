@@ -61,7 +61,6 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [BetterLaddersFixed by Lunxara](https://thunderstore.io/c/lethal-company/p/Lunxara/BetterLaddersFixed/): Enables two-handed scrap climbing & ladder sprint.
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: 
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds rock-type variants for rock props. Adds Manor main entrances for vanilla moons. Makes March rainy & Gordion Stormy, always (purely visual). Reduces blizzard and storm ambience volume. Makes Foliage & light interaction more fancy. Fixes Titan's global volume (brightness) to be lower and Artifice's global volume to be higher.
-- [NoCompanyPenalties by mrov](https://thunderstore.io/c/lethal-company/p/mrov/NoCompanyPenalties/): Makes dying at the Company building not cost anything.
 - [RebalancedMoonsBeta by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/RebalancedMoonsBeta/): Reworks moon environments to be easier to navigate with the cruiser. Adds new ways of traversal (e.g. grope ladders), navigation aiding structures, and similar.
 - [SnowyWeeds by dopadream](https://thunderstore.io/c/lethal-company/p/dopadream/SnowyWeeds/): Snowy vain shrouds on snowy moons.
 
@@ -154,6 +153,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
 - [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
 - [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
+- [NoCompanyPenalties by mrov](https://thunderstore.io/c/lethal-company/p/mrov/NoCompanyPenalties/): Makes dying at the Company building not cost anything.
 - [NoJumpDelay by DaXcess](https://thunderstore.io/c/lethal-company/p/DaXcess/NoJumpDelay/)
 - [Poltergeist by coderCleric](https://thunderstore.io/c/lethal-company/p/coderCleric/Poltergeist/): Adds a free-cam-like spectator mode which allows limited interaction with environment and some entities.
 - [ProperOxygen](https://thunderstore.io/c/lethal-company/p/FiligraniCringeGang/ProperOxygen/): Adds gradual damage after the suit's oxygen tanks have been depleted, instead of instant death. The damage recovers once the water is left, Super Mario 64 style.
