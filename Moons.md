@@ -32,19 +32,30 @@ We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStanca
 
 ### Experimentation
 
-As the beginner moon, experimentation has a unique and important role. It is not supposed to be a baseline for other moons and more so meant to be an introduction to the game and as such it is to be kept simple, basic, and easier than other moons. We have made the following changes to aid this:
+**Experimentation** has a key role as the beginner moon. Even people who likely play this pack for the first time are not unlikely to visit it, thus it also features the most important log entries (once implemented). It is not supposed to be a baseline for other moons and more so meant to be an introduction to the game and as such it is to be kept simple, basic, and easier than other moons. 
 
+#### Key Features
+
+All of these features have been set-up to make the moon fit its role as best as possible while keeping its atmosphere, coherence, and similar.
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Facility is present almost 50% of the time while there are only few other interiors prominently featured.
 - No infestations: Infestations, while an intriguing mechanics, are entirely unsuited for a beginner-friendly moon as they heavily impact interior balance and interaction with the enemies.
-- No Forest Keeper: Forest Keepers are very unfitting on this moon as it features nearly no cover. Vow makes for a better introduction of them by a mile.
+- No Forest Keeper: Forest Keepers are very unfitting on this moon as it features nearly no cover. Vow makes for a better introduction of them. Thus, their spawn chance is not just near null but true null for this pack.
+
+### Assurance
+
+**Assurance** will be this modpack's baseline. Always worthwhile for decent risk. It is less a tutorial and more a tell of what a profitable moon should look like and what you can expect in terms of difficulty as a baseline. Thus this is also the moon we altered the least, aside from its interior chances.
 
 ### Vow
 
-As Vow is one of the first three moons it has a tutorial role, introducing more interiors, with a focus on the Mineshaft, Brackens, and Forest Keepers. To aid this role we have made the following changes:
+**Vow** is the moon meant to introduce the Brackens and Forest Keepers, but also the Mineshaft interior. It also has a higher interior variance, allowing for small chances for some more advanced interiors.
 
-- No Turrets, Mines, and Spiketraps: With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
-- No Coilheads: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
-- Ropeladder: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit and rewards exploration.
-- Increased Mineshaft chance, traded Facility chance for other interior chances *except the office, **as it severely hinders Vow's role as an introduction to Brackens***.
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Vow primarily features the Mineshaft interior but also has decent chances for more advanced, harder interiors, which favor the Bracken.
+- **No Traps**: No Turrets, Mines, and Spiketraps — With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
+- **No Coilheads**: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
+- **Ropeladder**: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit, if you went and rolled it out beforehand.
 
 ## Intermediate Moons
 
