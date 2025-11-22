@@ -30,7 +30,7 @@ See [here for concrete interior weights](https://github.com/Team-Rebirth/Lethal-
 
 We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)'s AddV73Extra tweak for Dine currently as have modded scrap that would otherwise mix in with the 200+ scrap count, leading to Dine being entirely unbalanced.
 
-Most of our balancing and design decisions in this modpack, such as the moon balance, is directed by [Minaxa's video: "The Problem With Lethal Company (and how to fix it)"](https://www.youtube.com/watch?v=QAmIlFehVVA) and [the ButteRyBalance mod by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/).
+Most of our balancing and design decisions in this modpack, such as the moon balance, is directed by [Minaxa's video: "The Problem With Lethal Company (and how to fix it)"](https://www.youtube.com/watch?v=QAmIlFehVVA) and [the ButteRyBalance mod by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) (which is included in our pack).
 
 ## Tutorial Moons
 
