@@ -2,6 +2,8 @@
 
 In this page we intend to detail our vision and reasoning for the way we balance and add moons. WIP.
 
+In general, our goal is to align interior chances and changes for moons with their lore, atmosphere, and more, drawing some decisions based on spawn chances of scrap, traps or enemies for example.
+
 - `Facility` = `Expanded Facility`
 - `Mineshaft` = `Expanded Mineshaft`
 
@@ -30,13 +32,13 @@ We use [ButteRyBalance](https://thunderstore.io/c/lethal-company/p/ButteryStanca
 
 ## Tutorial Moons
 
+These moons are all for free and meant to introduce and establish the pack and the game as best as it can, serving different roles to do so.
+
 ### Experimentation
 
 **Experimentation** has a key role as the beginner moon. Even people who likely play this pack for the first time are not unlikely to visit it, thus it also features the most important log entries (once implemented). It is not supposed to be a baseline for other moons and more so meant to be an introduction to the game and as such it is to be kept simple, basic, and easier than other moons. 
 
 #### Key Features
-
-All of these features have been set-up to make the moon fit its role as best as possible while keeping its atmosphere, coherence, and similar.
 
 - **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Facility is present almost 50% of the time while there are only few other interiors prominently featured.
 - No infestations: Infestations, while an intriguing mechanics, are entirely unsuited for a beginner-friendly moon as they heavily impact interior balance and interaction with the enemies.
@@ -55,9 +57,11 @@ All of these features have been set-up to make the moon fit its role as best as 
 - **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Vow primarily features the Mineshaft interior but also has decent chances for more advanced, harder interiors, which favor the Bracken.
 - **No Traps**: No Turrets, Mines, and Spiketraps — With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
 - **No Coilheads**: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
-- **Ropeladder**: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit, if you went and rolled it out beforehand.
+- **Ropeladder**: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit, if you went and rolled it out beforehand. <small>Added using RebalancedMoonsBeta</small>
 
 ## Intermediate Moons
+
+These moons all amp up the difficulty in exchange for providing more profit and a more special experience.
 
 ### Offense
 
@@ -65,9 +69,11 @@ HIGH RISK, HIGH REWARD.
 
 ### March
 
-March is a rainy, floral, and very extensive moon which is also reflected in its interior size; It relies on having 3 fire exits and an exterior that is worth exploring for them. In vanilla its interior choice is restricted to **Facility only** but as Lethal Rebirth adds multiple, spacious and expansive interior we have restricted March to those.
+**March** is a rainy, floral, and very extensive moon which is also reflected in its interior size; It relies on having 3 fire exits and an exterior that is worth exploring for them. In vanilla its interior choice is restricted to **Facility only** but as Lethal Rebirth adds multiple, spacious and expansive interior we have expanded March to feature those.
 
-- Watertower: Added a watertower which serves orientation and is close to a fire exit.
+#### Key Features
+
+- Watertower: Added a watertower using RebalancedMoonsBeta which serves orientation and is close to a fire exit.
 
 ### Embrion
 
