@@ -57,7 +57,7 @@ These moons are all for free and meant to introduce and establish the pack and t
 - **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Vow primarily features the Mineshaft interior but also has decent chances for more advanced, harder interiors, which favor the Bracken.
 - **No Traps**: No Turrets, Mines, and Spiketraps — With the bracken as the primary threat, traps undermine the learning experience against it and thus are disabled.
 - **No Coilheads**: Coilhead x Bracken is an evil combination which beginners should not be subjected to, especially not on the moon meant to teach them the Bracken.
-- **Ropeladder**: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit, if you went and rolled it out beforehand. <small>Added using RebalancedMoonsBeta</small>
+- **Ropeladder**: This ladders aids the escape from Forest Keepers when leaving through the Fire Exit, if you went and rolled it out beforehand. *Added using RebalancedMoonsBeta.*
 
 ## Intermediate Moons
 
@@ -73,7 +73,7 @@ HIGH RISK, HIGH REWARD.
 
 #### Key Features
 
-- Watertower: Added a watertower using RebalancedMoonsBeta which serves orientation and is close to a fire exit.
+- Watertower: A watertower serves orientation on March, showing the way to a fire exit. *Added using RebalancedMoonsBeta.*
 
 ### Embrion
 
