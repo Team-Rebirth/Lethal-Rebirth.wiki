@@ -1,3 +1,5 @@
+> Weather Toolkit planning has started. For now combined conditions will only receive new names.
+
 WeatherRegistry uses a weight based system to determine weather probabilities. To make it easier to overview and maintain we have decided to make sure that the maximum total weight when all weathers are weighted should be 1000, allowing us to work with percents with one decimal. A weight of 505 should be equal to 50.5%.
 
 Relational Weather Weights and Moon Weather Weights are also determined with this in mind, though the combination of them gets a little messy and can not be streamlined effectively like this.
