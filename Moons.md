@@ -43,8 +43,8 @@ These moons are all for free and meant to introduce and establish the pack and t
 #### Key Features
 
 - **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Facility is present almost 50% of the time while there are only few other interiors prominently featured.
-- No infestations: Infestations, while an intriguing mechanics, are entirely unsuited for a beginner-friendly moon as they heavily impact interior balance and interaction with the enemies.
-- No Forest Keeper: Forest Keepers are very unfitting on this moon as it features nearly no cover. Vow makes for a better introduction of them. Thus, their spawn chance is not just near null but true null for this pack.
+- **No infestations**: Infestations, while an intriguing mechanics, are entirely unsuited for a beginner-friendly moon as they heavily impact interior balance and interaction with the enemies.
+- **No Forest Keeper**: Forest Keepers are very unfitting on this moon as it features nearly no cover. Vow makes for a better introduction of them. Thus, their spawn chance is not just near null but true null for this pack.
 
 ### Assurance
 
