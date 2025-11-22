@@ -7,7 +7,7 @@ In general, our goal is to align interior chances and changes for moons with the
 - `Facility` = `Expanded Facility`
 - `Mineshaft` = `Expanded Mineshaft`
 
-| Moons           | Interior Size | Primary Interior            | Tags                                  | Scrap Count |
+| Moons           | Interior Size | Primary Interiors           | Tags                                  | Scrap Count |
 | --------------- | ------------- | --------------------------- | ------------------------------------- | ----------- |
 | Experimentation | 1             | Facility, Fractured Complex | Free, Vanilla, Wasteland, Canyon      | 11-14       |
 | Assurance       | 1             | Facility, Mineshaft         | Free, Vanilla, Canyon                 | 12-15       |
