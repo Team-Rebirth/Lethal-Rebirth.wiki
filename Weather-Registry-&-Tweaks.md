@@ -68,7 +68,7 @@ Here are general ideas we had in mind for it:
 | Stormy               | 40     | ⨉1       | ⨉1.25 |
 | Eclipsed             | 20     | ⨉1.1     | ⨉1.35 |
 | Blackout             | 40     | ⨉0.8     | ⨉1.45 |
-| Seismic (Earthquake) | 40     | ⨉—       | ⨉—    |
+| Seismic (Earthquake) | 40     | 1.1      | ⨉1    |
 | Hurricane            | 40     | ⨉1.2     | ⨉1    |
 | Forsaken             | 25     | ⨉0.9     | ⨉1.3  |
 
