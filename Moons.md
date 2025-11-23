@@ -11,13 +11,13 @@ In general, our goal is to align interior chances and changes for moons with the
 | Moons              | Primary Interiors           | Tags                            | Size   | Scrap Count |
 | ------------------ | --------------------------- | ------------------------------- | ------ | ----------- |
 | 41 Experimentation | Facility, Fractured Complex | Wasteland, Canyon               | ⨉1     | 11-14       |
-| 220 Assurance      | Facility, Mineshaft         | Canyon                          | ⨉1     | 12-15       |
+| 220 Assurance      | Facility, Fractured Complex | Canyon                          | ⨉1     | 12-15       |
 | 56 Vow             | Mineshaft, Facility         | Valley, Jungle                  | ⨉1.15  | 12-14       |
-| 21 Offense         | Mineshaft, Facility         | Canyon, Factory                 | ⨉1.25  | 14-18       |
+| 21 Offense         | Office, Facility            | Canyon, Factory                 | ⨉1.25  | 14-18       |
 | 61 March           | Fractured Complex, Office   | Valley, Jungle                  | ⨉1.6   | 16-20       |
-| 20 Adamance        | Facility, Fractured Complex | Valley                          | ⨉1.18  | 19-23       |
-| 85 Rend            | Manor, Toystore             | Tundra, Mansion                 | ⨉1.6   | 18-26       |
-| 7 Dine             | Manor, Mineshaft            | Tundra, Mansion, Blood          | ⨉1.8   | BRB         |
+| 20 Adamance        | Facility, Mineshaft         | Valley                          | ⨉1.18  | 19-23       |
+| 85 Rend            | Toy Store, Manor            | Tundra, Mansion                 | ⨉1.6   | 18-26       |
+| 7 Dine             | Manor, Rubber Rooms         | Tundra, Mansion, Blood          | ⨉1.8   | BRB         |
 | 8 Titan            | Mineshaft, Deep Mines       | Tundra, Factory, Argon          | ⨉2.2   | BRB         |
 | 5 Embrion          | Grand Armory, Citadel       | Jade, Factory, Argon            | ⨉1.6   | 19-27       |
 | 68 Artifice        | Art Gallery, Manor          | Marsh, Military, Rocky, Mansion | ⨉1.8-2 | 31-37       |
@@ -48,6 +48,10 @@ These moons are all for free and meant to introduce and establish the pack and t
 
 **Assurance** will be this modpack's baseline. Always worthwhile for decent risk. It is less a tutorial and more a tell of what a profitable moon should look like and what you can expect in terms of difficulty as a baseline. Thus this is also the moon we altered the least, aside from its interior chances.
 
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: 
+
 ### Vow
 
 **Vow** is the moon meant to introduce the Brackens and Forest Keepers, but also the Mineshaft interior. It also has a higher interior variance, allowing for small chances for some more advanced interiors.
@@ -65,7 +69,7 @@ These moons all amp up the difficulty in exchange for providing more profit and 
 
 ### Offense
 
-HIGH RISK, HIGH REWARD.
+**Offense** is the mid tier's HIGH RISK & HIGH REWARD.
 
 #### Key Features
 
@@ -77,11 +81,24 @@ HIGH RISK, HIGH REWARD.
 
 #### Key Features
 
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Spacious & lush is the motto here, so highest chances for the Greenhouse and a focus on Facility's spacious brother (Fractured Complex) and a certain office made total sense.
 - Watertower: A watertower serves orientation on March, showing the way to a fire exit. *Added using RebalancedMoonsBeta.*
+
+### Adamance
+
+**Adamance**
+
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: 
 
 ### Embrion
 
 Our interpretation of Embrion will be one placing it between the intermediate and advanced moons as it costs to travel to and also is a secret moon. As it is Old Bird focused it was a no-brainer to put the Grand Armory as its main interior, followed by the Citadel (Factory-style) as both are styled to be factory-like, are made out of metal, look imposing, and offer this moon a more unique player experience. 
+
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Grand and spacious, yet clearly metallic and factory-like are both the Grand Armory and the Citadel that can be found here
 
 ## Advanced Moons
 
@@ -89,14 +106,30 @@ Our interpretation of Embrion will be one placing it between the intermediate an
 
 We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
 
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Rend primarily features the Toy Store and Manor interiors, fitting with its spawn chances for the Nutcracker.
+
 ### Dine
 
-Dine is a massacre.
+**Dine** is a massacre.
+
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Most often the Manor & Rubber Rooms; Perfectly fitting for a place with body parts littered all over the place!
 
 ### Titan
 
 The high tier Mineshaft & Deep Mines moon in accordance with lore, structure, and looks and the high risk and high reward planet.
 
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: A mining planet by lore should mostly be mineshafts, eh?
+
 ### Artifice
 
-Artifice is **the finale** of the vanilla moons and as such it has the most equalized chances with a focus on the Manor, the Office, the Citadel, and of course the Art Gallery, which contains references to *everything* Lethal Company has to offer, including a focus on a not-implemented entity... The lasso man.
+Artifice is **the finale** of the vanilla moons and as such it has the most equalized chances with a focus on the Manor, the Office, the Citadel, and of course the Art Gallery, which contains references to *everything* Lethal Company has to offer, including a focus on a not-implemented entity...
+
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Artifice, as the final moon, has the interior weights closest to an equillibrium, always offering a new challenge for anyone seeking to scrap here.
