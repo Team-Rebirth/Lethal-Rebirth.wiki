@@ -157,16 +157,17 @@ Crossed out weathers have been blacklisted.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
-| Weather / Category | March      | Dine      | Artifice  | Rend      | Titan     | Embrion        |
-| ------------------ | ---------- | --------- | --------- | --------- | --------- | -------------- |
-| None               | 0 (-245)   | 185 (-60) | 185 (-60) | 185 (-60) | 185 (-60) | 245 (-0)       |
-| Cloudy             | 410 (+270) | 200 (+60) | 200 (+60) | 200 (+60) | 200 (+60) | ~~140~~ (-140) |
-| Forsaken           | ~~-25~~    | —         | —         | —         | —         | —              |
-| Any Rainy          | —          | —         | —         | ~~-176~~  | ~~-176~~  | ~~-176~~       |
-| Any Flooded        | —          | —         | —         | ~~-83~~   | ~~-83~~   | ~~-83~~        |
-| Any Stormy         | —          | —         | —         | —         | —         | ~~-171~~       |
-| Any Hurricane      | —          | —         | —         | —         | —         | ~~-60~~        |
-| Blacklist Overlap  | —          | —         | —         | +23       | +23       | +106           |
+| Weather / Category | March         | Dine      | Artifice  | Rend            | Titan           | Embrion         |
+| ------------------ | ------------- | --------- | --------- | --------------- | --------------- | --------------- |
+| None               | 0 (-245)      | 185 (-60) | 185 (-60) | 185 (-60)       | 185 (-60)       | 245 (-0)        |
+| Cloudy             | 410 (+270)    | 200 (+60) | 200 (+60) | 200 (+60)       | 200 (+60)       | ~~140~~ (-140)  |
+| Forsaken           | ~~-25~~ (-25) | —         | —         | —               | —               | —               |
+| Any Rainy          | —             | —         | —         | ~~-176~~ (-176) | ~~-176~~ (-176) | ~~-176~~ (-176) |
+| Any Flooded        | —             | —         | —         | ~~-83~~ (-183)  | ~~-83~~ (-83)   | ~~-83~~ (-83)   |
+| Any Stormy         | —             | —         | —         | —               | —               | ~~-171~~ (-171) |
+| Any Hurricane      | —             | —         | —         | —               | —               | ~~-60~~ (-60)   |
+| Blacklist Overlap  | —             | —         | —         | +23             | +23             | +106            |
+
 
 w2w Rend, Titan
 Cloudy:
