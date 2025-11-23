@@ -6,23 +6,21 @@ In general, our goal is to align interior chances and changes for moons with the
 
 - `Facility` = `Expanded Facility`
 - `Mineshaft` = `Expanded Mineshaft`
+- `Paid`/`Free` & `Vanilla`/`Modded` tags go unmentioned.
 
-| Moons           | Interior Size | Primary Interiors           | Tags                                  | Scrap Count |
-| --------------- | ------------- | --------------------------- | ------------------------------------- | ----------- |
-| Experimentation | 1             | Facility, Fractured Complex | Free, Vanilla, Wasteland, Canyon      | 11-14       |
-| Assurance       | 1             | Facility, Mineshaft         | Free, Vanilla, Canyon                 | 12-15       |
-| Vow             | 1.15          | Mineshaft, Facility         | Free, Vanilla, Valley, Jungle         | 12-14       |
-| Offense         | 1.25          | Mineshaft, Facility         | Free, Vanilla, Canyon, Factory        | 14-18       |
-| March           | 1.6           | Fractured Complex, Office   | Free, Vanilla, Valley, Jungle         | 16-20       |
-| Adamance        | 1.18          | Facility, Fractured Complex | Free, Valley, Vanilla                 | 19-23       |
-| Rend            | 1.6           | Manor, Toystore             | Paid, Vanilla, Tundra, Mansion        | 18-26       |
-| Dine            | 1.8           | Manor, Mineshaft            | Paid, Vanilla, Tundra, Mansion, Blood | BRB         |
-| Titan           | 2.2           | Mineshaft, Deep Mines       | Paid, Vanilla, Tundra, Factory, Argon | BRB         |
-| Embrion         | 1.6           | Grand Armory, Citadel       | Paid, Vanilla, Jade, Factory, Argon   | 19-27       |
-| Artifice        | BRB (1.8-2)   | Art Gallery, Manor          | Rocky, Mansion                        | BRB (31-37) |
-
-
-
+| Moons              | Primary Interiors           | Tags                            | Size   | Scrap Count |
+| ------------------ | --------------------------- | ------------------------------- | ------ | ----------- |
+| 41 Experimentation | Facility, Fractured Complex | Wasteland, Canyon               | ⨉1     | 11-14       |
+| 220 Assurance      | Facility, Mineshaft         | Canyon                          | ⨉1     | 12-15       |
+| 56 Vow             | Mineshaft, Facility         | Valley, Jungle                  | ⨉1.15  | 12-14       |
+| 21 Offense         | Mineshaft, Facility         | Canyon, Factory                 | ⨉1.25  | 14-18       |
+| 61 March           | Fractured Complex, Office   | Valley, Jungle                  | ⨉1.6   | 16-20       |
+| 20 Adamance        | Facility, Fractured Complex | Valley                          | ⨉1.18  | 19-23       |
+| 85 Rend            | Manor, Toystore             | Tundra, Mansion                 | ⨉1.6   | 18-26       |
+| 7 Dine             | Manor, Mineshaft            | Tundra, Mansion, Blood          | ⨉1.8   | BRB         |
+| 8 Titan            | Mineshaft, Deep Mines       | Tundra, Factory, Argon          | ⨉2.2   | BRB         |
+| 5 Embrion          | Grand Armory, Citadel       | Jade, Factory, Argon            | ⨉1.6   | 19-27       |
+| 68 Artifice        | Art Gallery, Manor          | Marsh, Military, Rocky, Mansion | ⨉1.8-2 | 31-37       |
 
 See [here for vanilla values](https://lethal.miraheze.org/wiki/Moons).
 
