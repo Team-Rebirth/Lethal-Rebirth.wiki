@@ -48,14 +48,15 @@ Here are general ideas we had in mind for it:
    - They balance each other out if one is lowered to still provide an advantage.
 - Scrap value is primarily heightened when the interior is affected by the weather condition and potentially lowered if not.
 - Scrap quantity is primarily increased when the exterior is affected by the weather condition and potentially lowered if not.
-- Cloudy, while neutral, has a slight value increase as it increases the risk for a following bad weather.
+- Cloudy & Dust-Clouds (once integrated), while neutral, has a slight value increase as it increases the risk for a following bad weather.
 
 ### Neutral Weathers
 
-| Weather | Weight | Quantity | Value |
-| ------- | ------ | -------- | ----- |
-| None    | 245    | ⨉1       | ⨉1    |
-| Cloudy  | 140    | ⨉1       | ⨉1.1  |
+| Weather                   | Weight | Quantity | Value |
+| ------------------------- | ------ | -------- | ----- |
+| None                      | 245    | ⨉1       | ⨉1    |
+| Cloudy                    | 140    | ⨉1       | ⨉1.1  |
+| Dust-Clouds (DustClouds)  | 0      | ⨉1       | ⨉1.1  |
 
 ### Bad Weathers
 
