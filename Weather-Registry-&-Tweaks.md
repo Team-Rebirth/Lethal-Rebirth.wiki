@@ -57,7 +57,7 @@ Here are general ideas we had in mind for it:
 | None    | 245    | ⨉1       | ⨉1    |
 | Cloudy  | 140    | ⨉1       | ⨉1.1  |
 
-## Bad Weathers
+### Bad Weathers
 
 | Weather              | Weight | Quantity | Value |
 | -------------------- | ------ | -------- | ----- |
