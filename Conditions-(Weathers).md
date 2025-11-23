@@ -52,25 +52,25 @@ Here are general ideas we had in mind for it:
 
 ### Neutral Weathers
 
-| Weather                   | Weight | Quantity | Value |
-| ------------------------- | ------ | -------- | ----- |
-| None                      | 245    | ⨉1       | ⨉1    |
-| Cloudy                    | 140    | ⨉1       | ⨉1.1  |
-| Dust-Clouds (DustClouds)  | 0      | ⨉1       | ⨉1.1  |
+| Weather    | Weight | Quantity | Value |
+| ---------- | ------ | -------- | ----- |
+| None       | 245    | ⨉1       | ⨉1    |
+| Cloudy     | 140    | ⨉1       | ⨉1.1  |
+| DustClouds | 0      | ⨉1       | ⨉1.1  |
 
 ### Bad Weathers
 
-| Weather               | Weight | Quantity | Value |
-| --------------------- | ------ | -------- | ----- |
-| Foggy                 | 50     | ⨉1.1     | ⨉1    |
-| Rainy                 | 50     | ⨉1.1     | ⨉1    |
-| Flooded               | 40     | ⨉1       | ⨉1.25 |
-| Stormy                | 40     | ⨉1       | ⨉1.25 |
-| Eclipsed              | 20     | ⨉1.1     | ⨉1.35 |
-| Blackout              | 40     | ⨉0.8     | ⨉1.45 |
-| Seismic (Earthquakes) | 40     | 1.1      | ⨉1    |
-| Hurricane             | 40     | ⨉1.2     | ⨉1    |
-| Forsaken              | 25     | ⨉0.9     | ⨉1.3  |
+| Weather   | Weight | Quantity | Value |
+| --------- | ------ | -------- | ----- |
+| Foggy     | 50     | ⨉1.1     | ⨉1    |
+| Rainy     | 50     | ⨉1.1     | ⨉1    |
+| Flooded   | 40     | ⨉1       | ⨉1.25 |
+| Stormy    | 40     | ⨉1       | ⨉1.25 |
+| Eclipsed  | 20     | ⨉1.1     | ⨉1.35 |
+| Blackout  | 40     | ⨉0.8     | ⨉1.45 |
+| Seismic   | 40     | 1.1      | ⨉1    |
+| Hurricane | 40     | ⨉1.2     | ⨉1    |
+| Forsaken  | 25     | ⨉0.9     | ⨉1.3  |
 
 ### Transitional Weathers
 
