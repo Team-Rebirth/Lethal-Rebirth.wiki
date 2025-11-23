@@ -87,7 +87,7 @@ Here are general ideas we had in mind for it:
 | Fog-Rainy (Foggy + Rainy)           | 20     | ⨉1.1     | ⨉1.1  |
 | Fog-Flooded (Foggy + Flooded)       | 15     | ⨉1.1     | ⨉1.25 |
 | Fog-Blackout (Foggy + Blackout)     | 10     | ⨉1       | ⨉1.45 |
-| Rainy + Flooded                     | 15     | ⨉—       | ⨉—    |
+| Rainy + Flooded                     | 15     | ⨉1.1     | ⨉1.25 |
 | Rainy + Blackout                    | 10     | ⨉0.9     | ⨉1.45 |
 | Stormy + Rainy                      | 30     | ⨉1.1     | ⨉1.25 |
 | Stormy + Flooded                    | 5      | ⨉1       | ⨉1.5  |
