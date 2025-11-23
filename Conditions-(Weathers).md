@@ -1,4 +1,4 @@
-WeatherRegistry uses a weight based system to determine weather probabilities. To make it easier to overview and maintain we have decided to make sure that the maximum total weight when all weathers are weighted should be 1000, allowing us to work with percents with one decimal. A weight of 505 should be equal to 50.5%.
+We configure the probabilities of conditions using [WeatherRegistry by mrov](https://thunderstore.io/c/lethal-company/p/mrov/WeatherRegistry/). It uses a weight based system to determine weather probabilities. To make it easier to overview and maintain we have decided to make sure that the maximum total weight when all weathers are weighted should be 1000, allowing us to work with percents with one decimal. A weight of 505 should be equal to 50.5%.
 
 Relational Weather Weights and Moon Weather Weights are also determined with this in mind, though the combination of them gets a little messy and can not be streamlined effectively like this.
 
@@ -16,11 +16,9 @@ WeatherTweaks' difficulty multipliers have been disabled for better overview and
 
 ### Combined Weather Toolkit
 
-This mod will be included with the v2.3.3 update and replace all combined weathers with foggy in the mix as WeatherTweaks weathers can not be targeted by Better Fog due to the spaces they contain.
+This mod is used to replace all combined weathers with foggy in the mix as WeatherTweaks weathers can not be targeted by Better Fog due to the spaces they contain in the names. Additionally we use it to rename "Earthquakes" to "Seismic" and add the weather combination `Rainy + Flooded`.
 
-We also used it to rename "Earthquakes" to "Seismic".
-
-This mod may sometime in the future also be used to give combined weathers more flavor (e.g. replacing Rainy + Flooded with Heavy Rain for example), add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed). That will happen when we entirely reconsider the weather combination offered, their weights, and interactions.
+This mod may also be used to give combined weathers more flavor in a future update (e.g. replacing Rainy + Flooded with Heavy Rain for example). We may also add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed).
 
 I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator for the toolkit, apologies here:
 
@@ -50,7 +48,7 @@ Here are general ideas we had in mind for it:
    - They balance each other out if one is lowered to still provide an advantage.
 - Scrap value is primarily heightened when the interior is affected by the weather condition and potentially lowered if not.
 - Scrap quantity is primarily increased when the exterior is affected by the weather condition and potentially lowered if not.
-- Cloudy & Dust-Clouds (once integrated), while neutral, has a slight value increase as it increases the risk for a following bad weather.
+- Cloudy, while neutral, has a slight value increase as it increases the risk for a following bad weather.
 
 ### Neutral Weathers
 
@@ -58,7 +56,6 @@ Here are general ideas we had in mind for it:
 | ---------- | ------ | -------- | ----- |
 | None       | 245    | ⨉1       | ⨉1    |
 | Cloudy     | 140    | ⨉1       | ⨉1.1  |
-| DustClouds | 0      | ⨉1       | ⨉1.1  |
 
 ### Bad Weathers
 
