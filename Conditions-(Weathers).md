@@ -157,21 +157,16 @@ Crossed out weathers have been blacklisted.
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
-March:
-- None: 0 (-245)
-- Cloudy: 410 (+270)
-- ~~Forsaken~~ (-25)
-
-Dine, Artifice:
-- None: 185 (-60)
-- Cloudy: 200 (+60)
-
-Rend, Titan:
-- None: 185 (-60)
-- Cloudy: 200 (+60)
-- ~~Any Rainy~~ (-176)
-- ~~Any Flooded~~ (-83)
-- Blacklist Overlap (+4+4+18 = +23)
+| Weather / Category | March      | Dine      | Artifice  | Rend      | Titan     | Embrion        |
+| ------------------ | ---------- | --------- | --------- | --------- | --------- | -------------- |
+| None               | 0 (-245)   | 185 (-60) | 185 (-60) | 185 (-60) | 185 (-60) | 245 (-0)       |
+| Cloudy             | 410 (+270) | 200 (+60) | 200 (+60) | 200 (+60) | 200 (+60) | ~~140~~ (-140) |
+| Forsaken           | ~~-25~~    | —         | —         | —         | —         | —              |
+| Any Rainy          | —          | —         | —         | ~~-176~~  | ~~-176~~  | ~~-176~~       |
+| Any Flooded        | —          | —         | —         | ~~-83~~   | ~~-83~~   | ~~-83~~        |
+| Any Stormy         | —          | —         | —         | —         | —         | ~~-171~~       |
+| Any Hurricane      | —          | —         | —         | —         | —         | ~~-60~~        |
+| Blacklist Overlap  | —          | —         | —         | +23       | +23       | +106           |
 
 w2w Rend, Titan
 Cloudy:
@@ -188,15 +183,6 @@ Cloudy:
 - ~~Stormy + Rainy: 75~~ (-75)
 - -> 300 Weight lost with filter
 
-Embrion
-- None: 245 (-0)
-- ~~Cloudy: 140~~ (-140)
-- ~~Any Rainy~~ (-176)
-- ~~Any Flooded~~ (-83)
-- ~~Any Stormy~~ (-171)
-- ~~Any Hurricane~~ (-60)
-- Blacklist Overlap (+4+4+18+5+8+30+40 = +106)
-
 w2w Embrion
 Forsaken:
 - None: 187 (-58)
@@ -207,4 +193,6 @@ Forsaken:
 - ~~Eclipsed + Flooded: 12~~ (-12)
 - Eclipsed + Blackout: 17 (+10)
 - ~~Stormy + Rainy + Flooded + Eclipsed: 7~~ (-7)
+
+
 
