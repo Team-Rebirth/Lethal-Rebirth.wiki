@@ -77,7 +77,7 @@ Here are general ideas we had in mind for it:
 | Weather         | Weight | Quantity | Value |
 | --------------- | ------ | -------- | ----- |
 | None → Stormy   | 40     | ⨉1       | ⨉1.2  |
-| Stormy → Rainy  | 40     | ⨉1.15    | ⨉1.1  |
+| Stormy → Rainy  | 40     | ⨉1.15    | ⨉1.05 |
 | None → Blackout | 40     | ⨉0.85    | ⨉1.3  |
 
 ### Combined Weathers
