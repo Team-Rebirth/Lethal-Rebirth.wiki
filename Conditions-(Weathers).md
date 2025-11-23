@@ -18,6 +18,8 @@ WeatherTweaks' difficulty multipliers have been disabled for better overview and
 
 This mod will be included with the v2.3.3 update and replace all combined weathers with foggy in the mix as WeatherTweaks weathers can not be targeted by Better Fog due to the spaces they contain.
 
+We also used it to rename "Earthquakes" to "Seismic".
+
 This mod may sometime in the future also be used to give combined weathers more flavor (e.g. replacing Rainy + Flooded with Heavy Rain for example), add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed). That will happen when we entirely reconsider the weather combination offered, their weights, and interactions.
 
 I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator for the toolkit, apologies here:
