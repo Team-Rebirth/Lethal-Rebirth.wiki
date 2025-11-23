@@ -52,50 +52,48 @@ Here are general ideas we had in mind for it:
 
 ### Neutral Weathers
 
-| Weather | Weight | Q Multiplier | V Multiplier |
-| ------- | ------ | ------------ | ------------ |
-| None    | 245    | 1            | 1            |
-| Cloudy  | 140    | 1            | 1.1          |
+| Weather | Weight | Quantity | Value |
+| ------- | ------ | -------- | ----- |
+| None    | 245    | 1        | 1     |
+| Cloudy  | 140    | 1        | 1.1   |
 
-### Bad Weathers
-
-| Weather              | Weight | Q Multiplier | V Multiplier |
-| -------------------- | ------ | ------------ | ------------ |
-| Foggy                | 50     | 1.1          | 1            |
-| Rainy                | 50     | 1.1          | 1            |
-| Flooded              | 40     | 1            | 1.25         |
-| Stormy               | 40     | 1            | 1.25         |
-| Eclipsed             | 20     | 1.1          | 1.35         |
-| Blackout             | 40     | 0.8          | 1.45         |
-| Seismic (Earthquake) | 40     | —            | —            |
-| Hurricane            | 40     | 1.2          | 1            |
-| Forsaken             | 25     | 0.9          | 1.3          |
+| Weather              | Weight | Quantity | Value |
+| -------------------- | ------ | -------- | ----- |
+| Foggy                | 50     | 1.1      | 1     |
+| Rainy                | 50     | 1.1      | 1     |
+| Flooded              | 40     | 1        | 1.25  |
+| Stormy               | 40     | 1        | 1.25  |
+| Eclipsed             | 20     | 1.1      | 1.35  |
+| Blackout             | 40     | 0.8      | 1.45  |
+| Seismic (Earthquake) | 40     | —        | —     |
+| Hurricane            | 40     | 1.2      | 1     |
+| Forsaken             | 25     | 0.9      | 1.3   |
 
 ### Transitional Weathers
 
-| Transition      | Weight | Q Multiplier | V Multiplier |
-| --------------- | ------ | ------------ | ------------ |
-| None → Stormy   | 40     | 1            | 1.2          |
-| Stormy → Rainy  | 40     | 1.15         | 1.1          |
-| None → Blackout | 40     | 0.85         | 1.3          |
+| Weather         | Weight | Quantity | Value |
+| --------------- | ------ | -------- | ----- |
+| None → Stormy   | 40     | 1        | 1.2   |
+| Stormy → Rainy  | 40     | 1.15     | 1.1   |
+| None → Blackout | 40     | 0.85     | 1.3   |
 
 ### Combined Weathers
 
-| Weather Combination                 | Weight | Q Multiplier | V Multiplier |
-| ----------------------------------- | ------ | ------------ | ------------ |
-| Foggy + Rainy                       | 20     | 1.1          | 1.1          |
-| Foggy + Flooded                     | 15     | 1.1          | 1.25         |
-| Foggy + Blackout                    | 10     | 1            | 1.45         |
-| Rainy + Flooded                     | 15     | —            | —            |
-| Rainy + Blackout                    | 10     | 0.9          | 1.45         |
-| Stormy + Rainy                      | 30     | 1.1          | 1.25         |
-| Stormy + Flooded                    | 5      | 1            | 1.5          |
-| Stormy + Rainy + Eclipsed           | 8      | 1.2          | 1.6          |
-| Stormy + Rainy + Flooded            | 4      | 1.2          | 1.5          |
-| Stormy + Rainy + Flooded + Eclipsed | 4      | 1.25         | 1.7          |
-| Eclipsed + Rainy                    | 15     | 1.2          | 1.35         |
-| Eclipsed + Flooded                  | 7      | 1.15         | 1.5          |
-| Eclipsed + Blackout                 | 7      | 1            | 1.6          |
+| Weather                             | Weight | Quantity | Value |
+| ----------------------------------- | ------ | -------- | ----- |
+| Foggy + Rainy                       | 20     | 1.1      | 1.1   |
+| Foggy + Flooded                     | 15     | 1.1      | 1.25  |
+| Foggy + Blackout                    | 10     | 1        | 1.45  |
+| Rainy + Flooded                     | 15     | —        | —     |
+| Rainy + Blackout                    | 10     | 0.9      | 1.45  |
+| Stormy + Rainy                      | 30     | 1.1      | 1.25  |
+| Stormy + Flooded                    | 5      | 1        | 1.5   |
+| Stormy + Rainy + Eclipsed           | 8      | 1.2      | 1.6   |
+| Stormy + Rainy + Flooded            | 4      | 1.2      | 1.5   |
+| Stormy + Rainy + Flooded + Eclipsed | 4      | 1.25     | 1.7   |
+| Eclipsed + Rainy                    | 15     | 1.2      | 1.35  |
+| Eclipsed + Flooded                  | 7      | 1.15     | 1.5   |
+| Eclipsed + Blackout                 | 7      | 1        | 1.6   |
 
 ### Weather Type Overview
 
