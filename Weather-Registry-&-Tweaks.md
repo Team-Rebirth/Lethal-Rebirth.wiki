@@ -16,9 +16,9 @@ WeatherTweaks' difficulty multipliers have been disabled for better overview and
 
 ### Combined Weather Toolkit
 
-> Not yet included, on the Roadmap
+This mod will be included with the v2.3.3 update and replace all combined weathers with foggy in the mix as WeatherTweaks weathers can not be targeted by Better Fog due to the spaces they contain.
 
-This mod will be featued in some version past V2 and used to give combined weathers more flavor (e.g. replacing Rainy + Flooded with Heavy Rain for example), add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed).
+This mod may sometime in the future also be used to give combined weathers more flavor (e.g. replacing Rainy + Flooded with Heavy Rain for example), add more transitional weathers (e.g. stormy > Hurricane), and make new weather combinations in general (e.g. Forsaken + Eclipsed). That will happen when we entirely reconsider the weather combination offered, their weights, and interactions.
 
 I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator for the toolkit, apologies here:
 
@@ -56,7 +56,7 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 - Stormy: 40
 - Eclipsed: 20
 - Blackout: 40
-- Earthquake: 40
+- Seismic (Earthquake): 40
 - Hurricane: 40
 - Forsaken: 25
 - ~~Hallowed: 0~~
@@ -74,9 +74,9 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 
 ### Combined Weathers
 
-- Foggy + Rainy: 20
-- Foggy + Flooded: 15
-- Foggy + Blackout: 10
+- Fog-Rainy (Foggy + Rainy): 20
+- Fog-Flooded (Foggy + Flooded): 15
+- Fog-Blackout (Foggy + Blackout): 10
 - Rainy + Flooded: 15
 - Rainy + Blackout: 10
 - Stormy + Rainy: 30
