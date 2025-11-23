@@ -30,64 +30,75 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 >
 > [mrov](https://thunderstore.io/c/lethal-company/p/mrov/), 2025-10-27 22:32 in [the Combined Weather Toolkit's Discord Thread](https://discord.com/channels/1168655651455639582/1432472876237455572/1432482132357414933)
 
-## Weather Weights
+## Weather Weights & Multipliers
+
+All weights should ideally always result in a total of 1000 weight, which makes it possible to control the chances very easily as 505 weight then equals 50.5% while 1000 equals 100.0%
 
 - 1000 for all Weathers in Total
-
 - 385 for Neutral Weathers | 38.5% chance for neutral weather conditions to occur on any moon.
-
 - 120 for Transitional Weathers | 12% chance for transitional weathers to occur on any moon.
-
 - 325 for Bad Weather | 34.5% of the available moons will have bad weather on average
-
 - 150 for Combined Weathers | 15% of the available moons will have multiple bad weathers
+
+Multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a weather condition is active on a moon, meant to encourage visiting moons during unfavorable weather.
+
+- `Q` = Quantity
+- `V` = Value
+
+Here are general ideas we had in mind for it:
+
+- You always get either more value or more scrap at any moon with a weather condition applied.
+   - They balance each other out if one is lowered to still provide an advantage.
+- Scrap value is primarily heightened when the interior is affected by the weather condition and potentially lowered if not.
+- Scrap quantity is primarily increased when the exterior is affected by the weather condition and potentially lowered if not.
+- Cloudy, while neutral, has a slight value increase as it increases the risk for a following bad weather.
 
 ### Neutral Weathers
 
-- None: 245
-- Cloudy: 140
-- ~~Dust Clouds~~
+| Weather | Weight | Q Multiplier | V Multiplier |
+| ------- | ------ | ------------ | ------------ |
+| None    | 245    | 1            | 1            |
+| Cloudy  | 140    | 1            | 1.1          |
 
 ### Bad Weathers
 
-- Foggy: 50
-- Rainy: 50
-- Flooded: 40
-- Stormy: 40
-- Eclipsed: 20
-- Blackout: 40
-- Seismic (Earthquake): 40
-- Hurricane: 40
-- Forsaken: 25
-- ~~Hallowed: 0~~
+| Weather              | Weight | Q Multiplier | V Multiplier |
+| -------------------- | ------ | ------------ | ------------ |
+| Foggy                | 50     | 1.1          | 1            |
+| Rainy                | 50     | 1.1          | 1            |
+| Flooded              | 40     | 1            | 1.25         |
+| Stormy               | 40     | 1            | 1.25         |
+| Eclipsed             | 20     | 1.1          | 1.35         |
+| Blackout             | 40     | 0.8          | 1.45         |
+| Seismic (Earthquake) | 40     | —            | —            |
+| Hurricane            | 40     | 1.2          | 1            |
+| Forsaken             | 25     | 0.9          | 1.3          |
 
 ### Transitional Weathers
 
-- None > Stormy: 40
-- Stormy > Rainy: 40
-- None > Blackout: 40
-- ~~None > Foggy~~
-- ~~Foggy > None~~
-- ~~Eclipsed > Foggy~~
-- ~~Eclipsed > None~~
-- ~~Rainy > Eclipsed~~
+| Transition      | Weight | Q Multiplier | V Multiplier |
+| --------------- | ------ | ------------ | ------------ |
+| None → Stormy   | 40     | 1            | 1.2          |
+| Stormy → Rainy  | 40     | 1.15         | 1.1          |
+| None → Blackout | 40     | 0.85         | 1.3          |
 
 ### Combined Weathers
 
-- Fog-Rainy (Foggy + Rainy): 20
-- Fog-Flooded (Foggy + Flooded): 15
-- Fog-Blackout (Foggy + Blackout): 10
-- Rainy + Flooded: 15
-- Rainy + Blackout: 10
-- Stormy + Rainy: 30
-- Stormy + Flooded: 5
-- Stormy + Rainy + Eclipsed: 8
-- Stormy + Rainy + Flooded: 4
-- Stormy + Rainy + Flooded + Eclipsed: 4
-- Eclipsed + Rainy: 15
-- Eclipsed + Flooded: 7
-- Eclipsed + Blackout: 7
-- ~~Foggy + Eclipsed~~
+| Weather Combination                 | Weight | Q Multiplier | V Multiplier |
+| ----------------------------------- | ------ | ------------ | ------------ |
+| Foggy + Rainy                       | 20     | 1.1          | 1.1          |
+| Foggy + Flooded                     | 15     | 1.1          | 1.25         |
+| Foggy + Blackout                    | 10     | 1            | 1.45         |
+| Rainy + Flooded                     | 15     | —            | —            |
+| Rainy + Blackout                    | 10     | 0.9          | 1.45         |
+| Stormy + Rainy                      | 30     | 1.1          | 1.25         |
+| Stormy + Flooded                    | 5      | 1            | 1.5          |
+| Stormy + Rainy + Eclipsed           | 8      | 1.2          | 1.6          |
+| Stormy + Rainy + Flooded            | 4      | 1.2          | 1.5          |
+| Stormy + Rainy + Flooded + Eclipsed | 4      | 1.25         | 1.7          |
+| Eclipsed + Rainy                    | 15     | 1.2          | 1.35         |
+| Eclipsed + Flooded                  | 7      | 1.15         | 1.5          |
+| Eclipsed + Blackout                 | 7      | 1            | 1.6          |
 
 ### Weather Type Overview
 
@@ -214,62 +225,3 @@ Forsaken:
 - Eclipsed + Blackout: 17 (+10)
 - ~~Stormy + Rainy + Flooded + Eclipsed: 7~~ (-7)
 
-## Weather Multipliers
-
-These multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a weather condition is active on a moon, meant to encourage visiting moons during unfavorable weather.
-
-- `Q` = Quantity
-- `V` = Value
-
-Here are general ideas we had in mind for it:
-
-- You always get either more value or more scrap at any moon with a weather condition applied.
-   - They balance each other out if one is lowered to still provide an advantage.
-- Scrap value is primarily heightened when the interior is affected by the weather condition and potentially lowered if not.
-- Scrap quantity is primarily increased when the exterior is affected by the weather condition and potentially lowered if not.
-- Cloudy, while neutral, has a slight value increase as it increases the risk for a following bad weather.
-
-### Neutral Weather Multipliers
-
-- None: 1⨉Q, 1⨉V
-- Cloudy: 1⨉Q, 1.1⨉V
-- ~~DustClouds: 1⨉Q, 1⨉V~~
-
-### Bad Weather Multipliers
-
-- Foggy: 1.1⨉Q, 1⨉V
-- Rainy: 1.1⨉Q, 1⨉V
-- Flooded: 1⨉Q, 1.25⨉V
-- Stormy: 1⨉Q, 1.25⨉V
-- Eclipsed: 1.1⨉Q, 1.35⨉V
-- Blackout: 0.8⨉Q, 1.45⨉V
-- Hurricane: 1.2⨉Q, 1⨉V
-- Forsaken: 0.9⨉Q, 1.3⨉V
-- ~~Hallowed: 1⨉Q, 1⨉V~~
-
-### Transitional Weather Multipliers
-
-- None > Stormy: 1⨉Q, 1.2⨉V
-- Stormy > Rainy: 1.15⨉Q, 1.1⨉V
-- None > Blackout: 0.85⨉Q, 1.3⨉V
-- ~~None > Foggy: 1.1⨉Q, 1.1⨉V~~
-- ~~Foggy > None: 1⨉Q, 1⨉V~~
-- ~~Eclipsed > Foggy: 1.1⨉Q, 1.1⨉V~~
-- ~~Eclipsed > None: 1⨉Q, 1⨉V~~
-- ~~Rainy > Eclipsed: 1.15⨉Q, 1.35⨉V~~
-
-### Combined Weather Multipliers
-
-- Foggy + Rainy: 1.1⨉Q, 1.1⨉V
-- Foggy + Flooded: 1.1⨉Q, 1.25⨉V
-- Foggy + Blackout: 1⨉Q, 1.45⨉V
-- Rainy + Blackout: 0.9⨉Q, 1.45⨉V
-- Stormy + Rainy: 1.1⨉Q, 1.25⨉V
-- Stormy + Flooded: 1⨉Q, 1.5⨉V
-- Stormy + Rainy + Eclipsed: 1.2⨉Q, 1.6⨉V
-- Stormy + Rainy + Flooded: 1.2⨉Q, 1.5⨉V
-- Stormy + Rainy + Flooded + Eclipsed: 1.25⨉Q, 1.7⨉V
-- Eclipsed + Rainy: 1.2⨉Q, 1.35⨉V
-- Eclipsed + Flooded: 1.15⨉Q, 1.5⨉V
-- Eclipsed + Blackout: 1⨉Q, 1.6⨉V
-- ~~Foggy + Eclipsed: 1.6875⨉Q, 1.8375⨉V~~
