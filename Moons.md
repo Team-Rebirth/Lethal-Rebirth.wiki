@@ -67,6 +67,10 @@ These moons all amp up the difficulty in exchange for providing more profit and 
 
 HIGH RISK, HIGH REWARD.
 
+#### Key Features
+
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Vow primarily features the Mineshaft interior but also has decent chances for more advanced, harder interiors, which favor the Bracken.
+
 ### March
 
 **March** is a rainy, floral, and very extensive moon which is also reflected in its interior size; It relies on having 3 fire exits and an exterior that is worth exploring for them. In vanilla its interior choice is restricted to **Facility only** but as Lethal Rebirth adds multiple, spacious and expansive interior we have expanded March to feature those.
