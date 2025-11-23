@@ -121,39 +121,25 @@ Here are general ideas we had in mind for it:
 
 > ℹ️ The numbers in the brackets show how much the weather weight varies from the default weights.
 
-Cloudy to:
-- None: 160 (-85)
-- Cloudy: 70 (-65)
-- Foggy: 70 (+10)
-- Rainy: 90 (+30)
-- Flooded: 50 (+10)
-- Stormy: 65 (+30)
-- Forsaken: 5 (-20)
-- Foggy + Rainy: 30 (+15)
-- Foggy + Flooded: 25 (+10)
-- Rainy + Flooded: 30 (+15)
-- Stormy + Rainy: 75 (+45)
-
-Eclipsed to:
-- None: 378 (+133)
-- Cloudy: 50 (-85)
-- Eclipsed: 0 (-20)
-- Blackout: 60 (+20)
-- Forsaken: 10 (-15)
-- Eclipsed + Rainy: 0 (-15)
-- Eclipsed + Flooded: 0 (-7)
-- Eclipsed + Blackout: 0 (-7)
-- Stormy + Rainy + Flooded + Eclipsed: 0 (-4)
-
-Forsaken to:
-- None: 187 (-58)
-- Forsaken: 35 (+10)
-- Eclipsed: 30 (+10)
-- Blackout: 70 (+10)
-- Eclipsed + Rainy: 25 (+10)
-- Eclipsed + Flooded: 12 (+5)
-- Eclipsed + Blackout: 17 (+10)
-- Stormy + Rainy + Flooded + Eclipsed: 7 (+3)
+| To Weather / From Weather           | Cloudy to | Eclipsed to | Forsaken to |
+| ----------------------------------- | --------- | ----------- | ----------- |
+| None                                | 160 (-85) | 378 (+133)  | 187 (-58)   |
+| Cloudy                              | 70 (-65)  | 50 (-85)    | —           |
+| Foggy                               | 70 (+10)  | —           | —           |
+| Rainy                               | 90 (+30)  | —           | —           |
+| Flooded                             | 50 (+10)  | —           | —           |
+| Stormy                              | 65 (+30)  | —           | —           |
+| Forsaken                            | 5 (-20)   | 10 (-15)    | 35 (+10)    |
+| Foggy + Rainy                       | 30 (+15)  | —           | —           |
+| Foggy + Flooded                     | 25 (+10)  | —           | —           |
+| Rainy + Flooded                     | 30 (+15)  | —           | —           |
+| Stormy + Rainy                      | 75 (+45)  | —           | —           |
+| Eclipsed                            | —         | 0 (-20)     | 30 (+10)    |
+| Blackout                            | —         | 60 (+20)    | 70 (+10)    |
+| Eclipsed + Rainy                    | —         | 0 (-15)     | 25 (+10)    |
+| Eclipsed + Flooded                  | —         | 0 (-7)      | 12 (+5)     |
+| Eclipsed + Blackout                 | —         | 0 (-7)      | 17 (+10)    |
+| Stormy + Rainy + Flooded + Eclipsed | —         | 0 (-4)      | 7 (+3)      |
 
 ## Moon Based Weather
 
