@@ -42,9 +42,6 @@ All weights should ideally always result in a total of 1000 weight, which makes 
 
 Multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a weather condition is active on a moon, meant to encourage visiting moons during unfavorable weather.
 
-- `Q` = Quantity
-- `V` = Value
-
 Here are general ideas we had in mind for it:
 
 - You always get either more value or more scrap at any moon with a weather condition applied.
