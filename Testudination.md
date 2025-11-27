@@ -1,1 +1,1 @@
-https://thunderstore.io/c/lethal-company/p/ZetaArcade/Testudination/
+https://thunderstore.io/c/lethal-company/p/ZetaArcade/Testudination/ - CURRENTLY V72. Make sure opt in the "previous" beta participation on steam and to delete DawnLib data in `\AppData\LocalLow\ZeekerssRBLX\Lethal Company` (or sth. like `/home/user/.local/share/Steam/steamapps/compatdata/1966720/pfx/drive_c/users/steamuser/AppData/LocalLow/ZeekerssRBLX/Lethal Company` on linux) when downgrading to play a v72 modpack.
