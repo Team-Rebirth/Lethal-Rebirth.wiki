@@ -5,5 +5,5 @@ The Arduous modpacks by Purple (aka. ProfoundlyPurple & PurpletheProto) all are 
 For more information, especially regarding the essential aspects, read the READMEs (or alternatively the custom logs to be found on the starting moon of each pack)
 
 - [ArduousHardships (AH)](https://thunderstore.io/c/lethal-company/p/purpletheproto/ArduousHardships/): Closer to vanilla, fewer modded moons. A unique challenging experience.
-- [ArduousJourneys](https://thunderstore.io/c/lethal-company/p/purpletheproto/ArduousJourneys/): Based on Wesley's Moons, aiming to completely alter the experience & progression provided by them in the style of AH.
+- [ArduousJourneys (AJ)](https://thunderstore.io/c/lethal-company/p/purpletheproto/ArduousJourneys/): Based on Wesley's Moons, aiming to completely alter the experience & progression provided by them in the style of AH.
 - [ArduousHardshipsUltimatum (AHU)](https://thunderstore.io/c/lethal-company/p/purpletheproto/ArduousHardshipsUltimatum/): Love letter to all that enjoyed AH & AJ.
