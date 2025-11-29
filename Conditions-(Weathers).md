@@ -32,7 +32,7 @@ I wanted to carry Mrov's, the creator of WeatherRegistry/Tweaks and collaborator
 
 ## Weather Weights & Multipliers
 
-All weights should ideally always result in a total of 1000 weight, which makes it possible to control the chances very easily as 505 weight then equals 50.5% while 1000 equals 100.0%
+All weights should ideally always result in a total of 1000 weight, which makes it possible to control the chances very easily as 505 weight then equals 50.5% while 1000 equals 100.0%. 
 
 - 1000 for all Weathers in Total
 - 385 for Neutral Weathers | 38.5% chance for neutral weather conditions to occur on any moon.
@@ -40,7 +40,7 @@ All weights should ideally always result in a total of 1000 weight, which makes 
 - 325 for Bad Weather | 34.5% of the available moons will have bad weather on average
 - 150 for Combined Weathers | 15% of the available moons will have multiple bad weathers
 
-Multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a weather condition is active on a moon, meant to encourage visiting moons during unfavorable weather.
+Multipliers are applied to scrap amount (`Q`) and scrap value (`V`) when a weather condition is active on a moon, meant to encourage visiting moons during unfavorable weather. Multipliers are not meant to make moons with conditions appealing (unless you are really trying to get everything you can), but rather to somewhat mitigate the disadvantages they provide by offering minor compensation. Thus these multipliers generally tend to be more lackluster.
 
 Here are general ideas we had in mind for it:
 
@@ -55,47 +55,47 @@ Here are general ideas we had in mind for it:
 | Weather    | Weight | Quantity | Value |
 | ---------- | ------ | -------- | ----- |
 | None       | 245    | ⨉1       | ⨉1    |
-| Cloudy     | 140    | ⨉1       | ⨉1.1  |
+| Cloudy     | 140    | ⨉1       | ⨉1.05 |
 
 ### Bad Weathers
 
 | Weather   | Weight | Quantity | Value |
 | --------- | ------ | -------- | ----- |
 | Foggy     | 50     | ⨉1.1     | ⨉1    |
-| Rainy     | 50     | ⨉1.1     | ⨉1    |
-| Flooded   | 40     | ⨉1       | ⨉1.25 |
-| Stormy    | 40     | ⨉1       | ⨉1.25 |
-| Eclipsed  | 20     | ⨉1.1     | ⨉1.35 |
-| Blackout  | 40     | ⨉0.8     | ⨉1.45 |
-| Seismic   | 40     | 1.1      | ⨉1    |
-| Hurricane | 40     | ⨉1.2     | ⨉1    |
-| Forsaken  | 25     | ⨉0.9     | ⨉1.3  |
+| Rainy     | 50     | ⨉1       | ⨉1.05 |
+| Flooded   | 40     | ⨉1       | ⨉1.2  |
+| Stormy    | 40     | ⨉1       | ⨉1.2  |
+| Eclipsed  | 20     | ⨉1       | ⨉1.2  |
+| Blackout  | 40     | ⨉1.1     | ⨉1.1  |
+| Seismic   | 40     | ⨉1       | ⨉1.05 |
+| Hurricane | 40     | ⨉1       | ⨉1    |
+| Forsaken  | 25     | ⨉1       | ⨉1.15 |
 
 ### Transitional Weathers
 
 | Weather         | Weight | Quantity | Value |
 | --------------- | ------ | -------- | ----- |
-| None → Stormy   | 40     | ⨉1       | ⨉1.2  |
-| Stormy → Rainy  | 40     | ⨉1.15    | ⨉1.05 |
-| None → Blackout | 40     | ⨉0.85    | ⨉1.3  |
+| None → Stormy   | 40     | ⨉1       | ⨉1.15 |
+| Stormy → Rainy  | 40     | ⨉1       | ⨉1.1  |
+| None → Blackout | 40     | ⨉1       | ⨉1.15 |
 
 ### Combined Weathers
 
 | Weather                             | Weight | Quantity | Value |
 | ----------------------------------- | ------ | -------- | ----- |
 | Fog-Rainy (Foggy + Rainy)           | 20     | ⨉1.1     | ⨉1.1  |
-| Fog-Flooded (Foggy + Flooded)       | 15     | ⨉1.1     | ⨉1.25 |
-| Fog-Blackout (Foggy + Blackout)     | 10     | ⨉1       | ⨉1.45 |
-| Rainy + Flooded                     | 15     | ⨉1.1     | ⨉1.25 |
-| Rainy + Blackout                    | 10     | ⨉0.9     | ⨉1.45 |
-| Stormy + Rainy                      | 30     | ⨉1.1     | ⨉1.25 |
-| Stormy + Flooded                    | 5      | ⨉1       | ⨉1.5  |
-| Stormy + Rainy + Eclipsed           | 8      | ⨉1.2     | ⨉1.6  |
-| Stormy + Rainy + Flooded            | 4      | ⨉1.2     | ⨉1.5  |
-| Stormy + Rainy + Flooded + Eclipsed | 4      | ⨉1.25    | ⨉1.7  |
-| Eclipsed + Rainy                    | 15     | ⨉1.2     | ⨉1.35 |
-| Eclipsed + Flooded                  | 7      | ⨉1.15    | ⨉1.5  |
-| Eclipsed + Blackout                 | 7      | ⨉1       | ⨉1.6  |
+| Fog-Flooded (Foggy + Flooded)       | 15     | ⨉1.1     | ⨉1.2  |
+| Fog-Blackout (Foggy + Blackout)     | 10     | ⨉1.1     | ⨉1.2  |
+| Rainy + Flooded                     | 15     | ⨉1       | ⨉1.25 |
+| Rainy + Blackout                    | 10     | ⨉1       | ⨉1.2  |
+| Stormy + Rainy                      | 30     | ⨉1       | ⨉1.25 |
+| Stormy + Flooded                    | 5      | ⨉1       | ⨉1.4  |
+| Stormy + Rainy + Eclipsed           | 8      | ⨉1       | ⨉1.4  |
+| Stormy + Rainy + Flooded            | 4      | ⨉1       | ⨉1.4  |
+| Stormy + Rainy + Flooded + Eclipsed | 4      | ⨉1.1     | ⨉1.45 |
+| Eclipsed + Rainy                    | 15     | ⨉1       | ⨉1.25 |
+| Eclipsed + Flooded                  | 7      | ⨉1.1     | ⨉1.3  |
+| Eclipsed + Blackout                 | 7      | ⨉1.1     | ⨉1.3  |
 
 ### Weather Type Overview
 
