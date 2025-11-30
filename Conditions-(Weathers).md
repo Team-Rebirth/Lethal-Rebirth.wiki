@@ -83,9 +83,9 @@ Here are general ideas we had in mind for it:
 
 | Weather                             | Weight | Quantity | Value |
 | ----------------------------------- | ------ | -------- | ----- |
-| Fog-Rainy (Foggy + Rainy)           | 20     | ⨉1.1     | ⨉1.1  |
+| Fog-Rainy (Foggy + Rainy)           | 20     | ⨉1.1     | ⨉1.05 |
 | Fog-Flooded (Foggy + Flooded)       | 15     | ⨉1.1     | ⨉1.2  |
-| Fog-Blackout (Foggy + Blackout)     | 10     | ⨉1.1     | ⨉1.2  |
+| Fog-Blackout (Foggy + Blackout)     | 10     | ⨉1.2     | ⨉1.1  |
 | Rainy + Flooded                     | 15     | ⨉1       | ⨉1.25 |
 | Rainy + Blackout                    | 10     | ⨉1       | ⨉1.2  |
 | Stormy + Rainy                      | 30     | ⨉1       | ⨉1.25 |
