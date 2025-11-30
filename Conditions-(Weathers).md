@@ -89,8 +89,8 @@ Here are general ideas we had in mind for it:
 | Rainy + Flooded                     | 15     | ⨉1       | ⨉1.25 |
 | Rainy + Blackout                    | 10     | ⨉1       | ⨉1.2  |
 | Stormy + Rainy                      | 30     | ⨉1       | ⨉1.25 |
-| Stormy + Flooded                    | 5      | ⨉1       | ⨉1.4  |
-| Stormy + Rainy + Eclipsed           | 8      | ⨉1       | ⨉1.4  |
+| Stormy + Flooded                    | 5      | ⨉1       | ⨉1.35 |
+| Stormy + Rainy + Eclipsed           | 8      | ⨉1       | ⨉1.35 |
 | Stormy + Rainy + Flooded            | 4      | ⨉1       | ⨉1.4  |
 | Stormy + Rainy + Flooded + Eclipsed | 4      | ⨉1.1     | ⨉1.4  |
 | Eclipsed + Rainy                    | 15     | ⨉1       | ⨉1.25 |
