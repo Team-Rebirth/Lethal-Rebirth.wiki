@@ -25,6 +25,7 @@ Bonus = Scrap Bonus (values not accurate yet)
 | Modded         | Piggy   | Office (aka. LC Office)               | OfficeDungeonFlow              | Uncommon | +0    |
 | Modded         | Generic | Tower                                 | TowerFlow                      | Uncommon | +0    |
 | Modded         | Generic | Storehouse                            | StorehouseFlow                 | Uncommon | +0    |
+| Modded         | Generic | Drains                                | DrainsFlow                     | Uncommon | +0    |
 | Modded         | Generic | Backrooms (aka. Liminal Facility)     | BackroomsFlow                  | Rare     | +0    |
 | Modded         | Wesley  | Fractured Complex                     | FracturedComplexFlow           | Common   | +0    |
 | Modded         | Wesley  | Toy Store                             | ToyStoreFlow                   | Rare     | +0    |
@@ -102,6 +103,7 @@ The weights equal the percentages:
 | Office            | 11%         | 10%       | 0.5%   | 19.2%   | 24.5% | 7.5%     | 0%    | 0%     | 2%     | 1.75%   | 11.5%    |
 | Tower             | 4.5%        | 14%       | 3.8%   | 8.8%    | 0%    | 2%       | 0%    | 0%     | 8%     | 0%      | 4%       |
 | Storehouse        | 15.2%       | 7%        | 3.2%   | 8.8%    | 1.42% | 2%       | 0%    | 0%     | 1%     | 3%      | 4%       |
+| Drains            | %           | %         | %      | %       | %     | %        | %     | %      | %      | %       | %        |
 | Backrooms         | 0.05%       | 0.25%     | 0.2%   | 0.5%    | 0.1%  | 0.5%     | 0%    | 0%     | 0.5%   | 0.5%    | 0.45%    |
 | Fractured Complex | 18%         | 16.5%     | 9%     | 4%      | 30%   | 12%      | 0%    | 0.7%   | 7%     | 4.5%    | 3%       |
 | Toy Store         | 0%          | 0%        | 0%     | 1%      | 0%    | 4.5%     | 36%   | 2%     | 0%     | 0%      | 3%       |
