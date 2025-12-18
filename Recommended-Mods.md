@@ -17,7 +17,7 @@ All of the mods featured here to not fit the scope of Lethal Rebirth as a vanill
 | Mod | What it does | Pre-configured? |
 | --- | --- | --- |
 | [Mimics by x753](https://thunderstore.io/c/lethal-company/p/x753/Mimics/) (+ [CoronerIntegration](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/)) | Add fake fire exits as rare monsters. | Yes |
-| [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/) | Alters Masked enemies to Mirages that mimic player looks and voices. | Yes |
+| [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/) | Alters Masked enemies to Mirages that mimic player looks and voices. Maybe check [MIMESIS](https://store.steampowered.com/app/2827200/MIMESIS/) out if you are into stuff like this :3 | Yes |
 
 ## Accessibility & Preference
 
