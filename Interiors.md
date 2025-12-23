@@ -16,29 +16,30 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 
 Bonus = Scrap Bonus
 
-| Vanilla/Modded | Creator | Name(s)                               | Dungeon Flow                   | Rarity   | Bonus |
-| -------------- | ------- | ------------------------------------- | ------------------------------ | -------- | ----- |
-| Vanilla        | Zeekers | Facility (aka. Factory)               | Level1Flow/+ExtraLarge/+3Exits | Disabled | +0    |
-| Vanilla        | Zeekers | Manor (aka. Haunted Mansion)          | Level2Flow                     | Uncommon | +0    |
-| Vanilla        | Zeekers | Mineshaft                             | Level3Flow                     | Disabled | +1    |
-| Modded         | Beanie  | Deep Mines (aka. DeepcoreMines)       | deepmines                      | Uncommon | +1    |
-| Modded         | Piggy   | Office (aka. LC Office)               | OfficeDungeonFlow              | Uncommon | +1    |
-| Modded         | Generic | Tower                                 | TowerFlow                      | Uncommon | +0    |
-| Modded         | Generic | Storehouse                            | StorehouseFlow                 | Uncommon | +0    |
-| Modded         | Generic | Drains                                | DrainsFlow                     | Uncommon | +0    |
-| Modded         | Generic | Backrooms (aka. Liminal Facility)     | BackroomsFlow                  | Rare     | +2    |
-| Modded         | Wesley  | Fractured Complex                     | FracturedComplexFlow           | Common   | +0    |
-| Modded         | Wesley  | Toy Store                             | ToyStoreFlow                   | Rare     | +2    |
-| Modded         | Wesley  | Greenhouse                            | GreenhouseFlow                 | Rare     | +2    |
-| Modded         | Wesley  | Spooky Manor (aka. Dilapidated Manor) | SpookyManorFlow                | Uncommon | +0    |
-| Modded         | Wesley  | Rubber Rooms                          | RubberRoomsFlow                | Rare     | +2    |
-| Modded         | Wesley  | Grand Armory                          | GrandArmoryFlow                | Rare     | +3    |
-| Modded         | Wesley  | Expanded Facility                     | ExpandedFacility               | Common   | +0    |
-| Modded         | Wesley  | Expanded Mineshaft                    | Level3FlowButCooler            | Common   | +1    |
-| Modded         | Wesley  | Art Gallery                           | MuseumInteriorFlow             | Rare     | +2    |
-| Modded         | Wesley  | Atlantean Citadel                     | AquaticDungeonFlow             | Rare     | +3    |
-| Modded         | Wesley  | Deep Sewers                           | DeepSewersFlow                 | Rare     | +1    |
-| Modded         | Wesley  | Decrepit Store                        | StoreFlow                      | Rare     | +1    |
+
+| Vanilla/Modded | Creator | Name(s)            | Dungeon Flow                   | Rarity   | Bonus |
+| -------------- | ------- | ------------------ | ------------------------------ | -------- | ----- |
+| Vanilla        | Zeekers | Facility           | Level1Flow/+ExtraLarge/+3Exits | Disabled | +0    |
+| Vanilla        | Zeekers | Manor              | Level2Flow                     | Uncommon | +0    |
+| Vanilla        | Zeekers | Mineshaft          | Level3Flow                     | Disabled | +1    |
+| Modded         | Beanie  | Deepcore Mines     | deepmines                      | Uncommon | +1    |
+| Modded         | Piggy   | Upturned Office    | OfficeDungeonFlow              | Uncommon | +1    |
+| Modded         | Generic | Tower              | TowerFlow                      | Uncommon | +0    |
+| Modded         | Generic | Storehouse         | StorehouseFlow                 | Uncommon | +0    |
+| Modded         | Generic | Drains             | DrainsFlow                     | Uncommon | +0    |
+| Modded         | Generic | Backrooms          | BackroomsFlow                  | Rare     | +2    |
+| Modded         | Wesley  | Fractured Complex  | FracturedComplexFlow           | Common   | +0    |
+| Modded         | Wesley  | Toy Store          | ToyStoreFlow                   | Rare     | +2    |
+| Modded         | Wesley  | Greenhouse         | GreenhouseFlow                 | Rare     | +2    |
+| Modded         | Wesley  | Dilapidated Manor  | SpookyManorFlow                | Uncommon | +0    |
+| Modded         | Wesley  | Rubber Rooms       | RubberRoomsFlow                | Rare     | +2    |
+| Modded         | Wesley  | Grand Armory       | GrandArmoryFlow                | Rare     | +3    |
+| Modded         | Wesley  | Expanded Facility  | ExpandedFacility               | Common   | +0    |
+| Modded         | Wesley  | Expanded Mineshaft | Level3FlowButCooler            | Common   | +1    |
+| Modded         | Wesley  | Art Gallery        | MuseumInteriorFlow             | Rare     | +2    |
+| Modded         | Wesley  | Atlantean Citadel  | AquaticDungeonFlow             | Rare     | +3    |
+| Modded         | Wesley  | Deep Sewers        | DeepSewersFlow                 | Rare     | +1    |
+| Modded         | Wesley  | Decrepit Store     | StoreFlow                      | Rare     | +1    |
 
 ### Wesley's Interiors
 
