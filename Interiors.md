@@ -53,7 +53,7 @@ Additionally, Wesley has recently begun to feature **alternative and expanded va
 
 In all of these interiors you will feel right at home if you like the vanilla game but will be met with new challenges, interior specific traps and circumstances, and more.
 
-### The Office 
+### The Upturned Office 
 
 - [Preview for LC Office](https://thunderstore.io/c/lethal-company/p/Piggy/LC_Office/)
 - Also to be seen in [ThecheeseXD's interior Video](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
@@ -69,7 +69,7 @@ It fits very well into vanilla as it is once again a horror-oriented, abandoned 
 
 Nowadays we often associate generic with being bad, or less, but in this case it is more the meaning of "being in line"; These interiors fit vanilla extremely well, filling nieches that we did not know that needed to be filled. [WIP]
 
-### Deep Mines
+### Deepcore Mines
 
 - [Preview for the Deepcore Mines](https://thunderstore.io/c/lethal-company/p/Beaniebe/Deepcore_Mines/)
 - Also to be seen in [ThecheeseXD's interior Video](https://www.reddit.com/r/lethalcompany_mods/comments/1nivjq0/cool_modded_interiors/)
@@ -84,9 +84,9 @@ The vanilla Facility and Mineshaft are completely replaced by Wesley's expanded 
 
 There are interiors which we consider to be alternatives to vanilla ones and thus aim to substitute part of the chances for these most of the time. 
 
-- Spooky Manor for Manor.
-- The Fractured Complex for Facility.
-- Deep Mines for Mineshaft.
+- Dilapidated Manor for Manor.
+- The Fractured Complex & Drains for Facility.
+- Deepcore Mines for Mineshaft.
 
 [Here you can check for vanilla interior weights](https://1a3.uk/games/lethal-company/diffs/?tab=3) for comparison.
 
