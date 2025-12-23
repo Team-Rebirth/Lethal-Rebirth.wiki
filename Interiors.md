@@ -14,7 +14,7 @@ The "Rarity" is an arbituary categorization we use to get a better idea of the r
 - `Uncommon` interiors only have low chances (<~10%) and max. 1-2 moons that are an exception to that.
 - `Rare` interiors do not have any moons they have high chances (>~10%) on or have really low chances (>~5%) with one exception maximum.
 
-Bonus = Scrap Bonus (values not accurate yet)
+Bonus = Scrap Bonus
 
 | Vanilla/Modded | Creator | Name(s)                               | Dungeon Flow                   | Rarity   | Bonus |
 | -------------- | ------- | ------------------------------------- | ------------------------------ | -------- | ----- |
