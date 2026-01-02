@@ -1,6 +1,6 @@
-[BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/) is a mod used to rework vanilla fog, allowing modpack curators to change color and density of fog, making presets that can automatically be enabled per the autosync function depending on moon and weather condition. 
+[BetterFog by ironthumb](https://thunderstore.io/c/lethal-company/p/ironthumb/BetterFog/) is a mod used to rework vanilla fog, allowing modpack curators to change color and density of fog, making presets that can automatically be enabled per the autosync function depending on moon and weather condition.
 
-> ℹ️ Some weather conditions, such as Wesley's overwrite the fog presets!
+> ℹ️ Some weather conditions, such as some of Wesley's can overwrite the fog presets!
 
 ## Our Approach
 
