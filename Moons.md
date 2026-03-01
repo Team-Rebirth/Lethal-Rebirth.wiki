@@ -13,7 +13,7 @@ In general, our goal is to align interior chances and changes for moons with the
 | 41 Experimentation | Facility, Fractured Complex | Wasteland, Canyon               | ⨉1     | 11-14       |
 | 220 Assurance      | Facility, Fractured Complex | Canyon                          | ⨉1     | 12-15       |
 | 56 Vow             | Mineshaft, Facility         | Valley, Jungle                  | ⨉1.15  | 12-14       |
-| 21 Offense         | Office, Facility            | Canyon, Factory                 | ⨉1.25  | 14-18       |
+| 21 Offense         | Office, Facility            | Canyon, Factory, Webbed         | ⨉1.25  | 14-18       |
 | 61 March           | Fractured Complex, Office   | Valley, Jungle                  | ⨉1.6   | 16-20       |
 | 20 Adamance        | Facility, Mineshaft         | Valley                          | ⨉1.18  | 19-23       |
 | 85 Rend            | Toy Store, Manor            | Tundra, Mansion                 | ⨉1.6   | 18-26       |
