@@ -48,7 +48,8 @@ These moons are all for free and meant to introduce and establish the pack and t
 
 #### Key Features
 
-- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: 
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Features primarily the Facility with high chances for Generic's interiors.
+- The Baseline for balancing; Profitable for the risk it provides.
 
 ### Vow
 
@@ -67,11 +68,13 @@ These moons all amp up the difficulty in exchange for providing more profit and 
 
 ### Offense
 
-**Offense** is the mid tier's HIGH RISK & HIGH REWARD.
+**Offense** is the mid tier's high risk & high reward moon, defined by the occurence of harder and more aggressive enemies as well as slight chances for harder interiors, providing a pretty good loot pool in exchange.
 
 #### Key Features
 
-- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Vow primarily features the Mineshaft interior but also has decent chances for more advanced, harder interiors, which favor the Bracken.
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Offense has a very varied mix of generic and vanilla interiors with minor chances for the more advanced interiors to occur, featuring the second highest chance for the Office interior.
+- HIGH RISK & HIGH REWARD: Surviving here won't be easy but you'll come home a good bit richer if you do!
+- Secret Path: Marked by a silo, you may find a path to the fire exit…  *Added using RebalancedMoonsBeta.*
 
 ### March
 
@@ -84,11 +87,12 @@ These moons all amp up the difficulty in exchange for providing more profit and 
 
 ### Adamance
 
-**Adamance**
+**Adamance** is not quite a high risk & high reward moon but more so the finisher of the free intermediate moons, bridging the gap between them and Embrion.
 
 #### Key Features
 
-- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: 
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Adamance is the wild card, featuring a focus on the more casual interior but having note worthy chances for harder interiors.
+- Cruiser friendlier terrain. *Added using RebalancedMoonsBeta.*
 
 ### Embrion
 
@@ -96,7 +100,8 @@ Our interpretation of Embrion will be one placing it between the intermediate an
 
 #### Key Features
 
-- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Grand and spacious, yet clearly metallic and factory-like are both the Grand Armory and the Citadel that can be found here
+- **[Interior Chances](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors#interior-weights)**: Grand and spacious, yet clearly metallic and factory-like are both the Grand Armory and the Citadel that can be found here most of the time.
+- High Risk & High Reward.
 
 ## Advanced Moons
 
