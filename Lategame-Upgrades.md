@@ -1,3 +1,5 @@
+# This mod is currently removed from the modpack.
+
 > ⚠️ WIP: Needs to be expanded by A LOT.
 
 
