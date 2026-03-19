@@ -1,6 +1,4 @@
-> This is planning for a future version! Currently we let all but moon balancing be handled by [BRB](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/)
-
-In this page we intend to detail our vision and reasoning for the way we balance and add moons. WIP.
+In this page we intend to detail our vision and reasoning for the way we balance and add moons.
 
 In general, our goal is to align interior chances and changes for moons with their lore, atmosphere, and more, drawing some decisions based on spawn chances of scrap, traps or enemies for example.
 
