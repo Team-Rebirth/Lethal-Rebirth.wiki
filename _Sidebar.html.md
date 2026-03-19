@@ -37,7 +37,7 @@
     <li><a title="How we balance the modpack." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Difficulty">Difficulty</a> (Missing)</li>
     <li><a title="Complete detail about the balancing of featured Moons" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Moons">Moons</a> (WIP)</li>
     <li><a title="Complete detail about the weights of featured Interiors" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a></li>
-    <li><a title="Complete detail about all enemies featured" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Enemies">Enemies</a> (Missing)</li>
+    <li><a title="Complete detail about all enemies featured" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Enemies">Enemies</a></li>
     <li><a title="Complete detail about the balancing and behavior of Hazards" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Hazards">Hazards</a> (Missing)</li>
     <li><a title="Complete technical detail of our fog preset" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">Fog Presets</a></li>
     <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Conditions-(Weathers)">Conditions (Weathers)</a></li>
