@@ -94,7 +94,7 @@ These moons all amp up the difficulty in exchange for providing more profit and 
 
 ### Embrion
 
-Our interpretation of Embrion will be one placing it between the intermediate and advanced moons as it costs to travel to and also is a secret moon. As it is Old Bird focused it was a no-brainer to put the Grand Armory as its main interior, followed by the Citadel (Factory-style) as both are styled to be factory-like, are made out of metal, look imposing, and offer this moon a more unique player experience. 
+Our interpretation of **Embrion** will be one placing it between the intermediate and advanced moons as it costs to travel to and also is a secret moon. As it is Old Bird focused it was a no-brainer to put the Grand Armory as its main interior, followed by the Citadel (Factory-style) as both are styled to be factory-like, are made out of metal, look imposing, and offer this moon a more unique player experience. 
 
 #### Key Features
 
@@ -105,7 +105,7 @@ Our interpretation of Embrion will be one placing it between the intermediate an
 
 ### Rend
 
-We revert Rend to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
+We revert **Rend** to be more of a Manor moon again, as it was before Mineshafts were introduced. Fitting with this we added a higher chance for snowmen here, meant to be more signs of life. 
 
 #### Key Features
 
@@ -121,7 +121,7 @@ We revert Rend to be more of a Manor moon again, as it was before Mineshafts wer
 
 ### Titan
 
-The high tier Mineshaft & Deep Mines moon in accordance with lore, structure, and looks and the high risk and high reward planet.
+**Titan** is the high tier Mineshaft & Deep Mines moon in accordance with lore, structure, and looks and ***the*** high risk and high reward moon, utilizing the short way of transport to make it worthwhile at any stage in the game.
 
 #### Key Features
 
