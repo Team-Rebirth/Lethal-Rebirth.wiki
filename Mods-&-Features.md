@@ -72,6 +72,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 - [ButteRyBalance by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/): Enabled all changes [to read up on here](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/ButteRyBalance/wiki/) BUT the following: Multiplayer Weather Multiplier.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Always rainy March & stormy Gordion (cosmetic).
+- [Combined_Weathers_Toolkit by Zigzag](https://thunderstore.io/c/lethal-company/p/Zigzag/Combined_Weathers_Toolkit/): Used to alter weather combination names and add/change combination.
 - [LunarConfig by Crafty](https://thunderstore.io/c/lethal-company/p/Crafty/LunarConfig/): Rebalanced interior weights/chances, altered/expanded moon tags.
 - [MrovWeathers by mrov](https://thunderstore.io/c/lethal-company/p/mrov/MrovWeathers/): Adds cloudy & blackout weather conditions.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Reworks Mrov's Blackout weather and enhances DustClouds (if enabled per [Dusted by ZetaArcade](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Dusted/)).
@@ -118,6 +119,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [FairAI by TheFluff](https://thunderstore.io/c/lethal-company/p/TheFluff/FairAI/): Allows mines and spiketraps to kill enemies and quicksand to slow them.
 - [LaserPointerDetonator by Kittenji](https://thunderstore.io/c/lethal-company/p/Kittenji/LaserPointerDetonator/): The laserpointer can detonate landmines now.
 - [ScienceBird_Tweaks by ScienceBird](https://thunderstore.io/c/lethal-company/p/ScienceBird/ScienceBird_Tweaks/): Adds proper hazard deactivation signals and makes closing shelter doors lethal.
+- [SpikeTrapFixes by SpookyBuddy](https://thunderstore.io/c/lethal-company/p/SpookyBuddy/SpikeTrapFixes/): Increases the minimun intervall and decreases the max intervall of spiketrap and adds a scan node. Re-added thanks to SBT having been updated to be compatible.
 - [TestAccountVariety by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/TestAccountVariety/): Adds new prison mine hazard.
 
 
@@ -144,12 +146,13 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [Interior_Title_Cards by lethal_coder](https://thunderstore.io/c/lethal-company/p/lethal_coder/Interior_Title_Cards/): When entering the interior you shall be greeted with its name.
 - [KeepUnlocks by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/KeepUnlocks/): Keep suits and furniture past save reset due to failed quota or reset command.
 - [KickWithoutBan by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/KickWithoutBan/): Allows for kicking someone without them being banned. Changed [LobbyControl](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl/)'s config to **not auto re-open the lobby.** Manually re-opening per `lobby open` or `open` commands is now required for late- and rejoin.
-- [LateGameUpgrades_GUI by slayer6409](https://thunderstore.io/c/lethal-company/p/slayer6409/LateGameUpgrades_Gui/): A GUI to use your Player Credits from Lategame Upgrades in.
+- ~~[LateGameUpgrades_GUI by slayer6409](https://thunderstore.io/c/lethal-company/p/slayer6409/LateGameUpgrades_Gui/): A GUI to use your Player Credits from Lategame Upgrades in.~~ – Temporarily removed.
 - [LCBetterSaves by Pooble](https://thunderstore.io/c/lethal-company/p/Pooble/LCBetterSaves/) & [LCBetterSavesFix by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/LCBetterSavesFix/): Allow you to create, name, and rename as many save files as you want.
 - [LCUltrawide_Community by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/LCUltrawide_Community/): Adds ultrawide monitor support.
 - [Left_and_Right_Map_Indicator by AtomicStudio](https://thunderstore.io/c/lethal-company/p/AtomicStudio/Left_and_Right_Map_Indicator/): Adds an `L` and `R` indicator to a player's radar icon.
 - [LethalHUD](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/): Overhauls the HUD. Configured bootstrap.cfg to make you use the local, the modpack's, configuration; Reverse this incase you have made your own (global) config.
 - [LethalRichPresenceExperimental by mrov](https://thunderstore.io/c/lethal-company/p/mrov/LethalRichPresenceExperimental/): Makes the discord rich presence more detailed, displaying the current moon, wether you are playing online or LAN, how many players of how many possible players are in your lobby, as well as how much scrap currently is on your ship and which quota you are on.
+- [LethalScrollFix](https://thunderstore.io/c/lethal-company/p/slayer6409/LethalScrollFix/)
 - [LethalSettings by willis81808](https://thunderstore.io/c/lethal-company/p/willis81808/LethalSettings/): Allows you to change mod specific settings. Currently only used by [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/).
 - [LethalSponge by Scoops](https://thunderstore.io/c/lethal-company/p/Scoops/LethalSponge/): Decreases RAM & VRAM usage in exchange for longer inital loading time, optimizes general performance greatly.
 - [LoadingInfo by chuxiaaaa](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/LoadingInfo/): Displays how many players have loaded the moon while loading the moon.
@@ -157,6 +160,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [LoadingTips by Enova](https://thunderstore.io/c/lethal-company/p/Enova/LoadingTips/): Displays custom loading tips during loading a moon.
 - [LobbyControl_Experimental by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/LobbyControl_Experimental/): Allows re-opening the lobby per terminal in orbit (**late joining**) as well as changing other lobby settings + lobby fixes.
 - [LobbyImprovements by Dev1A3](https://thunderstore.io/c/lethal-company/p/Dev1A3/LobbyImprovements/): Adds lobby codes & IDs as well as LAN & Steam playing improvements.
+- [Longer_Day by Megalophobia](https://thunderstore.io/c/lethal-company/p/Megalophobia/Longer_Day/): Increases time on moons *slightly*.
 - [MajorityVote by MrHydralisk](https://thunderstore.io/c/lethal-company/p/MrHydralisk/MajorityVote/): Makes sure that the one dead person won't be able to make the ship go.
 - [MelaniesVoice by Zehs](https://thunderstore.io/c/lethal-company/p/Zehs/MelaniesVoice/): Adds text-to-speech.
 - [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
@@ -270,6 +274,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 
 ## Performance
 
+- [Additional Networking by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/AdditionalNetworking/): Networks the game more for a better experience in sync.
 - [BepInEx_MonoMod_Debug_Patcher by DiFFoZ](https://thunderstore.io/c/lethal-company/p/DiFFoZ/BepInEx_MonoMod_Debug_Patcher/).
 - [DissonanceVoiceSettings by lukeprime](https://thunderstore.io/c/lethal-company/p/lukeprime/DissonanceVoiceSettings/): Optimize Voice Chat networking traffic.
 - [EntranceTeleportOptimizations by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/EntranceTeleportOptimizations/): The enemy activity hint is now also displayed for going outdoors as well, the teleport mechanic is optimized for better performance.
@@ -284,3 +289,4 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [DawnLib by TeamXiaolan](https://thunderstore.io/c/lethal-company/p/TeamXiaolan/DawnLib/): The Dawn & Future of Lethal Company modding (Centralized Library for all sorts of things).
 - [LethalLevelLoaderUpdated by pacoito](https://thunderstore.io/c/lethal-company/p/pacoito/LethalLevelLoaderUpdated/): Makes LLL compatible with V73.
 - [NaturalSelectionLib by Fandovec03](https://thunderstore.io/c/lethal-company/p/Fandovec03/NaturalSelectionLib/): Required for [Natural_selection by Fandovec03](https://thunderstore.io/c/lethal-company/p/Fandovec03/Natural_selection/).
+- [WeatherInjector by ZetaArcade](https://thunderstore.io/c/lethal-company/p/ZetaArcade/WeatherInjector/): Allows injecting weathers and adapting their strength/effects on a per moon basis.
