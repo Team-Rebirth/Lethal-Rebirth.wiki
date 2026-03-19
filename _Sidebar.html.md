@@ -35,7 +35,7 @@
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#the-configuration">Configuration</a></strong> — To Understand &amp; Contribute
   <ul>
     <li><a title="How we balance the modpack." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Difficulty">Difficulty</a> (Missing)</li>
-    <li><a title="Complete detail about the balancing of featured Moons" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Moons">Moons</a> (WIP)</li>
+    <li><a title="Complete detail about the balancing of featured Moons" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Moons">Moons</a></li>
     <li><a title="Complete detail about the weights of featured Interiors" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Interiors">Interiors</a></li>
     <li><a title="Complete detail about all enemies featured" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Enemies">Enemies</a></li>
     <li><a title="Complete detail about the balancing and behavior of Hazards" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Hazards">Hazards</a> (Missing)</li>
