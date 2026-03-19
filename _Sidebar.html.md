@@ -41,7 +41,6 @@
     <li><a title="Complete detail about the balancing and behavior of Hazards" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Hazards">Hazards</a> (Missing)</li>
     <li><a title="Complete technical detail of our fog preset" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/BetterFog">Fog Presets</a></li>
     <li><a title="Complete technical detail of our weather weights & multiplier systems" href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Conditions-(Weathers)">Conditions (Weathers)</a></li>
-    <li><a title="All about LGU and our decisions in their implementation." href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades">Lategame Upgrades</a> (Missing)</li>
   </ul>
   <strong><a href="https://github.com/Team-Rebirth/Lethal-Rebirth/wiki#others-work">Other's Work</a></strong> — To check out!
   <ul>
