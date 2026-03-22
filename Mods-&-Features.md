@@ -35,6 +35,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [AutoScroll by mrov](https://thunderstore.io/c/lethal-company/p/mrov/AutoScroll/): Scrolls the Ship Screen's text.
 - [BiggerShip by mrov](https://thunderstore.io/c/lethal-company/p/mrov/BiggerShip/): Makes the ship bigger in a vanilla-like way.
 - [Chameleon by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/Chameleon/): Adds planetpreview akin to v38.
+- [FancyWeatherAPI by BADQUEST](https://thunderstore.io/c/lethal-company/p/BADQUEST/FancyWeatherAPI/): Custom Animations for custom weathers on the weather monitor :3
 - [FurnitureLock by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/FurnitureLock/): Allows pre-defined spawn locations and auto unlocking of furniture.
 - [GeneralImprovements by ShaosilGaming](https://thunderstore.io/c/lethal-company/p/ShaosilGaming/GeneralImprovements/): Adds better & extra ship monitors, fixes item rotation saving on ship. Adds 15° rotation steps for furniture and adds options for counterclockwise furniture rotation & free rotation. Adds collision check for ship furniture. Adds scan node for lightswitch. Reduces Inverse Teleporter cooldown.
 - ~~[Lategame_Upgrades](https://thunderstore.io/c/lethal-company/p/malco/Lategame_Upgrades/): Adds various upgrades for the employees and ship, [usage is explained here](https://github.com/Team-Rebirth/Lethal-Rebirth/wiki/Lategame-Upgrades)~~ – Temporarily removed.
@@ -126,10 +127,12 @@ All changes to the ship in- and exterior, its monitors, and more.
 ## Quality of Life
 
 - [AccurateStaminaDisplay by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/AccurateStaminaDisplay/): Makes the sprint meter accurate and change when using TZP.
+- [AlwaysInBounds by Tomatobird](https://thunderstore.io/c/lethal-company/p/Tomatobird/AlwaysInBounds/): If you fall out of the map you are teleported to the ship or entrance.
 - [AnnounceMoonAndWeatherChange by TestAccount666](https://thunderstore.io/c/lethal-company/p/TestAccount666/AnnounceMoonAndWeatherChange/): Announces when routing to another moon.
 - [BetterEXP by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterEXP/): A better EXP system that acknowleges statistics like how far you walked, how much scrap you gathered, and how much time you spent where.
 - [BetterPaycheck by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/BetterPaycheck/): Improves the paycheck's format and readability.
 - [BetterScanVision by DBJ](https://thunderstore.io/c/lethal-company/p/DBJ/BetterScanVision/): Adds a light night vision effect on every scan; Wholly compatible with [LethalHUD by s1ckboy](https://thunderstore.io/c/lethal-company/p/s1ckboy/LethalHUD/).
+- [BetterSpectate by Fusition](https://thunderstore.io/c/lethal-company/p/Fusition/BetterSpectate/): Adds first-person spectator view (toggle `P`) and scrolling for 3rd person view.
 - [BetterSpectator](https://thunderstore.io/c/lethal-company/p/Aelstraz/BetterSpectator/): Shows time, causes of death, allows scrolling & arrow keys to switch who is spectated, text chat for the dead.
 - [Coroner by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/Coroner/) & [CoronerMimics](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/CoronerMimics/): Add custom and new performance/death reports.
 - [CoronerIntegrations by TurkeySteak](https://thunderstore.io/c/lethal-company/p/Turkeysteaks/CoronerIntegrations/): Add support for other modded entities.
@@ -167,6 +170,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [MoreCompany by notnotnotswipez](https://thunderstore.io/c/lethal-company/p/notnotnotswipez/MoreCompany/): Allows you to play with up to 36 people in a lobby.
 - [NameplateTweaks by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NameplateTweaks/).
 - [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
+- [NestFix by PureFPSZac](https://thunderstore.io/c/lethal-company/p/PureFPSZac/NestFix/): Make sure Baboon Hawk nests choose reasonable spots.
 - [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
 - [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
 - [NicheTweaks by mr_hat](https://thunderstore.io/c/lethal-company/p/mr_hat/NicheTweaks/): Makes the MoreCompany cosmetics icon orange. Removes LethalConfig main menu. Makes footsteps last longer. Causes blood effects when damaged. Enables global voice volume slider. More minor tweaks that improve the experience.
@@ -264,6 +268,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [RagdollDesyncFix by Zaggy1024](https://thunderstore.io/c/lethal-company/p/Zaggy1024/RagdollDesyncFix/).
 - [ReviveDesyncPatch by DaanSmoki](https://thunderstore.io/c/lethal-company/p/DaanSmoki/ReviveDesyncPatch/): Fix an issue where players would not respawn in lobbys greater than 4.
 - [scanForItemsFix by ThePotato](https://thunderstore.io/c/lethal-company/p/ThePotato/scanForItemsFix)
+- [SpawnCycleFixes by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SpawnCycleFixes/)
 - [SpiederPositionFix](https://thunderstore.io/c/lethal-company/p/Fandovec03/SpiderPositionFix/)
 - [SlimeTamingFix by EliteMasterEric](https://thunderstore.io/c/lethal-company/p/EliteMasterEric/SlimeTamingFix/): Slimes can now be tamed per Boombox.
 - [TerminalConflictFix by SylviBlossom](https://thunderstore.io/c/lethal-company/p/SylviBlossom/TerminalConflictFix/): Better shortcuts accessing for the terminal. More in our [Terminal Guide](https://github.com/Team-Rebirth/Lethal-Rebirth/blob/main/docs/Terminal.md) (WIP).
