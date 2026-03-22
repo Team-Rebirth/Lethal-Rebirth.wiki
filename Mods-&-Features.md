@@ -179,6 +179,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [Poltergeist by coderCleric](https://thunderstore.io/c/lethal-company/p/coderCleric/Poltergeist/): Adds a free-cam-like spectator mode which allows limited interaction with environment and some entities.
 - [ProperOxygen](https://thunderstore.io/c/lethal-company/p/FiligraniCringeGang/ProperOxygen/): Adds gradual damage after the suit's oxygen tanks have been depleted, instead of instant death. The damage recovers once the water is left, Super Mario 64 style.
 - [QuickQuitToMenu by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/QuickQuitToMenu/).
+- [ReservedSlotPositionsForInventory](https://thunderstore.io/c/lethal-company/p/HQ_Team/ReservedSlotPositionsForInventory/): Makes any items that count as equipment visible on the body when in the inventory (no matter if reserved slot or not).
 - [ReservedUtilitySlot by FlipMods](https://thunderstore.io/c/lethal-company/p/FlipMods/ReservedUtilitySlot/): Adds purchasable extra slots for all kinds of equipment.
 - [RuntimeIcons by LethalCompanyModding](https://thunderstore.io/c/lethal-company/p/LethalCompanyModding/RuntimeIcons/): Generate Icons for all (also modded) scrap at runtime, replacing the gear icon.
 - [SafeSoloScrap by ButteryStancakes](https://thunderstore.io/c/lethal-company/p/ButteryStancakes/SafeSoloScrap/): Safes all the scrap from the days before you died when you are playing solo. 
