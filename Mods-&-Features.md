@@ -158,7 +158,6 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [LethalRichPresenceExperimental by mrov](https://thunderstore.io/c/lethal-company/p/mrov/LethalRichPresenceExperimental/): Makes the discord rich presence more detailed, displaying the current moon, wether you are playing online or LAN, how many players of how many possible players are in your lobby, as well as how much scrap currently is on your ship and which quota you are on.
 - [LethalScrollFix](https://thunderstore.io/c/lethal-company/p/slayer6409/LethalScrollFix/)
 - [LethalSettings by willis81808](https://thunderstore.io/c/lethal-company/p/willis81808/LethalSettings/): Allows you to change mod specific settings. Currently only used by [Mirage by qwbarch](https://thunderstore.io/c/lethal-company/p/qwbarch/Mirage/).
-- [LethalSponge by Scoops](https://thunderstore.io/c/lethal-company/p/Scoops/LethalSponge/): Decreases RAM & VRAM usage in exchange for longer inital loading time, optimizes general performance greatly.
 - [LoadingInfo by chuxiaaaa](https://thunderstore.io/c/lethal-company/p/chuxiaaaa/LoadingInfo/): Displays how many players have loaded the moon while loading the moon.
 - [LoadingScreen by Bertogim](https://thunderstore.io/c/lethal-company/p/Bertogim/LoadingScreen/).
 - [LoadingTips by Enova](https://thunderstore.io/c/lethal-company/p/Enova/LoadingTips/): Displays custom loading tips during loading a moon.
@@ -286,6 +285,7 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [DissonanceVoiceSettings by lukeprime](https://thunderstore.io/c/lethal-company/p/lukeprime/DissonanceVoiceSettings/): Optimize Voice Chat networking traffic.
 - [EntranceTeleportOptimizations by mattymatty](https://thunderstore.io/c/lethal-company/p/mattymatty/EntranceTeleportOptimizations/): The enemy activity hint is now also displayed for going outdoors as well, the teleport mechanic is optimized for better performance.
 - [LethalPerformance by DiFFoZ](https://thunderstore.io/c/lethal-company/p/DiFFoZ/LethalPerformance/): Optimizes CPU time and minimizes GC allocation to remove lag spikes.
+- [LethalSponge by Scoops](https://thunderstore.io/c/lethal-company/p/Scoops/LethalSponge/): Decreases RAM & VRAM usage in exchange for longer inital loading time, optimizes general performance greatly.
 - [LightsOut by mrov](https://thunderstore.io/c/lethal-company/p/mrov/LightsOut/): Makes items that emit light stop emitting light when placed in the ship, improving framerate.
 - [Loadstone by AdiBTW](https://thunderstore.io/c/lethal-company/p/AdiBTW/Loadstone/): Reduces stutter/lag when loading a level.
 - [DissonanceVoiceSettings](https://thunderstore.io/c/lethal-company/p/lukeprime/DissonanceVoiceSettings/): Improves management of voice chat data packages & similar.
