@@ -171,7 +171,6 @@ All changes to the ship in- and exterior, its monitors, and more.
 - [NaturalHealthRegen by Swaggies](https://thunderstore.io/c/lethal-company/p/Swaggies/NaturalHealthRegen/): Makes health regen situational and better.
 - [NestFix by PureFPSZac](https://thunderstore.io/c/lethal-company/p/PureFPSZac/NestFix/): Make sure Baboon Hawk nests choose reasonable spots.
 - [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
-- [NiceChat by taffyko](https://thunderstore.io/c/lethal-company/p/taffyko/NiceChat/): Makes the chat scrollable and less disruptive when unused.
 - [NicheTweaks by mr_hat](https://thunderstore.io/c/lethal-company/p/mr_hat/NicheTweaks/): Makes the MoreCompany cosmetics icon orange. Removes LethalConfig main menu. Makes footsteps last longer. Causes blood effects when damaged. Enables global voice volume slider. More minor tweaks that improve the experience.
 - [NoCompanyPenalties by mrov](https://thunderstore.io/c/lethal-company/p/mrov/NoCompanyPenalties/): Makes dying at the Company building not cost anything.
 - [NoJumpDelay by DaXcess](https://thunderstore.io/c/lethal-company/p/DaXcess/NoJumpDelay/)
